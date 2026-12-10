@@ -41,8 +41,13 @@ Das Studio in Wittenau wird nach außen nie erwähnt.
 Steuernummer und Telefonnummer nur in Dokumenten für Kunden, nie in
 Social-Media-Texten oder auf öffentlichen Seiten.
 
-Hausfarben und Schriften richten sich nach Logo und Website malyasfilm.eu.
-Die Hex-Werte sind nicht erfasst — in Entwürfen keine Farbwerte behaupten.
+Hausfarben: Schwarz #141210, Grundfläche #D9D5CC, helle Flächen #F0EEE8,
+Akzent Rot #E33009, zweiter Akzent Orange #E8912A. Die Palette ist warm,
+kein reines Weiß oder Grau. Rot ist die Signalfarbe, ein Akzent pro Seite.
+
+Schriften: Big Shoulders Display für Überschriften, Archivo für Fließtext,
+Space Mono für Labels und Kennzahlen. Labels in Großbuchstaben mit weitem
+Zeichenabstand. Alle drei über Google Fonts verfügbar.
 
 Technik ist kein Hindernis: Jedes Projekt kann umgesetzt werden. Ein
 Spezialgerät wie Drohne, Kran oder großes Lichtpaket wird als eigene

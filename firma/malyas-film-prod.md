@@ -82,14 +82,24 @@ Weitere Referenzen nur nach ausdrücklicher Freigabe durch Mohammad nennen.
 
 ## 7. Design und Auftritt
 
-Verbindliche Quelle für Farben und Schriften sind das Logo und die Website
-www.malyasfilm.eu. Entwürfe richten sich danach, nicht nach eigenen Vorlieben.
+Vollständig erfasst in `firma/design.md`, ausgelesen aus Logo und Website
+am 10.12.2026. Logo als Datei: `firma/assets/logo.png`.
 
-Hausfarben als Hex-Werte: **[zu prüfen]** — werden aus Logo und Website
-ausgelesen, sobald der Zugriff auf die Seite möglich ist.
+Kurzfassung:
 
-Regel bis dahin: In Entwürfen keine Farbwerte behaupten. Entweder neutral
-arbeiten und das kennzeichnen oder die Werte erfragen.
+| Farbe | Hex | Rolle |
+|---|---|---|
+| Ink | `#141210` | Schwarz, Text und dunkle Flächen |
+| Ink Soft | `#3A3630` | Nebenangaben |
+| Paper | `#D9D5CC` | Grundfläche |
+| Bone | `#F0EEE8` | Helle Karten |
+| Rec | `#E33009` | Rot aus dem Logo, Hauptakzent |
+| Amber | `#E8912A` | Orange aus dem Logo, zweiter Akzent |
+
+Schriften: Big Shoulders Display für Überschriften, Archivo für Fließtext,
+Space Mono für Labels und Kennzahlen. Alle über Google Fonts verfügbar.
+
+Signatur: Versalien mit weitem Zeichenabstand, ein roter Akzent pro Seite.
 
 ## 8. Equipment
 
@@ -132,8 +142,8 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
-- Offen: Umsatzsteuerregelung, Hausfarben als Hex-Werte, LinkedIn-Stand,
-  Google-Unternehmensprofil, Paketpreise Firmenporträt
+- Offen: Umsatzsteuerregelung, LinkedIn-Stand, Google-Unternehmensprofil,
+  Paketpreise Firmenporträt
 
 ## 11. Agenten-Regeln
 

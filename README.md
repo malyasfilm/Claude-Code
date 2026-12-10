@@ -12,6 +12,8 @@ verfügbar wird. Ohne diesen Schritt ist es nach Sitzungsende verloren.
 | `CLAUDE.md` | Verbindliche Regeln, gilt automatisch in jeder Sitzung |
 | `firma/malyas-film-prod.md` | Stammdaten, Leistungen, Preise, Referenzen |
 | `firma/schreibstil.md` | Sechs Schreibregeln, gesperrte Formulierungen |
+| `firma/design.md` | Farben, Schriften, Logo-Regeln |
+| `firma/assets/logo.png` | Logo |
 | `.claude/agents/` | Neun Arbeitsrollen |
 | `projekte/analysen/profitabilitaet.md` | Rangfolge der sieben Geschäftsideen |
 | `projekte/firmenportraet/entscheidungen.md` | Firmenporträt-Projekt |
@@ -34,8 +36,8 @@ verfügbar wird. Ohne diesen Schritt ist es nach Sitzungsende verloren.
 ## Offene Punkte im Firmenwissen
 
 Diese Felder sind als **[zu prüfen]** markiert und werden nicht geraten:
-Rechtsform, Steuernummer, Telefonnummer, Design und Hausfarben, Equipment,
-Stand der Social-Media-Kanäle, Google-Unternehmensprofil.
+Umsatzsteuerregelung, LinkedIn-Stand, Google-Unternehmensprofil,
+Paketpreise für Firmenporträts.
 
 ## Projekt auf claude.ai
 

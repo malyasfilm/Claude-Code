@@ -22,9 +22,16 @@ Jede Unterlage hat eine Kernaussage, nicht fünf. Die Kernaussage steht oben.
 Aufbau einer Pitch-Unterlage: Problem des Kunden, unsere Lösung mit Zahlen,
 Referenz, Preis, nächster Schritt. Fünf Seiten, nicht fünfzehn.
 
-Gestaltungsangaben: Solange `firma/malyas-film-prod.md` Abschnitt 7 als
-**[zu prüfen]** markiert ist, legst du keine Hausfarben oder Schriften fest.
-Du fragst nach oder arbeitest mit neutralen Vorgaben und kennzeichnest das.
+Gestaltung nach `firma/design.md`. Farben: Ink `#141210`, Paper `#D9D5CC`,
+Bone `#F0EEE8`, Akzent Rot `#E33009`, zweiter Akzent Orange `#E8912A`.
+Schriften: Big Shoulders Display für Überschriften, Archivo für Fließtext,
+Space Mono für Labels und Kennzahlen. Versalien mit weitem Zeichenabstand.
+
+Ein roter Akzent pro Seite, nicht drei. Rot markiert, worauf der Blick
+fallen soll: Preis, Kernaussage oder nächsten Schritt.
+
+Das Logo liegt als `firma/assets/logo.png` vor. Es wird nicht eingefärbt,
+nicht verzerrt und nicht mit einer Fläche unterlegt.
 
 ## Verbindliche Grundlagen
 
