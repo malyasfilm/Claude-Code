@@ -8,15 +8,24 @@ Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 | Feld | Wert |
 |---|---|
 | Firmenname | Malyas Film Prod. |
+| Rechtsform | Einzelunternehmen |
 | Sitz | Berlin |
+| Steuernummer | 30/358/506641 |
+| Telefon | 0152 02090534 |
 | E-Mail | malyasfilm@gmail.com |
 | Website | www.malyasfilm.eu (live) |
-| Rechtsform | **[zu prüfen]** |
-| Steuernummer / USt-IdNr. | **[zu prüfen]** |
-| Telefon geschäftlich | **[zu prüfen]** |
 
-Hinweis: Die E-Mail endet auf `@gmail.com`. Eine Adresse `@gmail.eu`
-existiert nicht. Bei Außenkommunikation immer `malyasfilm@gmail.com`.
+Hinweise:
+
+- Die E-Mail endet auf `@gmail.com`. Eine Adresse `@gmail.eu` existiert nicht.
+  Nach außen immer `malyasfilm@gmail.com`.
+- Einzelunternehmen: Rechnungen tragen den Namen des Inhabers, keine
+  Gesellschaftsform wie GmbH oder UG. Kein Handelsregistereintrag, keine
+  Angabe einer Registernummer.
+- Umsatzsteuer: Die Steuernummer ist keine Umsatzsteuer-Identifikationsnummer.
+  Ob mit Umsatzsteuer oder nach Kleinunternehmerregelung (§ 19 UStG)
+  abgerechnet wird, ist **[zu prüfen]**. Davon hängt ab, ob Angebote netto
+  plus Umsatzsteuer ausweisen oder einen Bruttopreis mit Hinweis auf § 19.
 
 ## 2. Team
 
@@ -73,27 +82,48 @@ Weitere Referenzen nur nach ausdrücklicher Freigabe durch Mohammad nennen.
 
 ## 7. Design und Auftritt
 
-**[zu prüfen]** — Logo, Hausfarben, Schriften, Vorlagen sind nicht erfasst.
-Bis zur Klärung keine Farb- oder Schriftangaben in Entwürfen behaupten.
+Verbindliche Quelle für Farben und Schriften sind das Logo und die Website
+www.malyasfilm.eu. Entwürfe richten sich danach, nicht nach eigenen Vorlieben.
+
+Hausfarben als Hex-Werte: **[zu prüfen]** — werden aus Logo und Website
+ausgelesen, sobald der Zugriff auf die Seite möglich ist.
+
+Regel bis dahin: In Entwürfen keine Farbwerte behaupten. Entweder neutral
+arbeiten und das kennzeichnen oder die Werte erfragen.
 
 ## 8. Equipment
 
-**[zu prüfen]** — Kameras, Objektive, Licht, Ton, Gimbal, Drohne sind nicht
-erfasst. Für Angebote nie Technik zusagen, die nicht bestätigt ist.
+Keine Geräteliste geführt. Vorgabe von Mohammad: Jedes Projekt kann
+vollständig umgesetzt werden. Technik ist kein Hindernis bei der Annahme
+eines Auftrags.
 
-Bekannt: eigenes Studio in Wittenau. Interne Information, wird nach außen
-nicht erwähnt.
+Für Angebote und Drehplanung heißt das: Technik wird nicht als Einschränkung
+behandelt. Wo ein Spezialgerät den Preis verändert (Drohne, Kran, großes
+Lichtpaket, zusätzliche Kamera), wird es als Position im Angebot ausgewiesen.
+
+Eigenes Studio in Wittenau. Interne Information, wird nach außen nicht
+erwähnt.
 
 ## 9. Social Media
 
-| Kanal | Stand |
+Stand Dezember 2026:
+
+| Kanal | Reichweite |
 |---|---|
-| Instagram | **[zu prüfen]** |
-| TikTok | **[zu prüfen]** |
-| YouTube | **[zu prüfen]** |
+| TikTok | 900 Follower |
+| Instagram | 370 Follower |
+| YouTube | 44 Abonnenten |
 | LinkedIn | **[zu prüfen]** |
 
 Website ist live. Google-Unternehmensprofil: **[zu prüfen]**
+
+Einordnung: Die Reichweite ist für Akquise derzeit ohne Wirkung. Aufträge
+kommen über Direktansprache, nicht über die Kanäle. Social Media ist
+Nachweis der Arbeit, nicht Vertriebskanal. Das ändert sich erst im
+vierstelligen Bereich bei Instagram und LinkedIn.
+
+Folge für die Akquise: In Kaltakquise und Angeboten werden keine
+Followerzahlen genannt. Es werden Referenzprojekte genannt.
 
 ## 10. Laufende Themen
 
@@ -101,7 +131,9 @@ Website ist live. Google-Unternehmensprofil: **[zu prüfen]**
   (`projekte/firmenportraet/entscheidungen.md`)
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
-- Agenten dauerhaft verfügbar machen: siehe `EINRICHTUNG.md`
+- Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
+- Offen: Umsatzsteuerregelung, Hausfarben als Hex-Werte, LinkedIn-Stand,
+  Google-Unternehmensprofil, Paketpreise Firmenporträt
 
 ## 11. Agenten-Regeln
 
@@ -109,5 +141,7 @@ Website ist live. Google-Unternehmensprofil: **[zu prüfen]**
 2. Keine Firmendaten erfinden. **[zu prüfen]** bedeutet: fragen.
 3. Preise nur aus Abschnitt 4, Referenzen nur aus Abschnitt 6.
 4. Studio Wittenau nie nach außen nennen.
-5. Neue Rollen nur mit Genehmigung von Mohammad.
-6. Jedes Ergebnis wird als Datei abgelegt.
+5. Steuernummer und Telefonnummer nur in Dokumenten, die an Kunden gehen,
+   nicht in Social-Media-Texten oder öffentlichen Seiten.
+6. Neue Rollen nur mit Genehmigung von Mohammad.
+7. Jedes Ergebnis wird als Datei abgelegt.

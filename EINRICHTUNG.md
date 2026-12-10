@@ -62,12 +62,13 @@ Was in einer Sitzung entsteht, muss ins Repository. Satz dafür:
 
 Für normale Unterhaltungen am Handy oder im Browser, ohne Claude Code.
 
-1. Auf claude.ai ein Projekt anlegen, Name: `Malyas Film Prod.`
-2. `CLAUDE.md`, `firma/malyas-film-prod.md` und `firma/schreibstil.md` als
-   Projektwissen hochladen
-3. In die Projektanweisungen den Inhalt von `CLAUDE.md` eintragen
+Die vollständige Anleitung mit allen vier Schritten steht in
+`claude-ai-projekt/ANLEITUNG.md`. Der Text für die Projektanweisungen liegt
+fertig zum Kopieren in `claude-ai-projekt/projektanweisungen.md`.
 
-Damit gilt Firmenwissen und Schreibstil in jedem Chat innerhalb des Projekts.
+Kurzfassung: Projekt `Malyas Film Prod.` anlegen, die Projektanweisungen
+einfügen, `firma/malyas-film-prod.md`, `firma/schreibstil.md` und
+`projekte/analysen/profitabilitaet.md` als Projektwissen hochladen.
 
 Grenze dieses Wegs: Es sind keine echten Subagenten. Die Rollen wirken als
 Anweisung, arbeiten aber nicht eigenständig parallel. Für Strategie,

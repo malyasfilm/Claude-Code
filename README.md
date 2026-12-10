@@ -36,3 +36,8 @@ verfügbar wird. Ohne diesen Schritt ist es nach Sitzungsende verloren.
 Diese Felder sind als **[zu prüfen]** markiert und werden nicht geraten:
 Rechtsform, Steuernummer, Telefonnummer, Design und Hausfarben, Equipment,
 Stand der Social-Media-Kanäle, Google-Unternehmensprofil.
+
+## Projekt auf claude.ai
+
+`claude-ai-projekt/ANLEITUNG.md` — vier Schritte zum Einrichten.
+`claude-ai-projekt/projektanweisungen.md` — Text zum Kopieren.
