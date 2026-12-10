@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lebenslauf – Mohammad Issa</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { font-family: "Inter", "Liberation Sans", sans-serif; color: #1d1d1f; font-size: 9.8pt; line-height: 1.5; }
+  .page { width: 210mm; height: 297mm; padding: 16mm 16mm 14mm 16mm; display: flex; flex-direction: column; }
+
+  /* Kopf: links Anschrift + persönliche Daten, rechts Bild */
+  header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 7mm; border-bottom: 1.2pt solid #1d1d1f; }
+  .name { font-size: 25pt; font-weight: 700; letter-spacing: -0.3pt; line-height: 1.1; }
+  .doc { font-size: 9pt; letter-spacing: 2.5pt; text-transform: uppercase; color: #6b6b70; margin: 1.5mm 0 4.5mm; }
+  .pd { display: grid; grid-template-columns: 26mm auto; row-gap: 0.8mm; }
+  .pd dt { color: #6b6b70; }
+  .photo { width: 35mm; height: 45mm; border: 0.8pt solid #b9b9be; display: flex; align-items: center; justify-content: center; color: #9a9aa0; font-size: 8.5pt; }
+
+  /* Körper: schmale linke Spalte | Linie | rechte Spalte */
+  .body { display: flex; flex: 1; padding-top: 7mm; }
+  aside { width: 50mm; padding-right: 6mm; border-right: 0.8pt solid #1d1d1f; }
+  main { flex: 1; padding-left: 7mm; }
+
+  aside h3 { font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8pt; margin-bottom: 1.8mm; }
+  aside section { margin-bottom: 9mm; }
+  aside ul { list-style: none; }
+  aside li { padding-left: 3mm; position: relative; margin-bottom: 0.8mm; }
+  aside li::before { content: "–"; position: absolute; left: 0; }
+  .sub { color: #6b6b70; font-size: 8.6pt; }
+
+  main h2 { font-size: 14pt; font-weight: 700; margin-bottom: 4mm; }
+  main h2.space { margin-top: 9mm; }
+  .entry { display: grid; grid-template-columns: 33mm 1fr; column-gap: 3mm; margin-bottom: 5.5mm; }
+  .date { color: #4a4a4f; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .title { font-weight: 700; }
+  .desc { font-style: italic; }
+  .ph { color: #c0392b; font-style: italic; }
+
+  footer { display: flex; justify-content: space-between; padding-top: 4mm; color: #1d1d1f; }
+  .sig { width: 60mm; border-top: 0.6pt solid #1d1d1f; padding-top: 1mm; font-size: 8.5pt; color: #6b6b70; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="name">Mohammad Issa</div>
+      <div class="doc">Lebenslauf</div>
+      <dl class="pd">
+        <dt>Anschrift</dt><dd>Thurneysser Str. 5, 13357 Berlin</dd>
+        <dt>Telefon</dt><dd>0152 02090534</dd>
+        <dt>Geburtsdatum</dt><dd>24.03.1999</dd>
+        <dt>Geburtsort</dt><dd>Forst (Lausitz)</dd>
+      </dl>
+    </div>
+    <div class="photo">Bewerbungsfoto</div>
+  </header>
+
+  <div class="body">
+    <aside>
+      <section>
+        <h3>Praktika</h3>
+        <ul>
+          <li>Altenheim</li>
+          <li>Tagesstätte für Demenzerkrankte</li>
+          <li>Restaurant</li>
+          <li>Umzugsfirma</li>
+          <li>Bäckerei</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Lizenzen</h3>
+        <ul>
+          <li class="ph">[bitte ergänzen]</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>EDV-Kenntnisse</h3>
+        <ul>
+          <li>MS Office<br><span class="sub">Word, Excel, PowerPoint – Grundkenntnisse</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>KI</h3>
+        <ul>
+          <li class="ph">[bitte ergänzen]</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Sprachkenntnisse</h3>
+        <ul>
+          <li>Deutsch<br><span class="sub">Muttersprache</span></li>
+          <li>Arabisch<br><span class="sub">Grundkenntnisse</span></li>
+          <li>Englisch<br><span class="sub">Grundkenntnisse</span></li>
+        </ul>
+      </section>
+    </aside>
+
+    <main>
+      <h2>Berufserfahrung</h2>
+
+      <div class="entry">
+        <div class="date">05/2025 – heute</div>
+        <div><div class="title">Selbstständigkeit</div><div class="desc">Aufbau der <span class="ph">[bitte ergänzen]</span></div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">10/2021 – 02/2023</div>
+        <div><div class="title">Callcenter – Auftragsannahme &amp; Kundenberatung</div><div class="desc">Kraft Dienste Transport, Umzüge &amp; Logistik</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">02/2018 – 07/2021</div>
+        <div><div class="title">Mitarbeiter Verkauf &amp; Service</div><div class="desc">LUMOSS Café &amp; More</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">11/2017 – 01/2018</div>
+        <div><div class="title">Aktivierende berufliche Orientierung</div><div class="desc">Einsatzort: SOS-Kinderdorf</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">01/2017 – 10/2017</div>
+        <div><div class="title">Callcenter – Auftragsannahme &amp; Kundenberatung</div><div class="desc">Orange Berlin Transport, Umzüge &amp; Logistik</div></div>
+      </div>
+
+      <h2 class="space">Bildung</h2>
+
+      <div class="entry">
+        <div class="date">11/2015 – 12/2016</div>
+        <div><div class="title">Zukunft Plus e.V.</div><div class="desc">August-Sander-Oberstufenzentrum</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">10/2014 – 10/2015</div>
+        <div><div class="title">Produktives Lernen</div><div class="desc">Ernst-Schering-Oberschule, Abgangszeugnis</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">09/2010 – 09/2014</div>
+        <div><div class="title">Ernst-Reuter-Oberschule</div></div>
+      </div>
+
+      <div class="entry">
+        <div class="date">09/2004 – 09/2010</div>
+        <div><div class="title">Gesundbrunnen-Grundschule</div></div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div>Berlin, den ____________</div>
+    <div class="sig">Unterschrift</div>
+  </footer>
+</div>
+</body>
+</html>
