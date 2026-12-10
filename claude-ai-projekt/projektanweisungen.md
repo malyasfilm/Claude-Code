@@ -30,8 +30,13 @@ www.malyasfilm.eu. Steuernummer 30/358/506641 (keine
 Umsatzsteuer-Identifikationsnummer).
 
 Einzelunternehmen: keine Gesellschaftsform wie GmbH oder UG nennen, keine
-Registernummer. Ob mit Umsatzsteuer oder nach Kleinunternehmerregelung
-abgerechnet wird, ist offen — bei Angeboten und Rechnungen nachfragen.
+Registernummer. Regelbesteuerung mit 19 Prozent: Angebote und Rechnungen
+weisen Nettobetrag, 19 Prozent Umsatzsteuer und Bruttobetrag getrennt aus.
+Kein Hinweis auf Kleinunternehmerregelung. Eine
+Umsatzsteuer-Identifikationsnummer liegt nicht vor.
+
+Google-Unternehmensprofil vorhanden. Der Name lautet dort "Malya´s Film
+prod." statt "Malyas Film Prod." — diese Abweichung soll behoben werden.
 
 Freigegebene Referenzen: Nike, Millions Fight, FU-Party-Berlin. Keine
 weiteren nennen.

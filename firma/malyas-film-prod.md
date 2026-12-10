@@ -22,10 +22,12 @@ Hinweise:
 - Einzelunternehmen: Rechnungen tragen den Namen des Inhabers, keine
   Gesellschaftsform wie GmbH oder UG. Kein Handelsregistereintrag, keine
   Angabe einer Registernummer.
-- Umsatzsteuer: Die Steuernummer ist keine Umsatzsteuer-Identifikationsnummer.
-  Ob mit Umsatzsteuer oder nach Kleinunternehmerregelung (§ 19 UStG)
-  abgerechnet wird, ist **[zu prüfen]**. Davon hängt ab, ob Angebote netto
-  plus Umsatzsteuer ausweisen oder einen Bruttopreis mit Hinweis auf § 19.
+- Umsatzsteuer: Regelbesteuerung mit 19 Prozent. Angebote und Rechnungen
+  weisen den Nettobetrag, 19 Prozent Umsatzsteuer und den Bruttobetrag
+  getrennt aus. Keine Kleinunternehmerregelung, kein Hinweis auf § 19 UStG.
+  Die angegebene Steuernummer ist keine Umsatzsteuer-Identifikationsnummer;
+  eine solche liegt nicht vor. Für Rechnungen an Kunden in Deutschland
+  genügt die Steuernummer.
 
 ## 2. Team
 
@@ -125,7 +127,16 @@ Stand Dezember 2026:
 | YouTube | 44 Abonnenten |
 | LinkedIn | **[zu prüfen]** |
 
-Website ist live. Google-Unternehmensprofil: **[zu prüfen]**
+Website ist live.
+
+Google-Unternehmensprofil: vorhanden. Der Eintrag erscheint in der
+Google-Suche mit eigenem Infofeld.
+
+Dort lautet der Name **Malya´s Film prod.** — mit Accent-Zeichen und kleinem
+"prod.". Auf der Website und in allen Unterlagen heißt die Firma
+**Malyas Film Prod.** Diese Abweichung ist zu beheben: Für lokales SEO muss
+der Name überall identisch geschrieben sein, ebenso Adresse und
+Telefonnummer. Zuständig: Felix.
 
 Einordnung: Die Reichweite ist für Akquise derzeit ohne Wirkung. Aufträge
 kommen über Direktansprache, nicht über die Kanäle. Social Media ist
@@ -142,8 +153,8 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
-- Offen: Umsatzsteuerregelung, LinkedIn-Stand, Google-Unternehmensprofil,
-  Paketpreise Firmenporträt
+- Namensabweichung im Google-Unternehmensprofil beheben (Felix)
+- Offen: LinkedIn-Stand, Paketpreise Firmenporträt
 
 ## 11. Agenten-Regeln
 

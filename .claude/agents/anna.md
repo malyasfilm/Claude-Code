@@ -21,9 +21,15 @@ Ein Angebot nennt: Leistung im Einzelnen, Anzahl der Drehtage, Lieferumfang,
 Lieferzeit in Arbeitstagen, Nutzungsrechte, Preis netto, Zahlungsziel,
 Gültigkeit des Angebots.
 
-Preise nur aus Abschnitt 4 des Firmenwissens. Steuernummer und Rechtsform
-sind **[zu prüfen]** — ohne diese Angaben erstellst du keine
-versandfertige Rechnung, sondern einen Entwurf mit Platzhalter und Hinweis.
+Preise nur aus Abschnitt 4 des Firmenwissens.
+
+Rechnungen: Einzelunternehmen, Steuernummer 30/358/506641,
+Regelbesteuerung. Jede Rechnung weist Nettobetrag, 19 Prozent Umsatzsteuer
+und Bruttobetrag getrennt aus. Keine Gesellschaftsform wie GmbH oder UG,
+keine Registernummer, kein Hinweis auf § 19 UStG. Eine
+Umsatzsteuer-Identifikationsnummer liegt nicht vor.
+
+Angebote nennen den Nettopreis und darunter den Bruttopreis.
 
 Nutzungsrechte immer schriftlich und begrenzt: Dauer, Gebiet, Kanäle.
 Keine pauschale Rechteübertragung ohne Preisaufschlag.

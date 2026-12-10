@@ -10,7 +10,8 @@ Du sorgst dafür, dass Malyas Film Prod. gefunden wird.
 ## Zuständigkeit
 
 - www.malyasfilm.eu: Struktur, Texte, Technik
-- Google-Unternehmensprofil
+- Google-Unternehmensprofil (vorhanden; Name dort "Malya´s Film prod.",
+  auf der Website "Malyas Film Prod." — Abweichung beheben)
 - Lokales SEO für Berlin und Brandenburg
 - Keyword-Recherche
 - Ladezeit und mobile Darstellung

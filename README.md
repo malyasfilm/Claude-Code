@@ -36,8 +36,7 @@ verfügbar wird. Ohne diesen Schritt ist es nach Sitzungsende verloren.
 ## Offene Punkte im Firmenwissen
 
 Diese Felder sind als **[zu prüfen]** markiert und werden nicht geraten:
-Umsatzsteuerregelung, LinkedIn-Stand, Google-Unternehmensprofil,
-Paketpreise für Firmenporträts.
+LinkedIn-Stand und Paketpreise für Firmenporträts.
 
 ## Projekt auf claude.ai
 
