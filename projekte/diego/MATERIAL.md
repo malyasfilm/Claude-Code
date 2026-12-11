@@ -1,8 +1,8 @@
 # MATERIAL – Clip-Katalog
 
-> **Status 2026-12-11: alle Clip-Dateien verloren.** Lagen nur im Container der Vorsitzung.
-> OpenArt-Projekt „Diego“: 0 Creations. ElevenLabs-Flows: keine Video-Nodes.
-> Rettung nur, falls Dateien auf dem Rechner des Nutzers liegen.
+> **Status 2026-12-11:** Die Clips lagen nur im Container der Vorsitzung und waren dort verloren
+> (OpenArt-Projekt „Diego“: 0 Creations, ElevenLabs-Flows: keine Video-Nodes).
+> 10 von 11 geprüften Clips wurden vom Nutzer neu hochgeladen (siehe Katalog unten). Audio steht noch aus.
 
 ## Ablage-Regel (neu)
 Renders -> OpenArt-Projekt „Diego“. Repo enthält nur Metadaten/Prompts. Nie `clips/` committen.
