@@ -24,7 +24,7 @@ Renders -> OpenArt-Projekt „Diego“. Repo enthält nur Metadaten/Prompts. Nie
 - [ ] Weinen glaubwürdig (Fenster-Trio)
 - [ ] 30 fps
 
-## Clip-Katalog (nur Metadaten, Stand 2026-12-11, 5 Clips wieder vorhanden)
+## Clip-Katalog (nur Metadaten, Stand 2026-12-11, 10 Clips wieder vorhanden)
 Technik bei allen: H.264, 1080x1920 (9:16), 30 fps, ohne Tonspur.
 
 | Datei | Länge | Inhalt | QA |
@@ -34,6 +34,13 @@ Technik bei allen: H.264, 1080x1920 (9:16), 30 fps, ohne Tonspur.
 | S4_Paar_Nacht_gehend | 8 s | Paar von hinten, geht, cremefarbener Schal | ok, Straße passt zu S2/S5 |
 | S5_Paar_Nacht_Laterne | 8 s | Paar bleibt unter Laterne stehen, Nähe | Gesicht der Freundin sichtbar; Diego nur Rücken |
 | K1_Konzert_vonunten | 8 s | Konzert Tag, G-Klasse, Menge mit Handys, Push-in auf Diego mit Häkelmaske | Augen sichtbar (Maske auf, gewollt) |
+| K2_Konzert_Aufsicht | 8 s | Vogelperspektive, Diego steht auf Fahrzeugdach, dichte Menge mit Handys | Kopf wirkt aus der Höhe hell/kahl, Häkelstruktur nicht erkennbar; Fahrzeug = G-Klasse (Sternmerkmale, Haubenlüfter) |
+| K3_Konzert_ueberSchulter | 8 s | Rücken Diego mit Häkelmaske, Arme offen, Menge singt/filmt | stark; Fahrzeug im Hintergrund wirkt wie Defender (runde Scheinwerfer, kein Stern) |
+| P1_Paar_Fenster_vonunten | 8 s | Außenaufnahme Fassade, Paar am Fenster, ab ca. 3 s Weinen, Umarmung | Paar wirkt eher 65–75 als 50–60 |
+| P2_Paar_Fenster_innen | 7 s | Innen, beide von hinten am offenen Fenster, Hand-in-Hand | kein sichtbares Weinen, ruhig; sehr dunkel |
+| P3_Paar_Fenster_nah | 8 s | Nahaufnahme, Frau weint deutlich, Mann gefasst | Weinen überzeugend, Gesichter stabil, kein Morphing sichtbar; Alter wie P1 |
 
-Nicht wieder aufgetaucht: 6 der 11 geprüften Clips (Konzert-Rest, Fenster-Trio, Auto) sowie vermutlich ein Straßen-Clip „S1“ (aus der Nummerierung geschlossen, nicht belegt).
+**Konsistenz Konzert-Fahrzeug: nicht gegeben.** K1 trägt Dachscheinwerfer, K2 ist eine G-Klasse ohne Dachlichter, K3 zeigt im Hintergrund einen Defender-artigen Wagen. Vorschlag: im Schnitt nie K1/K2/K3 in direkter Folge zeigen oder K3 neu rendern.
+
+Fehlend von den 11 geprüften: nur der vermutete Straßen-Clip „S1“. Die 6 Auto-/Hallen-Clips und die übrigen der 25+ sind ein eigener Satz und liegen nicht vor.
 Original-Dateien liegen auf dem Rechner des Nutzers (`…\Claude\projekte\diego\clips`, `…\audio`).
