@@ -10,6 +10,10 @@ Status: pausiert. Entscheidungen stehen, Umsetzung offen.
 | Einstieg | Pilotprojekt kostenlos gegen Nutzungsrechte |
 | Akquisekanäle | LinkedIn, Telefon, E-Mail |
 | Vorbereitung | Testaufnahmen als Host vor dem Piloten |
+| Pakete und Preise (13.10.2026) | A Pilot 0 € gegen Gegenleistung, S 1.500 €, B 3.300 €, C 6.400 € netto zzgl. 19 % USt.; 10 % Nachlass für Showreel-Recht |
+| Lieferzeit (22.10.2026) | Shorts und Paket S 4–5 Werktage, Hauptfilm bis 10 Werktage, Express 375 € netto |
+| Angebotsart (11.12.2026 umgesetzt) | Bezahlte Pakete sind Standard. Pilot nur für einen Referenzbetrieb |
+| Team | Zwei Personen; dritte Person (Ton oder 2. Kamera) nur bei größeren Drehs nach Kriterien |
 
 ## Begründung Pilotprojekt
 
@@ -22,11 +26,11 @@ Vorzeigewert.
 
 ## Offene Punkte
 
-1. **Pakete und Preise.** Noch nicht festgelegt. Zuständig: Viktor und Anna.
-2. **Projektname.** Noch nicht festgelegt. Zuständig: Mira.
-3. **Zielfirmenliste.** Noch nicht erstellt. Zuständig: Lena.
+1. **Projektname.** Noch nicht festgelegt. Zuständig: Mira.
+2. **Fahrtkosten außerhalb Berlins.** Satz fehlt in der Angebotsvorlage.
+3. **Firmendaten.** Geschäftsadresse und Hamids vollständiger Name in `firma/malyas-film-prod.md` bestätigen.
 
-## Nächster Schritt
+## Dateien
 
-Entscheidung über Pakete und Preise. Davon hängen Angebotsvorlage,
-Akquisetexte und Website-Abschnitt ab.
+`zielkunden.csv` · `akquise-sequenz.md` · `angebot-vorlage.md` ·
+`reichweite-moeglichkeiten.md` (Stand 11.12.2026)

@@ -1,6 +1,8 @@
 # Reichweite: Was ein Firmenporträt-Video bewirken kann
 
-Malya's Film Prod. · Berlin · Entwurf zur Freigabe durch Mohammad Issa
+Malyas Film Prod. · Berlin · Stand 11.12.2026 · Entwurf zur Freigabe durch Mohammad Issa
+
+Beilage zum Angebot (`angebot-vorlage.md`, Abschnitt 7). Eigenständiges Dokument: Das Angebot regelt Leistung und Preis, dieses Dokument zeigt, wie der fertige Film Reichweite bekommt.
 
 ---
 
@@ -8,7 +10,7 @@ Malya's Film Prod. · Berlin · Entwurf zur Freigabe durch Mohammad Issa
 
 Ein gutes Firmenporträt ist die Grundlage. Wie viele Menschen es sehen, hängt davon ab, **wo und wie oft es gezeigt wird**. Das Video allein verteilt sich nicht von selbst.
 
-Wir versprechen deshalb **keine Aufrufe, keine Follower, keine Umsätze und keine Bewerbungen**. Niemand kann das seriös tun. Was wir tun: Wir zeigen Ihnen die Wege, über die Reichweite entstehen kann, wir bereiten das Material dafür vor, und wir sagen Ihnen offen, was Sie selbst beitragen müssen.
+Wir versprechen deshalb **keine Aufrufe, keine Follower, keine Umsätze und keine Bewerbungen**. Was wir tun: Wir zeigen Ihnen die Wege, über die Reichweite entstehen kann, wir bereiten das Material dafür vor, und wir sagen Ihnen offen, was Sie selbst beitragen müssen.
 
 ---
 
@@ -26,9 +28,9 @@ Das Format "Roomtour" des YouTube-Kanals Hey Aaron!!! zeigt, was möglich ist, w
 
 **Wichtig zur Einordnung:**
 
-- Dieses Video wurde **nicht von Malya's Film Prod. produziert**. Es ist ein Beispiel für das Format, nicht für unsere Arbeit.
+- Dieses Video wurde **nicht von Malyas Film Prod. produziert**. Es ist ein Beispiel für das Format, nicht für unsere Arbeit.
 - Die Aufrufe stammen zu einem großen Teil aus der **bestehenden Reichweite des Kanals** (rund 1,57 Mio. Abonnenten), nicht allein aus dem Format.
-- Diese Zahlen sind **kein Versprechen und keine Erwartung** für Ihr Video. Ihr Betrieb hat eine andere Ausgangslage, und das ist völlig in Ordnung.
+- Diese Zahlen sind **kein Versprechen und keine Erwartung** für Ihr Video. Ihr Betrieb hat eine andere Ausgangslage.
 
 Was sich aus dem Beispiel übertragen lässt, ist die Machart: Mitarbeitende erklären ihre Arbeit selbst, der Host stellt die Fragen, die sich Zuschauer auch stellen, und der Betrieb wird anschaulich statt werblich gezeigt.
 
@@ -54,16 +56,17 @@ Hinweis zu Stellenanzeigen: Ob Bewerbungen daraus entstehen, hängt von Beruf, G
 
 ---
 
-## 4. Der Kanal von Malya's Film Prod.
+## 4. Der Kanal von Malyas Film Prod.
 
 Je nach vereinbarter Variante kann das Video zusätzlich auf unseren Kanälen laufen (YouTube, Instagram, TikTok).
 
 | Variante | Was gilt |
 |---|---|
-| **Standard (Auftragsproduktion)** | Das Video gehört Ihnen und wird über Ihre Kanäle verbreitet. Wir zeigen es nur als Referenz, wenn Sie zustimmen. |
-| **Mit Veröffentlichung auf unserem Kanal** | Wir veröffentlichen das Video auch bei uns, **nur nach schriftlicher Absprache** über Rechte, Titel und Umfang. Wenn dafür eine Gegenleistung vereinbart ist (z. B. vergünstigter Preis), wird das Video **als Werbung gekennzeichnet**. |
+| **Bezahltes Paket (S, B, C)** | Sie erhalten das ausschließliche Nutzungsrecht und verbreiten das Video über Ihre Kanäle. Wir zeigen Ausschnitte nur als Referenz, wenn Sie zustimmen. |
+| **Pilot (A)** | Sie nutzen das Video auf Ihren Kanälen, Malyas Film Prod. veröffentlicht es zusätzlich auf den eigenen Kanälen, gekennzeichnet als Kooperation. |
+| **Bezahltes Paket mit Showreel-Recht** | Wir veröffentlichen das Video auch bei uns, **nur nach schriftlicher Absprache** über Rechte, Titel und Umfang. Wenn dafür eine Gegenleistung vereinbart ist (Pilot oder 10 % Nachlass für das Showreel-Recht), wird das Video **als Werbung gekennzeichnet**. |
 
-Unser Kanal wächst gerade. Wir nennen hier bewusst keine Reichweite und rechnen sie in Ihrem Angebot auch nicht ein. Sehen Sie es als **zusätzliche Fläche**, nicht als Ersatz für Ihre eigenen Kanäle.
+Wir nennen hier bewusst keine Reichweite unseres Kanals und rechnen sie in Ihrem Angebot auch nicht ein. Sehen Sie es als **zusätzliche Fläche**, nicht als Ersatz für Ihre eigenen Kanäle.
 
 ---
 
@@ -96,11 +99,11 @@ Reichweite anderer ist oft wirksamer als die eigene. Dafür braucht es persönli
 | **Stammkunden** | Bitte, das Video zu teilen oder zu kommentieren | freiwillig, nie mit Druck |
 | **Nachbarbetriebe** | Gegenseitig im Laden oder auf Social Media zeigen | beide Seiten profitieren |
 | **Lokale Medien** | Stadtteilblog, Kiezmagazin, Wochenblatt, lokale Newsletter | Anfrage mit kurzem Pitch und Link |
-| **Berliner Creator** | Besuch, Verkostung, Gastauftritt, gemeinsames Video | siehe Kennzeichnung (Abschnitt 11) |
+| **Berliner Creator** | Besuch, Verkostung, Gastauftritt, gemeinsames Video | siehe Kennzeichnung (Abschnitt 14) |
 | **Verbände, Kammern, Innungen** | Beitrag im Mitgliedernewsletter oder auf deren Kanälen | oft mit Vorlauf |
 | **Lieferanten und Partner** | Gemeinsame Erwähnung | Zustimmung einholen |
 
-Wir können Ansprache-Texte für diese Partner vorbereiten (Entwurf, Sie geben frei).
+Ansprache-Texte für diese Partner bereiten wir auf Wunsch vor. Sie geben frei, bevor etwas rausgeht.
 
 ---
 
@@ -138,7 +141,7 @@ Zusätzlich zu Stufe 1 gehen Sie aktiv auf andere zu.
 
 ### Stufe 3: Optional Ads
 
-Wer das Video zusätzlich über **bezahlte Anzeigen** ausspielen will, kann das tun. Mohammad kennt jemanden, der sich mit Ads auskennt und das je nach Budget anbieten kann. **Preis und Konditionen auf Anfrage.** Das ist ein optionales Extra und kein Teil des Standardpakets.
+Wer das Video zusätzlich über **bezahlte Anzeigen** ausspielen will, bekommt von uns auf Wunsch einen Partner für Ads vermittelt. Budget, Preis und Konditionen vereinbaren Sie direkt mit ihm. Das ist ein optionales Extra und kein Teil der Pakete.
 
 ---
 
@@ -170,7 +173,7 @@ Faustregel: lieber 2 Posts pro Woche über 4 Wochen als alles an einem Tag. Der 
 | Zahlen notieren (Abschnitt 12) | laufend |
 | Bei Bedarf: Partner und Medien ansprechen | Woche 2 bis 4 |
 
-Ohne diese Schritte ist die Reichweite kleiner. Das ist keine Floskel, sondern der Hauptfaktor.
+Ohne diese Schritte ist die Reichweite kleiner. Ihre Mitarbeit ist der Hauptfaktor.
 
 ---
 
@@ -236,7 +239,7 @@ Keine Rechtsberatung. Im Zweifel fragen Sie Ihre Rechtsberatung oder Ihren Verba
 | Thema | Was zu beachten ist |
 |---|---|
 | **Kennzeichnung als Werbung** | Wenn ein Creator, Partner oder wir für eine Gegenleistung (Geld, Ware, Rabatt, Leistung) über Sie berichten, muss das erkennbar als Werbung oder Anzeige gekennzeichnet sein. Dafür gibt es auf den Plattformen Funktionen wie "bezahlte Partnerschaft". |
-| **Musikrechte** | Nur Musik verwenden, die für gewerbliche Nutzung lizenziert ist. Trendmusik aus den Plattform-Bibliotheken ist für Unternehmenskonten oft nicht erlaubt. Wir verwenden lizenzierte oder eigene Musik und sagen Ihnen, welche. |
+| **Musikrechte** | Nur Musik verwenden, die für gewerbliche Nutzung lizenziert ist. Trendmusik aus den Plattform-Bibliotheken ist für Unternehmenskonten oft nicht erlaubt. Wir verwenden lizenzierte Musik und nennen Ihnen Titel und Lizenz. |
 | **Einverständnisse** | Alle Personen, die erkennbar zu sehen oder zu hören sind, müssen schriftlich einwilligen (Recht am eigenen Bild, Datenschutz). Bei Mitarbeitenden: freiwillig, widerrufbar, mit Hinweis auf die geplanten Kanäle. Kundschaft im Bild: vorher fragen oder unkenntlich machen. |
 | **Bewertungen** | Nicht kaufen, nicht fälschen, nicht gegen Belohnung "bestellen". |
 | **Betriebsgeheimnisse, Sicherheit** | Freigabe durch den Betrieb vor Veröffentlichung. |
@@ -251,8 +254,8 @@ Keine Rechtsberatung. Im Zweifel fragen Sie Ihre Rechtsberatung oder Ihren Verba
 - Was Sie investieren, ist vor allem **Zeit und Regelmäßigkeit**.
 - Messen Sie, lernen Sie, machen Sie weiter.
 
-**Kontakt:** Mohammad Issa · Malya's Film Prod. · Malteserstraße 148, 12277 Berlin · 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu
+**Kontakt:** Mohammad Issa · Malyas Film Prod. · Malteserstraße 148, 12277 Berlin · 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu
 
 ---
 
-*Stand: Entwurf. Pakete, Preise und Umfang (Anzahl Clips, Rechte-Variante) stehen im jeweiligen Angebot.*
+*Pakete, Preise (netto, 19 % Umsatzsteuer, brutto) und Umfang (Anzahl Clips, Rechte-Variante) stehen im jeweiligen Angebot.*

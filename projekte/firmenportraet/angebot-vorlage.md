@@ -1,21 +1,23 @@
 # Firmenporträt mit Host: Pakete und Preise
 
-> **Interner Vermerk, vor dem Druck löschen:** Entwurf, nichts versendet. Preise der Pakete sind von Mohammad bestätigt (13.10.2026). Zusatzoptionen sind "ca."-Preise (Vorschlag), Lieferzeit des Hauptfilms bei A, B, C ist Vorschlag und von Mohammad zu entscheiden. Rechenweg und Annahmen stehen nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen.
+> **Interner Vermerk, vor dem Druck löschen:** Paketpreise von Mohammad bestätigt (13.10.2026). Lieferzeiten und Express-Preis entschieden am 22.10.2026. Zusatzoptionen bleiben "ca."-Preise, verbindlich erst im Einzelangebot. Rechenweg nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen. **Zu prüfen:** Geschäftsadresse und Hamids vollständiger Name stehen noch nicht in `firma/malyas-film-prod.md`; vor Versand dort bestätigen. Fahrtkosten außerhalb Berlins: Satz fehlt (Abschnitt 4).
 
-**Malya's Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
+**Malyas Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer 30/358/506641
 
-Stand: 13.10.2026
+Stand: 11.12.2026
 
 ---
 
 # 1. Die Pakete im Überblick
 
-Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid Gul Estanikzai macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
+Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid Gul Estanikzai, Mitinhaber, macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
+
+Standard sind die bezahlten Pakete **S, B und C**. Den **Pilot (A)** vergeben wir nur auf Einladung und nur an einen Referenzbetrieb.
 
 | | **A: Pilot** | **S: Kompakt** | **B: Standard** | **C: Premium** |
 |---|---|---|---|---|
-| Für wen | erster Betrieb pro Branche, gegen Gegenleistung | Laden, kleine Bäckerei, Einzelbetrieb | Mittelstand, Handwerk, Recruiting | mehrere Stationen, Kampagne |
+| Für wen | ein Referenzbetrieb, nur auf Einladung, gegen Gegenleistung | Laden, kleine Bäckerei, Einzelbetrieb | Mittelstand, Handwerk, Recruiting | mehrere Stationen, Kampagne |
 | Drehtage | 1 | ½ | 1 | 2 |
 | Hauptfilm | 8–12 min | 3–5 min | 8–12 min | 10–15 min |
 | Kurzclips (Shorts/Reels, 9:16) | 3 | 3 | 5 | 10 |
@@ -51,7 +53,7 @@ Warum der Hauptfilm bei A, B und C länger braucht: Ein Film von 8 bis 15 Minute
 
 ## Rabatt für das Showreel-Recht (bei S, B, C)
 
-Erlauben Sie uns, Ausschnitte des fertigen Films als Referenz zu zeigen (Showreel, Website, Social Media von Malya's), gilt **10 % Nachlass auf den Nettopreis**:
+Erlauben Sie uns, Ausschnitte des fertigen Films als Referenz zu zeigen (Showreel, Website, Social Media von Malyas Film Prod.), gilt **10 % Nachlass auf den Netto-Paketpreis** (Zusatzoptionen ausgenommen):
 
 | Paket | Netto | MwSt. 19 % | Brutto |
 |---|---|---|---|
@@ -73,9 +75,16 @@ Das ist freiwillig. Ohne dieses Recht bleibt der volle Preis.
 - Lieferung als MP4 (H.264)
 - Freigabeprozess: Nichts wird ohne Ihre schriftliche Freigabe veröffentlicht
 
-**Dritte Person (Ton oder zweite Kamera):**
+**Team am Dreh: zwei Personen.** Host und Kamera, Ton über Funkmikrofone. Das reicht für die meisten Betriebe.
 
-Bei **B** und **C** ist sie im Preis enthalten und kommt zum Einsatz, wenn der Dreh es erfordert. Bei **S** und **A** setzen wir sie nur ein, wenn die Kriterien zutreffen (bei S als Zusatzoption, siehe Abschnitt 5; bei A trägt Malya's die Kosten).
+**Dritte Person (Ton oder zweite Kamera) nur bei größeren Drehs.** Sie kommt ausschließlich dann dazu, wenn mindestens eines der Kriterien unten zutrifft. Wir legen das im Vorgespräch fest und schreiben es ins Angebot.
+
+| Paket | Wenn der Dreh größer ist |
+|---|---|
+| **S** | Zusatzoption, 300 € netto je Drehtag, 150 € je halbem Tag (Abschnitt 5) |
+| **B** | im Paketpreis abgedeckt, kein Aufpreis |
+| **C** | im Paketpreis enthalten; zwei Drehtage erfüllen das Kriterium Umfang |
+| **A (Pilot)** | Malyas Film Prod. trägt die Kosten |
 
 Der Dreh gilt als größer, wenn mindestens eines davon zutrifft:
 
@@ -85,7 +94,7 @@ Der Dreh gilt als größer, wenn mindestens eines davon zutrifft:
 | Mehrere Räume oder Orte | mehr als 2 getrennte Drehräume oder Orte an einem Drehtag |
 | Statisten oder größere Gruppen | ab ca. 5 Personen gleichzeitig im Bild |
 | Schwieriger Ton | Maschinenlärm, mehrere Personen müssen gleichzeitig verkabelt werden |
-| Umfang | 2 Drehtage oder mehr (Paket C) |
+| Umfang | 2 Drehtage oder mehr (Paket C oder gebuchter Zusatzdrehtag) |
 
 ---
 
@@ -94,12 +103,12 @@ Der Dreh gilt als größer, wenn mindestens eines davon zutrifft:
 | | **A: Pilot** | **S, B, C (bezahlt)** |
 |---|---|---|
 | Ihr Recht | einfaches, nicht ausschließliches Nutzungsrecht für Ihre eigenen Kanäle: Website, Karriereseite, Social Media, Stellenanzeigen, Messen, interne Nutzung; unbefristet, weltweit | **ausschließliches** Nutzungsrecht für dieselben Zwecke, dazu Werbeschaltungen (Paid Ads) von Ihnen; unbefristet, räumlich unbeschränkt; gilt nach vollständiger Zahlung |
-| Recht von Malya's | volle Nutzungsrechte an allen Aufnahmen und Schnittfassungen: eigener Kanal, Showreel, Website, Social Media, Akquise, Wettbewerbe; zeitlich und räumlich unbeschränkt | Urheberrecht und Rohmaterial bleiben bei Malya's. **Showreel-/Kanalrecht** (Referenz, Website, Social Media) als Option gegen 10 % Nachlass; ohne Option nur Ausschnitte nach Ihrer Freigabe |
-| Rohmaterial | bleibt bei Malya's | Herausgabe nur auf Anfrage und gegen Aufpreis |
+| Recht von Malyas Film Prod. | volle Nutzungsrechte an allen Aufnahmen und Schnittfassungen: eigener Kanal, Showreel, Website, Social Media, Akquise, Wettbewerbe; zeitlich und räumlich unbeschränkt | Urheberrecht und Rohmaterial bleiben bei Malyas Film Prod.. **Showreel-/Kanalrecht** (Referenz, Website, Social Media) als Option gegen 10 % Nachlass; ohne Option nur Ausschnitte nach Ihrer Freigabe |
+| Rohmaterial | bleibt bei Malyas Film Prod. | Herausgabe nur auf Anfrage und gegen Aufpreis |
 | Personen im Bild | Einwilligung jeder erkennbaren Person liegt vor Veröffentlichung vor | dito |
 | Musik | lizenziert oder lizenzfrei, Nachweis auf Anfrage | dito |
 
-Wird der Film auf dem Kanal von Malya's veröffentlicht und gibt es dafür eine Gegenleistung (Pilot), kennzeichnen wir ihn als Werbung bzw. Kooperation.
+Wird der Film auf dem Kanal von Malyas Film Prod. veröffentlicht und gibt es dafür eine Gegenleistung (Pilot oder Nachlass für das Showreel-Recht), kennzeichnen wir ihn als Werbung bzw. Kooperation.
 
 ---
 
@@ -116,6 +125,7 @@ Wird der Film auf dem Kanal von Malya's veröffentlicht und gibt es dafür eine 
 | Mitwirkung | Fragebogen, feste Ansprechperson, Zugang zu den Drehorten, Einwilligungen der gezeigten Personen. Verzögert sich etwas auf Ihrer Seite, verschiebt sich die Lieferung entsprechend |
 | Stornierung (bezahlte Pakete) | bis 14 Tage vor Dreh kostenfrei (Anzahlung wird erstattet) · bis 7 Tage vor Dreh 25 % des Preises · danach 50 % |
 | Stornierung (Pilot) | bis 7 Tage vor Dreh kostenfrei, danach Erstattung nachgewiesener barer Kosten |
+| Anfahrt | innerhalb Berlins im Preis enthalten. Außerhalb Berlins: Fahrtkosten nach Aufwand, im Einzelangebot beziffert **[Satz zu prüfen]** |
 | Wetter, Krankheit, höhere Gewalt | Ersatztermin nach Absprache |
 | Vertragsgrundlage | Produktionsvereinbarung, wird mit dem Angebot ausgehändigt |
 
@@ -125,20 +135,20 @@ Wird der Film auf dem Kanal von Malya's veröffentlicht und gibt es dafür eine 
 
 # 5. Zusatzoptionen
 
-Alle Preise sind **netto, ca.** zuzüglich 19 % MwSt. Verbindlich werden sie mit dem schriftlichen Angebot für Ihren Dreh.
+Alle Preise sind **ca.-Preise**: netto, 19 % Umsatzsteuer und brutto getrennt ausgewiesen. Verbindlich werden sie mit dem schriftlichen Angebot für Ihren Dreh.
 
-| Option | Was Sie bekommen | Preis netto, ca. |
-|---|---|---|
-| **Drohne außen** | Luftaufnahmen der Außenanlage. Nur wo es rechtlich zulässig ist: kein Flug über Menschenansammlungen, keine Naturschutzgebiete, Prüfung der Flugzone vor jedem Flug. Entfällt der Flug, entfällt der Preis | 400 € |
-| **Weitere Shorts/Reels** | zusätzliche Kurzclips 9:16 mit Untertiteln aus dem vorhandenen Material | 95 € je Short, 3er-Paket 280 € |
-| **Fotopaket** | bearbeitete Fotos vom Drehtag (Team, Betrieb, Produkt) | 10 Fotos 230 €, 20 Fotos 330 € |
-| **Untertitel zweite Sprache** | z. B. Englisch für Hauptfilm und die Shorts des Pakets; Übersetzung liefern Sie, oder wir stimmen den Aufwand ab | 190 € |
-| **Gestaltete Thumbnails** | Vorschaubilder für YouTube und Karriereseite | 40 € je Thumbnail |
-| **Zusätzlicher Drehtag** | Dreh mit Host, Kamera, Funkmikrofonen und Anfahrt. Schnitt des zusätzlichen Materials nach Aufwand (Schnitttag ca. 375 €) | ganzer Tag 1.100 €, halber Tag 550 € |
-| **Dritte Person / zweite Kamera** | Ton oder zweite Kamera bei größeren Drehs (bei S und A, bei B und C bereits enthalten) | 300 € je Drehtag, halber Tag 150 € |
-| **Express- oder Wochenend-Lieferung** | Lieferung am Folgetag nach dem Dreh oder am Wochenende, soweit die Terminlage es zulässt | 375 € |
-| **Musiklizenz** | gewünschter Titel aus einer Musikbibliothek. Lizenzkosten des Anbieters geben wir ohne Aufschlag weiter, dazu der Aufwand für Auswahl und Einbau | Lizenzkosten nach Anbieter + 95 € |
-| **Weitere Korrekturschleife** | je zusätzliche Schleife, nach Aufwand | ab 190 € |
+| Option | Was Sie bekommen | Netto, ca. | MwSt. 19 % | Brutto, ca. |
+|---|---|---|---|---|
+| **Drohne außen** | Luftaufnahmen der Außenanlage. Nur wo es rechtlich zulässig ist: kein Flug über Menschenansammlungen, keine Naturschutzgebiete, Prüfung der Flugzone vor jedem Flug. Entfällt der Flug, entfällt der Preis | 400,00 € | 76,00 € | 476,00 € |
+| **Weitere Shorts/Reels** | zusätzliche Kurzclips 9:16 mit Untertiteln aus dem vorhandenen Material | je Short 95,00 €<br>3er-Paket 280,00 € | 18,05 €<br>53,20 € | je Short 113,05 €<br>3er-Paket 333,20 € |
+| **Fotopaket** | bearbeitete Fotos vom Drehtag (Team, Betrieb, Produkt) | 10 Fotos 230,00 €<br>20 Fotos 330,00 € | 43,70 €<br>62,70 € | 10 Fotos 273,70 €<br>20 Fotos 392,70 € |
+| **Untertitel zweite Sprache** | z. B. Englisch für Hauptfilm und die Shorts des Pakets; Übersetzung liefern Sie, oder wir stimmen den Aufwand ab | 190,00 € | 36,10 € | 226,10 € |
+| **Gestaltete Thumbnails** | Vorschaubilder für YouTube und Karriereseite | je Thumbnail 40,00 € | 7,60 € | je Thumbnail 47,60 € |
+| **Zusätzlicher Drehtag** | Dreh mit Host, Kamera, Funkmikrofonen und Anfahrt innerhalb Berlins. Schnitt des zusätzlichen Materials nach Aufwand (Schnitttag ca. 375,00 € netto, 446,25 € brutto) | ganzer Tag 1.100,00 €<br>halber Tag 550,00 € | 209,00 €<br>104,50 € | ganzer Tag 1.309,00 €<br>halber Tag 654,50 € |
+| **Dritte Person / zweite Kamera** | Ton oder zweite Kamera, nur bei größeren Drehs nach den Kriterien in Abschnitt 2. Als Zusatz buchbar bei S; bei B und C abgedeckt, beim Pilot trägt Malyas Film Prod. die Kosten | je Drehtag 300,00 €<br>halber Tag 150,00 € | 57,00 €<br>28,50 € | je Drehtag 357,00 €<br>halber Tag 178,50 € |
+| **Express- oder Wochenend-Lieferung** | Lieferung am Folgetag nach dem Dreh oder am Wochenende, soweit die Terminlage es zulässt | 375,00 € | 71,25 € | 446,25 € |
+| **Musiklizenz** | gewünschter Titel aus einer Musikbibliothek. Lizenzkosten des Anbieters geben wir ohne Aufschlag weiter, dazu der Aufwand für Auswahl und Einbau | Lizenz nach Anbieter + 95,00 € | 18,05 € | Lizenz nach Anbieter + 113,05 € |
+| **Weitere Korrekturschleife** | je zusätzliche Schleife, nach Aufwand | ab 190,00 € | 36,10 € | ab 226,10 € |
 
 ---
 
@@ -152,7 +162,7 @@ Alle Preise sind **netto, ca.** zuzüglich 19 % MwSt. Verbindlich werden sie mit
 | 4. Dreh | Host führt, Mitarbeitende zeigen und erklären. Wir richten uns nach Ihrem Betriebsablauf |
 | 5. Schnitt und Lieferung | Shorts zuerst, dann Hauptfilm (siehe Lieferzeit) |
 | 6. Korrektur und Freigabe | Sie schicken gebündeltes Feedback, wir setzen um, Sie geben schriftlich frei |
-| 7. Veröffentlichung | durch Sie. Bei Option Showreel-Recht zusätzlich durch Malya's |
+| 7. Veröffentlichung | durch Sie. Bei Option Showreel-Recht zusätzlich durch Malyas Film Prod. |
 
 ---
 
@@ -172,7 +182,8 @@ Welche Wege es gibt, den fertigen Film zu verbreiten, steht in [Reichweite: Mög
 > [Output-Zeile]
 > Preis netto [Betrag] € · MwSt. 19 % [Betrag] € · **brutto [Betrag] €**
 > Option Showreel-/Kanalrecht: ☐ ja (10 % Nachlass: netto [Betrag] €, brutto [Betrag] €) ☐ nein
-> Zusatzoptionen: [Auswahl mit ca.-Preis, netto]
+> Zusatzoptionen: [Auswahl] netto [Betrag] € · MwSt. 19 % [Betrag] € · brutto [Betrag] €
+> **Gesamt:** netto [Betrag] € · MwSt. 19 % [Betrag] € · **brutto [Betrag] €**
 > Zahlung: 50 % bei Auftrag, Rest bei Abnahme, Zahlungsziel 14 Tage.
 > Lieferzeit: [aus Tabelle, Abschnitt 1].
 >
@@ -182,4 +193,4 @@ Welche Wege es gibt, den fertigen Film zu verbreiten, steht in [Reichweite: Mög
 
 ---
 
-*Auf Wunsch vermitteln wir einen Partner für bezahlte Werbung (Ads), je nach Budget. Preis auf Anfrage.*
+*Auf Wunsch vermitteln wir einen Partner für bezahlte Werbung (Ads), je nach Budget. Dessen Preis vereinbaren Sie direkt mit ihm.*
