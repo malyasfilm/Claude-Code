@@ -2,7 +2,7 @@
 
 > **Status 2026-12-11:** Die Clips lagen nur im Container der Vorsitzung und waren dort verloren
 > (OpenArt-Projekt „Diego“: 0 Creations, ElevenLabs-Flows: keine Video-Nodes).
-> 10 von 11 geprüften Clips wurden vom Nutzer neu hochgeladen (siehe Katalog unten). Audio steht noch aus.
+> Alle 11 geprüften Clips wurden vom Nutzer neu hochgeladen (siehe Katalog unten). Audio steht noch aus.
 
 ## Ablage-Regel (neu)
 Renders -> OpenArt-Projekt „Diego“. Repo enthält nur Metadaten/Prompts. Nie `clips/` committen.
@@ -24,11 +24,12 @@ Renders -> OpenArt-Projekt „Diego“. Repo enthält nur Metadaten/Prompts. Nie
 - [ ] Weinen glaubwürdig (Fenster-Trio)
 - [ ] 30 fps
 
-## Clip-Katalog (nur Metadaten, Stand 2026-12-11, 10 Clips wieder vorhanden)
+## Clip-Katalog (nur Metadaten, Stand 2026-12-11, 11 Clips wieder vorhanden)
 Technik bei allen: H.264, 1080x1920 (9:16), 30 fps, ohne Tonspur.
 
 | Datei | Länge | Inhalt | QA |
 |---|---|---|---|
+| S1_Strasse_Nacht_folgend | 7 s | Verfolger-Kamera hinter Diego, geht die Lampen-Flucht entlang, beleuchteter Kiosk | ok, Gesicht nie sichtbar, Straße passt zu S2/S4/S5 |
 | S2_Strasse_Nacht_stehend | 7 s | Diego von hinten, steht, geht dann weg, lange Lampen-Flucht | ok, Gesicht nie sichtbar |
 | S3_Strasse_Nacht_Aufsicht | 6 s | Vogelperspektive, Diego geht auf Kamera zu, verlässt rechts das Bild | Gesicht prüfen bei ca. 4–5,5 s; Straße weicht ab (Gebäude schließt die Straße) |
 | S4_Paar_Nacht_gehend | 8 s | Paar von hinten, geht, cremefarbener Schal | ok, Straße passt zu S2/S5 |
@@ -42,5 +43,5 @@ Technik bei allen: H.264, 1080x1920 (9:16), 30 fps, ohne Tonspur.
 
 **Konsistenz Konzert-Fahrzeug: nicht gegeben.** K1 trägt Dachscheinwerfer, K2 ist eine G-Klasse ohne Dachlichter, K3 zeigt im Hintergrund einen Defender-artigen Wagen. Vorschlag: im Schnitt nie K1/K2/K3 in direkter Folge zeigen oder K3 neu rendern.
 
-Fehlend von den 11 geprüften: nur der vermutete Straßen-Clip „S1“. Die 6 Auto-/Hallen-Clips und die übrigen der 25+ sind ein eigener Satz und liegen nicht vor.
+Alle 11 geprüften Clips liegen wieder vor. Die 6 Auto-/Hallen-Clips und die übrigen der 25+ sind ein eigener Satz und liegen nicht vor.
 Original-Dateien liegen auf dem Rechner des Nutzers (`…\Claude\projekte\diego\clips`, `…\audio`).
