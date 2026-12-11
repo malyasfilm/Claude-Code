@@ -18,6 +18,7 @@ verfügbar wird. Ohne diesen Schritt ist es nach Sitzungsende verloren.
 | `projekte/analysen/profitabilitaet.md` | Rangfolge der sieben Geschäftsideen |
 | `projekte/firmenportraet/entscheidungen.md` | Firmenporträt-Projekt |
 | `projekte/diego/entscheidungen.md` | Diego-Projekt |
+| `projekte/czerr/` | Bäckerei Czerr, Videocontent-Pilot (Übersicht in `README.md`) |
 
 ## Die neun Rollen
 
