@@ -1,0 +1,7 @@
+# Clips gehören NICHT ins Repo (GitHub: 100 MB/Datei, Repo < 1 GB).
+# Ablage: OpenArt-Projekt "Diego". Hier nur Metadaten (MATERIAL.md).
+clips/*
+!clips/.gitkeep
+*.mp4
+*.mov
+*.wav
