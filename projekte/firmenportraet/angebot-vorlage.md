@@ -1,17 +1,17 @@
 # Firmenporträt mit Host: Pakete und Preise
 
-> **Interner Vermerk, vor dem Druck löschen:** Paketpreise von Mohammad bestätigt (13.10.2026). Lieferzeiten und Express-Preis entschieden am 22.10.2026. Zusatzoptionen bleiben "ca."-Preise, verbindlich erst im Einzelangebot. Rechenweg nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen. **Zu prüfen:** Geschäftsadresse und Hamids vollständiger Name stehen noch nicht in `firma/malyas-film-prod.md`; vor Versand dort bestätigen. Fahrtkosten außerhalb Berlins: Satz fehlt (Abschnitt 4).
+> **Interner Vermerk, vor dem Druck löschen:** Paketpreise von Mohammad bestätigt (13.10.2026). Lieferzeiten und Express-Preis entschieden am 22.10.2026. Zusatzoptionen bleiben "ca."-Preise, verbindlich erst im Einzelangebot. Rechenweg nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen. Adresse, Hamids Name und Fahrtkostenpauschale bestätigt am 12.12.2026.
 
 **Malyas Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer 30/358/506641
 
-Stand: 11.12.2026
+Stand: 12.12.2026
 
 ---
 
 # 1. Die Pakete im Überblick
 
-Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid Gul Estanikzai, Mitinhaber, macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
+Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid Estanikzai, Mitinhaber, macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
 
 Standard sind die bezahlten Pakete **S, B und C**. Den **Pilot (A)** vergeben wir nur auf Einladung und nur an einen Referenzbetrieb.
 
@@ -70,7 +70,7 @@ Das ist freiwillig. Ohne dieses Recht bleibt der volle Preis.
 **Immer enthalten:**
 
 - Vorgespräch und Fragebogen vor dem Dreh
-- Dreh mit Host (Mohammad Issa) und Kamera (Hamid Gul Estanikzai), Funkmikrofone für Ton
+- Dreh mit Host (Mohammad Issa) und Kamera (Hamid Estanikzai), Funkmikrofone für Ton
 - Schnitt, Color Grading, Ton, Untertitel (eingebrannt plus SRT-Datei)
 - Lieferung als MP4 (H.264)
 - Freigabeprozess: Nichts wird ohne Ihre schriftliche Freigabe veröffentlicht
@@ -125,7 +125,7 @@ Wird der Film auf dem Kanal von Malyas Film Prod. veröffentlicht und gibt es da
 | Mitwirkung | Fragebogen, feste Ansprechperson, Zugang zu den Drehorten, Einwilligungen der gezeigten Personen. Verzögert sich etwas auf Ihrer Seite, verschiebt sich die Lieferung entsprechend |
 | Stornierung (bezahlte Pakete) | bis 14 Tage vor Dreh kostenfrei (Anzahlung wird erstattet) · bis 7 Tage vor Dreh 25 % des Preises · danach 50 % |
 | Stornierung (Pilot) | bis 7 Tage vor Dreh kostenfrei, danach Erstattung nachgewiesener barer Kosten |
-| Anfahrt | innerhalb Berlins im Preis enthalten. Außerhalb Berlins: Fahrtkosten nach Aufwand, im Einzelangebot beziffert **[Satz zu prüfen]** |
+| Anfahrt | innerhalb Berlins im Preis enthalten. Außerhalb Berlins: Fahrtkostenpauschale 150,00 € netto je Drehtag (28,50 € MwSt., 178,50 € brutto) |
 | Wetter, Krankheit, höhere Gewalt | Ersatztermin nach Absprache |
 | Vertragsgrundlage | Produktionsvereinbarung, wird mit dem Angebot ausgehändigt |
 
@@ -144,7 +144,7 @@ Alle Preise sind **ca.-Preise**: netto, 19 % Umsatzsteuer und brutto getrennt au
 | **Fotopaket** | bearbeitete Fotos vom Drehtag (Team, Betrieb, Produkt) | 10 Fotos 230,00 €<br>20 Fotos 330,00 € | 43,70 €<br>62,70 € | 10 Fotos 273,70 €<br>20 Fotos 392,70 € |
 | **Untertitel zweite Sprache** | z. B. Englisch für Hauptfilm und die Shorts des Pakets; Übersetzung liefern Sie, oder wir stimmen den Aufwand ab | 190,00 € | 36,10 € | 226,10 € |
 | **Gestaltete Thumbnails** | Vorschaubilder für YouTube und Karriereseite | je Thumbnail 40,00 € | 7,60 € | je Thumbnail 47,60 € |
-| **Zusätzlicher Drehtag** | Dreh mit Host, Kamera, Funkmikrofonen und Anfahrt innerhalb Berlins. Schnitt des zusätzlichen Materials nach Aufwand (Schnitttag ca. 375,00 € netto, 446,25 € brutto) | ganzer Tag 1.100,00 €<br>halber Tag 550,00 € | 209,00 €<br>104,50 € | ganzer Tag 1.309,00 €<br>halber Tag 654,50 € |
+| **Zusätzlicher Drehtag** | Dreh mit Host, Kamera, Funkmikrofonen und Anfahrt innerhalb Berlins (außerhalb zuzüglich Fahrtkostenpauschale). Schnitt des zusätzlichen Materials nach Aufwand (Schnitttag ca. 375,00 € netto, 446,25 € brutto) | ganzer Tag 1.100,00 €<br>halber Tag 550,00 € | 209,00 €<br>104,50 € | ganzer Tag 1.309,00 €<br>halber Tag 654,50 € |
 | **Dritte Person / zweite Kamera** | Ton oder zweite Kamera, nur bei größeren Drehs nach den Kriterien in Abschnitt 2. Als Zusatz buchbar bei S; bei B und C abgedeckt, beim Pilot trägt Malyas Film Prod. die Kosten | je Drehtag 300,00 €<br>halber Tag 150,00 € | 57,00 €<br>28,50 € | je Drehtag 357,00 €<br>halber Tag 178,50 € |
 | **Express- oder Wochenend-Lieferung** | Lieferung am Folgetag nach dem Dreh oder am Wochenende, soweit die Terminlage es zulässt | 375,00 € | 71,25 € | 446,25 € |
 | **Musiklizenz** | gewünschter Titel aus einer Musikbibliothek. Lizenzkosten des Anbieters geben wir ohne Aufschlag weiter, dazu der Aufwand für Auswahl und Einbau | Lizenz nach Anbieter + 95,00 € | 18,05 € | Lizenz nach Anbieter + 113,05 € |

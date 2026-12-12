@@ -2,14 +2,14 @@
 
 > **Interner Vermerk, vor dem Druck löschen:** Entwurf, nicht versendet. Mohammad gibt frei und überbringt das Angebot nach dem Telefonat bzw. dem Vor-Ort-Gespräch. Alle Felder in [eckigen Klammern] und alle [zu klären] sind unbelegt und vor Versand zu füllen oder zu streichen. Belegte Fakten stammen aus `zielkunden.csv` (Zeile Czerr, Quelle Website/Ausbildungsseite) – nichts dazuerfinden. Vereinbarung (`pilot-vereinbarung.md`) juristisch prüfen lassen. Steuerliche Behandlung des Pilots (Leistungsaustausch) mit Steuerberatung klären. Backstuben-Dreh mit Karim planen (`drehgenehmigung-checkliste.md`). Hinweis aus `kalkulation-intern.md` Abschnitt 8: Bei 7–8 Filialen und belegtem Ausbildungsbedarf wäre als bezahlte Alternative eher Paket B als Paket S passend – Mohammad hat für Czerr Paket S bestätigt, Paket B bleibt als Upgrade im Gespräch.
 
-**Malya's Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
+**Malyas Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer 30/358/506641
 
 | | |
 |---|---|
 | **Angebot Nr.** | [AN-2026-___] |
-| **Datum** | 21.10.2026 |
-| **Gültig bis** | 04.11.2026 (14 Tage) |
+| **Datum** | 12.12.2026 |
+| **Gültig bis** | 26.12.2026 (14 Tage) |
 | **An** | Konditorei Czerr GmbH & Co. KG (Naturbäckerei Czerr), z. H. [Toni Czerr (Inhaber/Ausbilder, Bäcker und Konditor) ODER Katja Czerr (Fachverkauf) – Ansprechperson vor Versand festlegen], Berliner Str. 19, 10715 Berlin |
 | **Paket** | A: Pilot, 0 € gegen Gegenleistung |
 
@@ -17,7 +17,7 @@
 
 # 1. Worum es geht
 
-Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube, Konditorei und Verkauf führen und stellt die einfachen Fragen: Wer steht wann auf, wie wird aus Teig ein Brötchen, wie entsteht aus Masse, Füllung und Creme eine Torte, wie kommt beides in die Theke? Hamid Gul Estanikzai filmt. Daraus entstehen ein Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
+Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube, Konditorei und Verkauf führen und stellt die einfachen Fragen: Wer steht wann auf, wie wird aus Teig ein Brötchen, wie entsteht aus Masse, Füllung und Creme eine Torte, wie kommt beides in die Theke? Hamid Estanikzai filmt. Daraus entstehen ein Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
 
 Der Pilot kostet Sie kein Geld. Als Gegenleistung bekommen wir Nutzungsrechte und ein ehrliches Wort von Ihnen (Abschnitt 7).
 
@@ -31,7 +31,7 @@ Der Pilot kostet Sie kein Geld. Als Gegenleistung bekommen wir Nutzungsrechte un
 |---|---|
 | Drehtag | 1 Drehtag am [Datum Dreh], Beginn [Uhrzeit – Backstube meist früh morgens oder nachts; Startzeit mit der Backstubenleitung festlegen] |
 | Drehorte | Backstube, Ofenbereich, Konditorei, Verkaufsraum/Theke. Standort: [Backstube/Produktion – Adresse zu klären, Berliner Str. 19 ist Sitz/Filiale] · Filiale für die Thekenszene: [zu klären, 7–8 Filialen vorhanden] |
-| Team am Dreh | Mohammad Issa (Host und Regie), Hamid Gul Estanikzai (Kamera), Funkmikrofone für Ton. Dritte Person nur bei größerem Dreh (mehr als 3 Sprechende, mehr als 2 Drehorte am Tag, ab ca. 5 Personen im Bild, Maschinenlärm von Knet-, Misch- und Ofenanlagen); die Kosten trägt Malya's |
+| Team am Dreh | Mohammad Issa (Host und Regie), Hamid Estanikzai (Kamera), Funkmikrofone für Ton. Dritte Person nur bei größerem Dreh (mehr als 3 Sprechende, mehr als 2 Drehorte am Tag, ab ca. 5 Personen im Bild, Maschinenlärm von Knet-, Misch- und Ofenanlagen); die Kosten trägt Malyas Film Prod. |
 | Hauptfilm | 8–12 min, 16:9 |
 | Kurzclips | 3 Shorts, 9:16, mit Untertiteln |
 | Untertitel | eingebrannt plus SRT-Datei |
@@ -86,7 +86,7 @@ Was wir über Czerr wissen (aus Ihrer Website und Ihrer Ausbildungsseite): Teige
 | 3. Dreh | 1 Tag, wir richten uns nach dem Backstuben-Takt |
 | 4. Lieferung | Kurzclips zuerst, dann Hauptfilm (Abschnitt 5) |
 | 5. Korrektur und Freigabe | gebündeltes Feedback in einer Runde, Sie geben schriftlich frei (E-Mail genügt) |
-| 6. Veröffentlichung | durch Sie auf Ihren Kanälen; durch Malya's auf dem eigenen Kanal mit Kennzeichnung als Kooperation |
+| 6. Veröffentlichung | durch Sie auf Ihren Kanälen; durch Malyas Film Prod. auf dem eigenen Kanal mit Kennzeichnung als Kooperation |
 
 ---
 
@@ -115,7 +115,7 @@ Kosten für Zusatzoptionen entstehen nur auf Ihre schriftliche Beauftragung.
 
 # 7. Gegenleistung (Pilot)
 
-1. **Nutzungsrechte für Malya's:** Wir dürfen den Film auf unserem Kanal, auf der Website, im Showreel und für unsere Akquise nutzen, zeitlich und räumlich unbeschränkt. Sie erhalten ein einfaches Nutzungsrecht für Ihre eigenen Kanäle (Website, Karriereseite, Social Media, Stellenanzeigen, Ausbildungsmessen, interne Nutzung), unbefristet. Das Rohmaterial bleibt bei Malya's.
+1. **Nutzungsrechte für Malyas Film Prod.:** Wir dürfen den Film auf unserem Kanal, auf der Website, im Showreel und für unsere Akquise nutzen, zeitlich und räumlich unbeschränkt. Sie erhalten ein einfaches Nutzungsrecht für Ihre eigenen Kanäle (Website, Karriereseite, Social Media, Stellenanzeigen, Ausbildungsmessen, interne Nutzung), unbefristet. Das Rohmaterial bleibt bei Malyas Film Prod..
 2. **Testimonial:** ein kurzer Satz oder ein 30-Sekunden-Statement zur Zusammenarbeit. Den Wortlaut geben Sie frei. Es muss Ihre tatsächliche Meinung sein.
 3. **Zwei Empfehlungen:** Sie stellen uns bei zwei Betrieben vor, die Sie persönlich kennen. Kontaktdaten geben Sie nur mit Einverständnis der Empfohlenen weiter.
 4. **Bitte um Google-Bewertung:** Nach Abnahme dürfen wir Sie um eine ehrliche Bewertung bitten. Das ist freiwillig, ohne Vorgabe zu Inhalt oder Sternen, und nichts hängt davon ab.
@@ -126,7 +126,7 @@ Wenn Sie lieber zahlen als Rechte abgeben, steht Ihnen das Paket S offen (`angeb
 
 # 8. Hinweise
 
-- Wir liefern Produktion und Schnitt. **Reichweite, Aufrufe oder Bewerbungszahlen können wir nicht zusagen.** Veröffentlichung und Verbreitung liegen bei Ihnen und bei Malya's.
+- Wir liefern Produktion und Schnitt. **Reichweite, Aufrufe oder Bewerbungszahlen können wir nicht zusagen.** Veröffentlichung und Verbreitung liegen bei Ihnen und bei Malyas Film Prod..
 - Nichts wird ohne Ihre schriftliche Freigabe veröffentlicht.
 - Absage des Drehtermins: Beide Seiten können bis 7 Tage vor dem Dreh kostenfrei zurücktreten. Danach erstatten Sie nachgewiesene, bereits angefallene bare Kosten.
 - Bei Krankheit oder höherer Gewalt vereinbaren wir einen Ersatztermin.
@@ -136,7 +136,7 @@ Wenn Sie lieber zahlen als Rechte abgeben, steht Ihnen das Paket S offen (`angeb
 
 # 9. Annahme
 
-Hiermit nehme ich das Angebot Nr. [AN-2026-___] vom 21.10.2026 (Paket A: Pilot) für die Konditorei Czerr GmbH & Co. KG an und bin mit den Gegenleistungen in Abschnitt 7 einverstanden.
+Hiermit nehme ich das Angebot Nr. [AN-2026-___] vom 12.12.2026 (Paket A: Pilot) für die Konditorei Czerr GmbH & Co. KG an und bin mit den Gegenleistungen in Abschnitt 7 einverstanden.
 
 Drehtermin (Wunsch): [Datum Dreh, Uhrzeit]
 Standort Backstube/Produktion: ______________________
@@ -146,4 +146,4 @@ Ort, Datum: ______________________
 
 Unterschrift [Name, Funktion] (Konditorei Czerr GmbH & Co. KG): ______________________
 
-Für Malya's Film Prod.: ______________________ Mohammad Issa
+Für Malyas Film Prod.: ______________________ Mohammad Issa
