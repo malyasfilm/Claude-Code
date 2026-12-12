@@ -1,14 +1,12 @@
-# Nachfass-Mail an die Naturbäckerei Czerr
+# Nachfass-Mail an die Naturbäckerei Czerr (nach dem Telefonat)
 
-> **ENTFÄLLT (12.12.2026).** Mohammad hat Czerr nach dem 23.10.2026 bereits angerufen. Diese Mail wird nicht verschickt. Der Text bleibt nur als Vorlage liegen. Weiter geht es telefonisch mit `anrufleitfaden-czerr-nachfass.md`.
+Stand: 12.12.2026. Entwurf, **nicht versendet**. Versand erst nach Freigabe durch Mohammad.
 
-Stand: 11.12.2026, Signatur korrigiert am 12.12.2026. Entwurf, nicht versendet.
-
-**Bezug:** Anfrage vom 23.10.2026 (Text: `email-czerr-anfrage-2026-10-23.md`), keine Antwort, kein Bounce (Postfach überwacht bis 06.11.2026).
-**Versand als Antwort im selben Gmail-Thread**, damit Herr Czerr die erste Mail direkt darunter sieht.
-**An:** info@czerr.de, torte@czerr.de (dieselben Empfänger wie am 23.10.)
+**Lage:** Anfrage per Mail am 23.10.2026, keine Antwort. Danach hat Mohammad angerufen. Antwort von Czerr: **„eventuell, aber bitte per E-Mail“**. Diese Mail liefert, was am Telefon erbeten wurde: alle Eckdaten zum Entscheiden, ohne dass jemand nachfragen muss.
+**Versand als Antwort im Gmail-Thread vom 23.10.**, damit die erste Mail darunter steht.
+**An:** info@czerr.de, torte@czerr.de (wie am 23.10.)
 **Absender:** malyasfilm@gmail.com
-**Anhang:** keiner
+**Anhang:** Pilot-Angebot als PDF, **nur in neu datierter Fassung** (das alte galt bis 04.11.2026). Liegt es nicht rechtzeitig vor, den Satz zum Anhang streichen.
 **Versand:** Montag, 14.12.2026, zwischen 13 und 15 Uhr (nach dem Morgengeschäft)
 
 ---
@@ -17,9 +15,9 @@ Stand: 11.12.2026, Signatur korrigiert am 12.12.2026. Entwurf, nicht versendet.
 
 > Re: Pilotprojekt Videoporträt – z. Hd. Herrn Toni Czerr (wie telefonisch angekündigt)
 
-Falls du nicht aus dem Thread antwortest, sondern neu schreibst:
+Bei neuer Mail statt Antwort im Thread:
 
-> Pilotfilm für Ihre Ausbildung – Termin im Januar?
+> Pilotfilm Naturbäckerei Czerr – die Eckdaten, wie telefonisch gewünscht
 
 ---
 
@@ -27,16 +25,27 @@ Falls du nicht aus dem Thread antwortest, sondern neu schreibst:
 
 Guten Tag Herr Czerr,
 
-am 23. Oktober habe ich Ihnen nach meinem Anruf in Ihrem Betrieb mein Pilotprojekt vorgestellt: ein Film über Ihre Naturbäckerei, für Sie kostenlos.
+vielen Dank für das Telefonat. Wie gewünscht, hier alle Eckdaten zum Pilotfilm über Ihre Naturbäckerei auf einen Blick.
 
-Ihr Nutzen in einem Satz: Bewerberinnen und Bewerber sehen, wie die Ausbildung zum Bäcker, Konditor und Fachverkäufer bei Ihnen wirklich aussieht, in Ihrer eigenen Backstube. Den fertigen Film setzen Sie frei auf Ihrer Website, in Social Media und in Ihren Stellenanzeigen ein.
+**Was Sie bekommen**
+- Einen Hauptfilm von 8 bis 12 Minuten über Ihre Backstube, Konditorei und Theke, mit dem Schwerpunkt Ausbildung zum Bäcker, Konditor und Fachverkäufer.
+- Drei Kurzclips im Hochformat mit Untertiteln für Instagram, TikTok und Ihre Karriereseite.
+- Das Recht, Film und Clips unbefristet auf Ihrer Website, in Social Media, in Stellenanzeigen und auf Ausbildungsmessen einzusetzen.
 
-Der Dezember ist für eine Bäckerei die stärkste Zeit des Jahres. Deshalb zwei Vorschläge:
+**Was es Sie kostet**
+- 0 Euro.
+- Im Gegenzug zeigen wir den Film als Referenz, und Sie geben uns ein kurzes Statement zur Zusammenarbeit, dessen Wortlaut Sie freigeben.
 
-1. Ein Telefonat von 10 Minuten, noch vor Weihnachten, zu einer Uhrzeit Ihrer Wahl.
-2. Ein Besuch von 20 Minuten bei Ihnen vor Ort, ohne Kamera: Dienstag, 12. Januar, oder Mittwoch, 13. Januar 2027, jeweils um 11 Uhr. Ich stelle Ihnen Ablauf und Fragen vor, Sie entscheiden danach.
+**Ihr Aufwand**
+- Ein Vorgespräch von 20 Minuten bei Ihnen vor Ort, ohne Kamera.
+- Ein Drehtag, der sich nach dem Takt Ihrer Backstube richtet. Gefilmt wird nur, was Sie freigeben. Wer nicht ins Bild möchte, bleibt draußen.
+- Eine gebündelte Korrekturrunde. Veröffentlicht wird erst nach Ihrer schriftlichen Freigabe.
 
-Eine kurze Antwort mit Ihrem Wunschtermin genügt. Erreicht mich bis dahin nichts, rufe ich am Donnerstag, 7. Januar, vormittags kurz an. Besteht kein Interesse, reicht ein kurzes Nein. Dann melde ich mich nicht wieder.
+**Lieferung:** die Kurzclips 4 bis 5 Werktage nach dem Dreh, der Hauptfilm bis 10 Werktage nach dem Dreh.
+
+Im Anhang finden Sie das Pilot-Angebot mit allen Einzelheiten.
+
+Der Dezember ist für Sie die stärkste Zeit des Jahres. Deshalb schlage ich das Vorgespräch für Januar vor: Dienstag, 12. Januar, oder Mittwoch, 13. Januar 2027, jeweils um 11 Uhr. Eine kurze Antwort mit Ihrem Wunschtermin genügt. Besteht kein Interesse, reicht auch ein kurzes Nein.
 
 Mit freundlichen Grüßen
 
@@ -50,15 +59,15 @@ malyasfilm@gmail.com · www.malyasfilm.eu
 
 ## Vor dem Senden prüfen
 
+- **Anhang:** nur das neu datierte Pilot-Angebot (neue Angebotsnummer, neues Datum, Ansprechperson Toni Czerr, Lieferzeit eingetragen). Interne Vermerke vorher löschen. Kein Paket-S-Angebot anhängen, der Preis kommt erst im Gespräch.
 - **Termine 12. und 13.01.2027:** in deinem Kalender frei? Sonst ersetzen, Wochentag mitschreiben.
-- **Seit dem 23.10. schon angerufen?** Ja, bestätigt am 12.12.2026. Deshalb entfällt die Mail.
-- **Mit wem du am 23.10. telefoniert hast,** ist nicht dokumentiert. Darum steht „nach meinem Anruf in Ihrem Betrieb“ und kein Name. Kennst du den Namen, ergänzen.
-- **Signatur:** wie in der Mail vom 23.10.2026, mit Straße (Mohammad am 12.12.2026: Adresse darf öffentlich sein, Fassung ohne Straße gilt nicht). Wenn die Gmail-Signatur automatisch angehängt wird, den Signaturblock oben löschen.
+- **Anrede:** Wenn du am Telefon mit jemand anderem gesprochen hast (z. B. Frau Czerr oder Verkauf), ersten Satz anpassen: „vielen Dank für das Telefonat mit [Name]“.
+- **Signatur:** wie am 23.10., mit Straße. Hängt Gmail die Signatur automatisch an, den Block oben löschen.
 
 ## Warum so
 
-- **Eine Nachfass-Mail, dann Schluss.** Die Adresse wurde am Telefon erbeten, ein Nachfassen ist damit gedeckt (UWG § 7). Eine dritte Mail nicht schreiben. Wer zweimal nicht antwortet, wird angerufen, nicht weiter angeschrieben.
-- **Nutzen zuerst:** Recruiting ist der belegte Bedarf (drei Ausbildungsberufe, Übernahme nach der Ausbildung).
-- **Feste Termine statt „Ich richte mich nach Ihnen“:** Ein Ja auf einen Vorschlag ist leichter als einen Termin selbst zu suchen.
-- **Januar statt Dezember für den Besuch:** Vorweihnachtszeit ist Spitzengeschäft. Ein Besuch jetzt kostet Sympathie.
-- **Nicht enthalten:** Preis, Paket S, Angebotsfrist (die Angebote vom 21.10. sind seit 04.11.2026 abgelaufen und müssen vor einer Übergabe neu datiert werden), die vier Beispielfragen (standen schon in der ersten Mail).
+- **Czerr hat um eine Mail gebeten.** Darum enthält sie alles, was man zum Entscheiden braucht: Leistung, Kosten, Aufwand, Lieferzeit. Die vier Beispielfragen standen schon in der ersten Mail und fehlen hier bewusst.
+- **Der Aufwand steht drin**, weil „eventuell“ meist heißt: Was kostet uns das an Zeit? Die Antwort ist 20 Minuten Gespräch, ein Drehtag und eine Korrekturrunde.
+- **Die Gegenleistung wird offen genannt.** „Kostenlos“ ohne Bedingung wäre später ein Vertrauensbruch. Die Details (Empfehlungen, Bewertung) stehen im Angebot.
+- **Feste Januar-Termine** statt „Ich richte mich nach Ihnen“: Auf einen Vorschlag mit Ja zu antworten ist leichter, als selbst einen Termin zu suchen.
+- **Die einzige Mail.** Kommt keine Antwort, rufst du an (`anrufleitfaden-czerr-nachfass.md`). Eine dritte Mail wird nicht geschrieben.
