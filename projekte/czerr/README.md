@@ -24,8 +24,7 @@ GmbH & Co. KG, Berliner Str. 19, 10715 Berlin (Sitz/Filiale, 7–8 Filialen).
 Parallel: Zimmermann ist zweiter Pilotkandidat, Kräuter-Mian ist auf Januar 2027 vertagt.
 
 `CZERR-STAND.md` beschreibt den Stand vom 23.10.2026 vor dem Versand der Mail
-(„noch nicht kontaktiert“). Die Tabelle oben ist aktueller. `entscheidungen.md` ist
-veraltet (Projekt „pausiert“, Preise „offen“); es gilt `STATUS.md`.
+(„noch nicht kontaktiert“). Die Tabelle oben ist aktueller.
 
 ## Dateien
 
@@ -42,25 +41,25 @@ veraltet (Projekt „pausiert“, Preise „offen“); es gilt `STATUS.md`.
 | `besuch-czerr-fragen.md` | Besuchsfassung ohne Kamera |
 
 ### Gesamtprojekt Firmenporträt (gilt auch für Czerr)
+
+Akquise-Texte, Angebotsvorlage, Reichweite, Zielkundenliste und Grundsatzentscheidungen
+liegen nur einmal im Repo, unter `projekte/firmenportraet/`
+(`akquise-sequenz.md`, `angebot-vorlage.md`, `reichweite-moeglichkeiten.md`,
+`zielkunden.csv`, `entscheidungen.md`). Dort gilt die korrigierte Fassung vom 11.12.2026 (PR 2).
+
 | Datei | Inhalt |
 |---|---|
 | `STATUS.md` | Hauptübersicht des Formats, alle Kandidaten |
 | `BRIEFING.md` | Projektbriefing |
-| `entscheidungen.md` | Grundsatzentscheidungen vom 08.10.2026 (veraltet) |
-| `akquise-sequenz.md` | Akquise-Texte Telefon, E-Mail, LinkedIn |
-| `angebot-vorlage.md` | Angebotsvorlage |
 | `pilot-vereinbarung.md` | Vereinbarung Pilot gegen Rechte, juristisch zu prüfen |
 | `einverstaendnis-mitarbeiter.md` | Einwilligung Mitarbeitende |
 | `drehgenehmigung-checkliste.md` | Drehgenehmigung |
 | `kalkulation-intern.md` | Interne Kalkulation, nicht an Kunden |
-| `reichweite-moeglichkeiten.md` | Reichweite und Verbreitung |
 
 ## Was bewusst nicht im Repo liegt
 
-- **PDFs** (`pdf/`), Signatur-Dateien und `zielkunden.csv` bleiben nur im Projektordner.
-- `zielkunden.csv` enthält 72 Firmen mit namentlichen Geschäftsführern und Telefonnummern
-  Dritter, darunter eine Mobilnummer. Das ist Akquisematerial für alle Kandidaten, nicht
-  nur Czerr, und bleibt deshalb draußen.
+- **PDFs** (`pdf/`) und Signatur-Dateien bleiben nur im Projektordner.
+- `zielkunden.csv` liegt nicht hier, sondern unter `projekte/firmenportraet/`.
 - Die **Steuernummer** ist in den Kopien durch den Platzhalter
   `[laut firma/malyas-film-prod.md]` ersetzt. Die Originale im
   Projektordner und auf dem PC (`C:\Users\crimi\Documents\Claude\projekte\firmenportraet\`)
