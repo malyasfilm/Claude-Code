@@ -19,7 +19,7 @@
 
 **½ Drehtag · Hauptfilm 3–5 min · 3 Shorts · Lieferung 4–5 Werktage nach dem Dreh**
 
-Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube und Verkauf führen. Hamid Gul Estanikzai filmt und schneidet. Sie bekommen einen Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
+Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube und Verkauf führen. Hamid-Gul Estanikzai filmt und schneidet. Sie bekommen einen Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
 
 **Nutzen für Czerr – Nachwuchs:** Sie bilden Bäcker/innen, Konditor/innen und Fachverkäufer/innen aus, je drei Jahre, mit Übernahme nach der Ausbildung (laut Ihrer Ausbildungsseite). Das Material zeigt die Arbeit und die Menschen dahinter – für Karriereseite, Stellenanzeigen und Ausbildungsmessen. Zweitnutzen: Kundschaft sieht, warum Teige nach Tradition ohne unnötige Zusatzstoffe einen Unterschied machen.
 
@@ -47,7 +47,7 @@ Zahlungsziel: 14 Tage nach Rechnung. Anzahlungs- und Schlussrechnung weisen die 
 |---|---|
 | Drehtag | ½ Drehtag (ca. 4 Stunden) am [Datum Dreh], Beginn [Uhrzeit – Backstube meist früh morgens; Startzeit mit der Backstubenleitung festlegen] |
 | Drehort | **ein** Standort: [Backstube/Produktion – Adresse zu klären, Berliner Str. 19 ist Sitz/Filiale] ODER [eine Filiale, 7–8 vorhanden]. Festlegung im Vorgespräch |
-| Team am Dreh | Mohammad Issa (Host und Regie), Hamid Gul Estanikzai (Kamera), Funkmikrofone für Ton. Eine dritte Person ist nicht enthalten und als Zusatzoption buchbar (ca. 300 € netto je Drehtag, halber Tag ca. 150 €). Sie kann bei Maschinenlärm von Knet-, Misch- und Ofenanlagen sinnvoll sein |
+| Team am Dreh | Mohammad Issa (Host und Regie), Hamid-Gul Estanikzai (Kamera), Funkmikrofone für Ton. Eine dritte Person ist nicht enthalten und als Zusatzoption buchbar (ca. 300 € netto je Drehtag, halber Tag ca. 150 €). Sie kann bei Maschinenlärm von Knet-, Misch- und Ofenanlagen sinnvoll sein |
 | Hauptfilm | 3–5 min, 16:9 |
 | Kurzclips | 3 Shorts, 9:16, mit Untertiteln |
 | Untertitel | eingebrannt plus SRT-Datei |

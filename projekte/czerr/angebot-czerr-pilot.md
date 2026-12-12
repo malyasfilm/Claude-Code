@@ -17,7 +17,7 @@
 
 # 1. Worum es geht
 
-Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube, Konditorei und Verkauf führen und stellt die einfachen Fragen: Wer steht wann auf, wie wird aus Teig ein Brötchen, wie entsteht aus Masse, Füllung und Creme eine Torte, wie kommt beides in die Theke? Hamid Gul Estanikzai filmt. Daraus entstehen ein Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
+Mohammad Issa lässt sich von Ihren Mitarbeitenden durch Backstube, Konditorei und Verkauf führen und stellt die einfachen Fragen: Wer steht wann auf, wie wird aus Teig ein Brötchen, wie entsteht aus Masse, Füllung und Creme eine Torte, wie kommt beides in die Theke? Hamid-Gul Estanikzai filmt. Daraus entstehen ein Hauptfilm und drei Kurzclips für Website, Karriereseite und Social Media.
 
 Der Pilot kostet Sie kein Geld. Als Gegenleistung bekommen wir Nutzungsrechte und ein ehrliches Wort von Ihnen (Abschnitt 7).
 
@@ -31,7 +31,7 @@ Der Pilot kostet Sie kein Geld. Als Gegenleistung bekommen wir Nutzungsrechte un
 |---|---|
 | Drehtag | 1 Drehtag am [Datum Dreh], Beginn [Uhrzeit – Backstube meist früh morgens oder nachts; Startzeit mit der Backstubenleitung festlegen] |
 | Drehorte | Backstube, Ofenbereich, Konditorei, Verkaufsraum/Theke. Standort: [Backstube/Produktion – Adresse zu klären, Berliner Str. 19 ist Sitz/Filiale] · Filiale für die Thekenszene: [zu klären, 7–8 Filialen vorhanden] |
-| Team am Dreh | Mohammad Issa (Host und Regie), Hamid Gul Estanikzai (Kamera), Funkmikrofone für Ton. Dritte Person nur bei größerem Dreh (mehr als 3 Sprechende, mehr als 2 Drehorte am Tag, ab ca. 5 Personen im Bild, Maschinenlärm von Knet-, Misch- und Ofenanlagen); die Kosten trägt Malya's |
+| Team am Dreh | Mohammad Issa (Host und Regie), Hamid-Gul Estanikzai (Kamera), Funkmikrofone für Ton. Dritte Person nur bei größerem Dreh (mehr als 3 Sprechende, mehr als 2 Drehorte am Tag, ab ca. 5 Personen im Bild, Maschinenlärm von Knet-, Misch- und Ofenanlagen); die Kosten trägt Malya's |
 | Hauptfilm | 8–12 min, 16:9 |
 | Kurzclips | 3 Shorts, 9:16, mit Untertiteln |
 | Untertitel | eingebrannt plus SRT-Datei |

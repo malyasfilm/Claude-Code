@@ -29,7 +29,7 @@ und
 ---
 
 ### § 1 Gegenstand
-Der Produzent erstellt für die Firma ein Firmenporträt im Format „Mitarbeitende führen den Host durch den Betrieb“ (Arbeitstitel „Malya's Werkstour“). Host ist Mohammad Issa, Kamera und Schnitt übernimmt Hamid Gul Estanikzai. Eine dritte Person (Ton/zweite Kamera) setzt der Produzent nur bei größeren Drehs ein, wenn mindestens eines zutrifft: mehr als 3 Sprechende vor der Kamera, mehr als 2 getrennte Drehorte an einem Tag, ab ca. 5 Personen gleichzeitig im Bild, schwieriger Ton (Maschinenlärm), 2 oder mehr Drehtage. In den Paketen B und C ist sie im Preis enthalten, bei Paket S ist sie Zusatzoption, im Pilot trägt der Produzent die Kosten.
+Der Produzent erstellt für die Firma ein Firmenporträt im Format „Mitarbeitende führen den Host durch den Betrieb“ (Arbeitstitel „Malya's Werkstour“). Host ist Mohammad Issa, Kamera und Schnitt übernimmt Hamid-Gul Estanikzai. Eine dritte Person (Ton/zweite Kamera) setzt der Produzent nur bei größeren Drehs ein, wenn mindestens eines zutrifft: mehr als 3 Sprechende vor der Kamera, mehr als 2 getrennte Drehorte an einem Tag, ab ca. 5 Personen gleichzeitig im Bild, schwieriger Ton (Maschinenlärm), 2 oder mehr Drehtage. In den Paketen B und C ist sie im Preis enthalten, bei Paket S ist sie Zusatzoption, im Pilot trägt der Produzent die Kosten.
 
 ### § 2 Leistungsumfang (je Paket, siehe Anlage 1)
 - Drehtage: [0,5 / 1 / 2] am [Datum] in [Ort].
