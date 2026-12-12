@@ -7,12 +7,12 @@ Stand: 12.12.2026. Für den Fall, dass auf die Mail vom 14.12.2026 (`nachfass-cz
 **Vorher bereitlegen:** Kalender (Termine 12./13.01. und zwei Ausweichtermine), Datum der ersten Mail (23.10.), dieses Blatt, Stift.
 
 ## 1. Einstieg (wer abnimmt, meist Verkauf)
-„Guten Tag, Mohammad Issa von Malya's Film Prod. Ich hatte wegen des Filmprojekts über Ihre Ausbildung angerufen. Sie wollten die Infos per Mail, die habe ich am 14. Dezember geschickt. Ist Herr Czerr heute zu sprechen?“
+„Guten Tag, Mohammad Issa von Malya's Film Prod. Ich hatte wegen des Filmprojekts über Ihre Ausbildung angerufen. Ihre Kollegin bat um eine Mail, die habe ich am 14. Dezember geschickt. Ist Herr Czerr heute zu sprechen?“
 - **Nicht da / in der Backstube:** „Wann erreiche ich ihn am besten?“ Uhrzeit notieren, zusagen: „Dann rufe ich am [Tag] um [Uhrzeit] wieder an.“ Den Verkauf nicht mit dem Projekt belasten.
 - **„Worum geht es?“:** „Um einen kostenlosen Film über die Ausbildung bei Ihnen. Das bespreche ich am besten kurz mit Herrn Czerr selbst.“
 
 ## 2. Mit Herrn Czerr (unter 30 Sekunden)
-„Herr Czerr, ich halte es kurz. Sie hatten um eine Mail zum Pilotfilm gebeten, die kam am 14. Dezember. Kurz zusammengefasst: ein Film über die Ausbildung bei Ihnen, für Sie kostenlos, Ihr Aufwand ist 20 Minuten Vorgespräch und ein Drehtag. Konnten Sie schon reinschauen?“
+„Herr Czerr, ich halte es kurz. Ihre Mitarbeiterin hatte um eine Mail zum Pilotfilm gebeten, die habe ich Ihnen am 14. Dezember geschickt. Kurz zusammengefasst: ein Film über die Ausbildung bei Ihnen, für Sie kostenlos, Ihr Aufwand ist 20 Minuten Vorgespräch und ein Drehtag. Konnten Sie schon reinschauen?“
 
 ## 3. Termin festmachen
 „Ich stelle Ihnen das in 20 Minuten bei Ihnen vor, ohne Kamera. Passt Dienstag, der 12., oder Mittwoch, der 13. Januar, um 11 Uhr?“
