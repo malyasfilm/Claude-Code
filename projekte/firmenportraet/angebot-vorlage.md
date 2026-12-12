@@ -11,7 +11,7 @@ Stand: 12.12.2026
 
 # 1. Die Pakete im Überblick
 
-Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid Estanikzai, Mitinhaber, macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
+Mohammad führt als Host durch Ihren Betrieb, Ihre Mitarbeitenden zeigen und erklären, was sie täglich tun. Hamid-Gul Estanikzai, Mitinhaber, macht Kamera und Schnitt. Sie bekommen einen Hauptfilm und Kurzclips für Website, Karriereseite und Social Media.
 
 Standard sind die bezahlten Pakete **S, B und C**. Den **Pilot (A)** vergeben wir nur auf Einladung und nur an einen Referenzbetrieb.
 
@@ -70,7 +70,7 @@ Das ist freiwillig. Ohne dieses Recht bleibt der volle Preis.
 **Immer enthalten:**
 
 - Vorgespräch und Fragebogen vor dem Dreh
-- Dreh mit Host (Mohammad Issa) und Kamera (Hamid Estanikzai), Funkmikrofone für Ton
+- Dreh mit Host (Mohammad Issa) und Kamera (Hamid-Gul Estanikzai), Funkmikrofone für Ton
 - Schnitt, Color Grading, Ton, Untertitel (eingebrannt plus SRT-Datei)
 - Lieferung als MP4 (H.264)
 - Freigabeprozess: Nichts wird ohne Ihre schriftliche Freigabe veröffentlicht

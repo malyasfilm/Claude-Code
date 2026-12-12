@@ -35,7 +35,7 @@ Hinweise:
 | Person | Rolle |
 |---|---|
 | Mohammad Issa | Inhaber, Regie und Produktion, Host |
-| Hamid Estanikzai | Inhaber, Kamera und Schnitt |
+| Hamid-Gul Estanikzai | Inhaber, Kamera und Schnitt |
 
 Die neun Rollen in `.claude/agents/` sind Arbeitsrollen der KI-Unterstützung,
 keine Angestellten. Sie werden nach außen nie als Mitarbeiter genannt.
