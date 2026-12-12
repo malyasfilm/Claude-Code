@@ -59,3 +59,18 @@ Alle: H.264, 1080x1920, 30 fps, 8 s, ohne Ton. Vorschlag für Umbenennung in der
 
 **Konsistenz Halle-Auto: fraglich.** H3 zeigt eine größere Front als H1/H2 (anderer Grill, Bumper). Vor dem Schnitt H1/H3 nebeneinander legen.
 Noch nicht geliefert: die 3 Fahr-Clips (Oldtimer auf der Straße, Rap, Hood-Mount/Tracking/Innen).
+
+## Dritter Schwung (2026-12-12): 5 weitere Clips
+Alle: H.264, 1080x1920, 30 fps, ohne Ton. Namensvorschläge mit Präfix D/F/W/B, bewusst nicht „M“ (M1–M3 sind im Postingplan belegt).
+
+| Kennung | Länge | Inhalt | QA | Vorschlag Name |
+|---|---|---|---|---|
+| Wz6q2DsI_bef8989e0eb8 | 8 s | Weißes Studio, Diego geht von weit auf die Kamera zu, singt am Ende | gut; Auftritt mit Mikro | W2_Studio_Weiss_Anlauf |
+| HXJN7ED2_2f6c7bfe6115 | 7 s | Nacht, Regen, Hochhaus-Straße, Kamera auf der Motorhaube, Diego im Wagen, Geste | Look = US-Großstadt, nicht Berliner Altbau; Haube mit Querlamellen-Grill | F1_Fahrt_Haube_Regen |
+| 2NkUowq4_8ee5904a6ef5 | 7 s | Innenraum seitlich, Diego fährt nachts, schaut zeitweise zur Kamera | Leder-Interieur, Kulisse niedrige Geschäftsstraße | F2_Fahrt_Innen_Seite |
+| mfKoZUdU_67b0473c650a | 8 s | Orange Bühne im Nebel, Diego frontal, Handys im Vordergrund unscharf | gut | B2_Buehne_Orange_Front |
+| rGaTj2iO_97e1418ce673 | 6 s | Makro: Häkelmaske, Augen, Haut sichtbar durch das Netz | Maske stabil über alle Frames; Augen und Haut klar erkennbar | D1_Detail_Maske_Augen |
+
+Fahr-Set: Haube (F1) und Innen (F2) vorhanden, **äußere Tracking-Fahrt fehlt**.
+Auto-Konsistenz Straße/Halle/Fahrt nicht belegt: F1 zeigt nur Grill und Haube, ein Abgleich mit den Hallen-Clips ist aus den Standbildern nicht möglich.
+Stand gesamt: 21 Clips katalogisiert.
