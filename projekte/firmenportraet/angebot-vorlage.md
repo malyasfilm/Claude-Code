@@ -3,7 +3,7 @@
 > **Interner Vermerk, vor dem Druck löschen:** Paketpreise von Mohammad bestätigt (13.10.2026). Lieferzeiten und Express-Preis entschieden am 22.10.2026. Zusatzoptionen bleiben "ca."-Preise, verbindlich erst im Einzelangebot. Rechenweg nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen. Adresse, Hamids Name und Fahrtkostenpauschale bestätigt am 12.12.2026.
 
 **Malyas Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
-0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer 30/358/506641
+0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer [vor Versand einsetzen]
 
 Stand: 12.12.2026
 
