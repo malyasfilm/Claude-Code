@@ -15,7 +15,7 @@ GmbH & Co. KG, Berliner Str. 19, 10715 Berlin (Sitz/Filiale, 7–8 Filialen).
 
 **Offen:**
 1. Nachfassen per Telefon (030 8736541, nur vormittags bis 12 Uhr). Ob seit dem 06.11. nachgefasst wurde, ist nicht dokumentiert.
-2. Angebote sind seit 04.11.2026 abgelaufen. Vor jeder Übergabe Datum und Gültigkeit neu setzen.
+2. Angebote vom 21.10.2026 sind abgelaufen. Neue Fassungen vom 12.12.2026 (gültig bis 26.12.2026) unter `projekte/firmenportraet/angebote/`.
 3. Paketwahl Pilot oder S. Bei 7–8 Filialen passt sachlich Paket B (3.300 € netto) besser.
 4. Beim Besuch klären: Ort der Backstube, zentral gebacken oder Aufbackstationen, Filiale für die Thekenszene, Zahl der Azubis und wer unter 18 ist, Uhrzeit der Nachtschicht.
 5. Rechtlich prüfen lassen: Health-Claim „ohne unnötige Zusatzstoffe“ und Sauerteig-Aussagen, Pilot-Vereinbarung und Einwilligungen, Pilot gegen Rechte steuerlich (Tausch) mit Steuerberatung.
@@ -29,11 +29,13 @@ Parallel: Zimmermann ist zweiter Pilotkandidat, Kräuter-Mian ist auf Januar 202
 ## Dateien
 
 ### Czerr
+
+Die aktuellen Angebote (Pilot und Paket S, Datum 12.12.2026, gültig bis 26.12.2026) liegen unter
+`projekte/firmenportraet/angebote/` (PR 2). Die alten Fassungen vom 21.10.2026 sind abgelaufen und hier nicht mehr enthalten.
+
 | Datei | Inhalt |
 |---|---|
 | `CZERR-STAND.md` | Zusammenfassung Betrieb, Erledigtes, Offenes, Unstimmigkeiten (Stand 23.10.) |
-| `angebot-czerr-pilot.md` | Pilot-Angebot Paket A, 0 € gegen Nutzungsrechte |
-| `angebot-czerr-paket-s.md` | Paket S, 1.500 € netto / 1.785 € brutto, Paket B als Upgrade |
 | `email-czerr.md` | E-Mail in zwei Längen, Betreffvarianten, Nachfass-Mail |
 | `email-czerr-anfrage-2026-10-23.md` | Text der tatsächlich versendeten Anfrage vom 23.10.2026 |
 | `anfrage-czerr-zimmermann.md` | Telefonleitfaden Czerr und Zimmermann |
