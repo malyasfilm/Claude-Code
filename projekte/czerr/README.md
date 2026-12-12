@@ -1,6 +1,6 @@
 # Naturbäckerei Czerr – Videocontent-Pilot
 
-Format „Malya's Werkstour“, Host Mohammad Issa, Kamera Hamid Estanikzai. Ziel: Recruiting-Film
+Format „Malya's Werkstour“, Host Mohammad Issa, Kamera Hamid-Gul Estanikzai. Ziel: Recruiting-Film
 für die Ausbildung (Bäcker/in, Konditor/in, Fachverkäufer/in) bei der Konditorei Czerr
 GmbH & Co. KG, Berliner Str. 19, 10715 Berlin (Sitz/Filiale, 7–8 Filialen).
 
