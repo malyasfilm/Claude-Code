@@ -45,3 +45,17 @@ Technik bei allen: H.264, 1080x1920 (9:16), 30 fps, ohne Tonspur.
 
 Alle 11 geprüften Clips liegen wieder vor. Die 6 Auto-/Hallen-Clips und die übrigen der 25+ sind ein eigener Satz und liegen nicht vor.
 Original-Dateien liegen auf dem Rechner des Nutzers (`…\Claude\projekte\diego\clips`, `…\audio`).
+
+## Zweiter Schwung (2026-12-12): 5 weitere Clips, Dateinamen nur „metadata_…“
+Alle: H.264, 1080x1920, 30 fps, 8 s, ohne Ton. Vorschlag für Umbenennung in der letzten Spalte (Kennung = Ende des Originalnamens).
+
+| Kennung | Inhalt | QA | Vorschlag Name |
+|---|---|---|---|
+| a3GNEKmo_08ebb926be37 | Weißes Studio, Diego mit Häkelmaske singt, Push-in, Gestik | stark; Augen sichtbar (Maske auf) | W1_Studio_Weiss_Gesang |
+| B7mYkFea_84b70bdfeca8 | Orange Arena im Nebel, Diego mit Maske von hinten Richtung Menge, Handylichter | stark; Rücken, Gesicht nie sichtbar | B1_Buehne_Orange_Ruecken |
+| rRgpP6Ft_e7084dc69a24 | Weiße Halle, Oldtimer, Diego lehnt mit verschränkten Armen, Kamera fährt seitlich um den Wagen | Wagen wirkt kleiner/anders als in der Front-Einstellung | H1_Halle_Orbit_Lehnen |
+| Ji01dEYV_5e02798d5a12 | Halle von oben, Diego sitzt mit Mikro auf der Tür, Kran zieht weg | Wagen passt zu H1; Diego am Anfang gut zu sehen | H2_Halle_Kran_Overhead |
+| Bq293Xnb_097706ac2beb | Halle, Wagen von weit zur Front, Diego taucht hinter der Haube auf | Frontpartie (Doppelscheinwerfer, geteilter Kühlergrill, Schriftzug mit unleserlichen Buchstaben) weicht von H1 ab | H3_Halle_Dolly_Front |
+
+**Konsistenz Halle-Auto: fraglich.** H3 zeigt eine größere Front als H1/H2 (anderer Grill, Bumper). Vor dem Schnitt H1/H3 nebeneinander legen.
+Noch nicht geliefert: die 3 Fahr-Clips (Oldtimer auf der Straße, Rap, Hood-Mount/Tracking/Innen).
