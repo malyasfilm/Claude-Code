@@ -88,3 +88,17 @@ Alle: H.264, 1080x1920, 30 fps, ohne Ton.
 
 Zwei Straßenwelten: Berlin-Altbau (S1–S5) und US-Stadt (F1, N1). Nicht im selben Abschnitt mischen.
 Vorhandene Orange-Bühnenwelt: W-Reihe weiß, B1–B5 orange (B2/B3 gleiches Setup).
+
+## Fünfter Schwung (2026-12-12): 5 weitere Clips (gesamt 31)
+Alle: H.264, 1080x1920, 30 fps, ohne Ton.
+
+| Kennung | Länge | Inhalt | QA | Vorschlag Name |
+|---|---|---|---|---|
+| 9qIkH3n1_413249cdacd0 | 7 s | Äußere Tracking-Fahrt, Oldtimer nachts, Diego lehnt aus dem Fenster, blickt in die Kamera | **schließt die Lücke im Fahr-Set**; Kulisse mit Palmen und Neon (dritte Stadtwelt); Wagen mattschwarzes Coupé, wirkt ähnlich wie H1/H2 (nicht belegt) | F3_Fahrt_Tracking_Fenster |
+| lGqwIpQ4_0d4b717fe7f3 | 7 s | Diego sitzt am Holztisch in dunkler Küche, orange Lampe, blickt zur Kamera, senkt den Kopf | ruhige Stimmung, Maske auf | T1_Tisch_Kueche_Blick |
+| fPzZ7JWe_0de7be48fa06 | 6 s | Häkelmaske liegt allein auf dunklem Holz, Licht gleitet über das Muster, keine Person | Kandidat für „nur Häkelstück, still“ (M1-Beschreibung); Zuordnung offen | D3_Maske_Liegend_Tisch |
+| lmmdXcQK_53b574dd3b4b | 8 s | RGB-Club: Weitwinkel mit Security-Silhouetten, dann Diego nah vor Schlagzeug | Übergang zwischen Weit und Nah auf harten Schnitt prüfen; im Weitwinkel wirkt der Kopf ohne erkennbare Maske | R1_Club_RGB_Weit_zu_Nah |
+| CK0k9oPg_9acede589088 | 8 s | Orange Arena, Diego von hinten, dreht den Kopf ins Profil zur Menge | stark; im Profil Auge und Stirn sichtbar | B6_Buehne_Profil_Menge |
+
+Fahr-Set jetzt vollständig: F1 Haube, F2 Innen, F3 Tracking.
+Städte: Berlin-Altbau (S1–S5), US-Backstein (F1, N1), Palmen/Neon (F3). Nicht mischen.
