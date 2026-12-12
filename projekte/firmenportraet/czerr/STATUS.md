@@ -1,6 +1,6 @@
 # Firmen-Content (Firmenporträt-Format) – Projektstart
 
-Stand: 16.10.2026, Czerr aktualisiert am 11.12.2026. Das Projekt läuft wieder (vorher pausiert, siehe entscheidungen.md). Das Ob ist entschieden.
+Stand: 16.10.2026, Czerr aktualisiert am 12.12.2026. Das Projekt läuft wieder (vorher pausiert, siehe entscheidungen.md). Das Ob ist entschieden.
 Berichte von Viktor, Lena und Karim vom 16.10.2026. Alle Angaben aus der Liste sind teils ungeprüft ([U]/[V]).
 
 ## Was schon da ist
@@ -12,7 +12,7 @@ Mohammad spricht die Betriebe zuerst selbst an und klärt, ob Interesse besteht.
 | Datum | Betrieb | Kanal | Ergebnis | Nächster Schritt |
 |---|---|---|---|---|
 | 21.10.2026 | Kräuter-Mian | Besuch vor Ort (Mohammad) | **Kein Nein, aber vertagt.** Mian hat momentan sehr viel zu tun und hat auf **Anfang Januar 2027** verwiesen. | Anfang Januar erneut vorbeigehen. Bis dahin keine Mail, kein Angebot. Fragenkatalog und Drehplan bleiben liegen. |
-| 23.10.2026 | Naturbäckerei Czerr | Telefon, dann Mail an info@czerr.de und torte@czerr.de | **Keine Antwort, kein Bounce** (Postfach überwacht bis 06.11.2026) | Nachfass-Mail Mo 14.12.2026 (`nachfass-czerr-2026-12.md`), bei Stille Anruf Do 07.01.2027 vormittags (`anrufleitfaden-czerr-nachfass.md`). Besuchsvorschlag 12. oder 13.01.2027, 11 Uhr. |
+| 23.10.2026 | Naturbäckerei Czerr | Telefon, dann Mail an info@czerr.de und torte@czerr.de | **Keine Antwort, kein Bounce** (Postfach überwacht bis 06.11.2026) | Nachgefasst per Telefon (Mohammad, bestätigt 12.12.2026; Datum und Ergebnis [offen]). Nachfass-Mail entfällt. Nächster Anruf mit `anrufleitfaden-czerr-nachfass.md`, Vorschlag Do 07.01.2027 vormittags, Besuch 12. oder 13.01.2027. |
 | offen | Bäckerei Zimmermann | Telefon | – | Leitfaden liegt bereit |
 
 **Folge für die Planung:** Mian fällt als erster Pilot vorerst aus. Czerr und Zimmermann rücken vor. Der Host-Test und der Technik-Check (Karim, Schritt 1) hängen nicht an Mian und laufen weiter.
@@ -76,7 +76,7 @@ Besuch am 21.10.2026: Mian hat viel zu tun und bittet, Anfang Januar wiederzukom
 - Am Markt Genehmigung der Marktaufsicht und des Bezirksamts (Sondernutzung), keine Drohne.
 
 ## Naturbäckerei Czerr
-**Stand 11.12.2026:** Anfrage am 23.10.2026 nach Telefonat per Mail verschickt, seitdem keine Antwort. Ob seit dem 30.10. nachgefasst wurde, ist nicht vermerkt. Entwürfe liegen bereit, nichts versendet: **nachfass-czerr-2026-12.md** (einzige Nachfass-Mail, Versand Mo 14.12.2026, Besuch im Januar statt im Weihnachtsgeschäft) und **anrufleitfaden-czerr-nachfass.md** (Anruf Do 07.01.2027, Ziel fester Termin). Danach keine weitere Mail. Die Angebote vom 21.10. sind seit 04.11.2026 abgelaufen und müssen vor einer Übergabe neu datiert werden.
+**Stand 12.12.2026:** Anfrage am 23.10.2026 nach Telefonat per Mail verschickt, keine Antwort per Mail. Mohammad hat danach telefonisch nachgefasst (bestätigt 12.12.2026, Datum und Ergebnis noch nicht vermerkt). Die Nachfass-Mail **nachfass-czerr-2026-12.md entfällt** und bleibt nur als Vorlage. Weiter telefonisch mit **anrufleitfaden-czerr-nachfass.md** (Ziel: fester Termin, Vorschlag Anruf 07.01.2027). Keine weitere Mail. Die Angebote vom 21.10. sind seit 04.11.2026 abgelaufen und bekommen ein neues Datum (Mohammad, 12.12.2026).
 Angebote vom 21.10.2026, gültig bis 04.11.2026, Entwurf, nichts versendet: angebot-czerr-pilot.md und angebot-czerr-paket-s.md (je mit PDF). Nutzen ist hier Recruiting, weil die Ausbildung belegt ist (Bäcker, Konditor, Fachverkäufer, Übernahme nach der Ausbildung). Hygiene, Allergene und die Belehrung nach IfSG § 43 sind eingebaut.
 **Vor dem Übergeben füllen:** Ansprechperson (Toni oder Katja Czerr), Angebotsnummer, Adresse der Backstube (Berliner Str. 19 ist nur Sitz/Filiale), Filiale für die Thekenszene, Drehtermin und Liefertermin.
 **Hinweis von Anna:** Bei 7–8 Filialen und laufender Ausbildung passt sachlich Paket B besser als S. Steht als Upgrade-Absatz im Angebot.

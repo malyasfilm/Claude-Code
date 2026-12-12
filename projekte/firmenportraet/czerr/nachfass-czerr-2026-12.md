@@ -1,6 +1,8 @@
 # Nachfass-Mail an die Naturbäckerei Czerr
 
-Stand: 11.12.2026. Entwurf, **nicht versendet**. Mohammad versendet selbst.
+> **ENTFÄLLT (12.12.2026).** Mohammad hat Czerr nach dem 23.10.2026 bereits angerufen. Diese Mail wird nicht verschickt. Der Text bleibt nur als Vorlage liegen. Weiter geht es telefonisch mit `anrufleitfaden-czerr-nachfass.md`.
+
+Stand: 11.12.2026, Signatur korrigiert am 12.12.2026. Entwurf, nicht versendet.
 
 **Bezug:** Anfrage vom 23.10.2026 (Text: `email-czerr-anfrage-2026-10-23.md`), keine Antwort, kein Bounce (Postfach überwacht bis 06.11.2026).
 **Versand als Antwort im selben Gmail-Thread**, damit Herr Czerr die erste Mail direkt darunter sieht.
@@ -38,8 +40,9 @@ Eine kurze Antwort mit Ihrem Wunschtermin genügt. Erreicht mich bis dahin nicht
 
 Mit freundlichen Grüßen
 
-Mohammad Issa
-Inhaber · Malyas Film Prod.
+**MI** · Mohammad Issa
+Videograf · Malya's Film Prod.
+Malteserstraße 148, 12277 Berlin
 Tel. 0152 02090534
 malyasfilm@gmail.com · www.malyasfilm.eu
 
@@ -48,9 +51,9 @@ malyasfilm@gmail.com · www.malyasfilm.eu
 ## Vor dem Senden prüfen
 
 - **Termine 12. und 13.01.2027:** in deinem Kalender frei? Sonst ersetzen, Wochentag mitschreiben.
-- **Hast du seit dem 23.10. schon nachgefasst oder angerufen?** Das ist nirgends vermerkt. Wenn ja, diese Mail nicht senden, sondern direkt anrufen (Leitfaden: `anrufleitfaden-czerr-nachfass.md`).
+- **Seit dem 23.10. schon angerufen?** Ja, bestätigt am 12.12.2026. Deshalb entfällt die Mail.
 - **Mit wem du am 23.10. telefoniert hast,** ist nicht dokumentiert. Darum steht „nach meinem Anruf in Ihrem Betrieb“ und kein Name. Kennst du den Namen, ergänzen.
-- **Signatur:** Die erste Mail trug „Malya's Film Prod.“, „Videograf“ und die Adresse Malteserstraße 148. Diese Fassung folgt `firma/malyas-film-prod.md` (Firmenname „Malyas Film Prod.“, Rolle Inhaber, keine Straße hinterlegt). Wenn die Gmail-Signatur automatisch angehängt wird, den Signaturblock oben löschen, damit er nicht doppelt steht.
+- **Signatur:** wie in der Mail vom 23.10.2026, mit Straße (Mohammad am 12.12.2026: Adresse darf öffentlich sein, Fassung ohne Straße gilt nicht). Wenn die Gmail-Signatur automatisch angehängt wird, den Signaturblock oben löschen.
 
 ## Warum so
 

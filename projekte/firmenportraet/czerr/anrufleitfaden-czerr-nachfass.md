@@ -1,13 +1,13 @@
 # Anrufleitfaden Czerr – Nachfassen (1 Seite)
 
-Stand: 11.12.2026. Für den Anruf nach der Nachfass-Mail, geplant **Donnerstag, 07.01.2027, 9:30–11:30 Uhr**.
+Stand: 12.12.2026. Für den **nächsten Anruf** bei Czerr. Die Nachfass-Mail entfällt, weil Mohammad nach dem 23.10. schon angerufen hat. **Termin: [offen, hängt am Ergebnis des letzten Anrufs]**, Vorschlag Donnerstag, 07.01.2027, 9:30–11:30 Uhr (nach dem Weihnachtsgeschäft).
 **Nummer:** 030 8736541 (laut Website erreichbar bis 12 Uhr). **Gesprächspartner:** Toni Czerr, Geschäftsführer.
 **Ziel des Anrufs:** ein fester Termin. Erste Wahl Besuch 20 Min. vor Ort, zweite Wahl Telefonat 10 Min. zu fester Uhrzeit. Kein Verkauf am Telefon, kein Preis.
 
 **Vorher bereitlegen:** Kalender (Termine 12./13.01. und zwei Ausweichtermine), Datum der ersten Mail (23.10.), dieses Blatt, Stift.
 
 ## 1. Einstieg (wer abnimmt, meist Verkauf)
-„Guten Tag, Mohammad Issa von Malyas Film Prod. Ich habe Herrn Czerr im Oktober eine Mail zu einem Filmprojekt über Ihre Ausbildung geschickt. Ist er heute zu sprechen?“
+„Guten Tag, Mohammad Issa von Malya's Film Prod. Ich hatte wegen eines Filmprojekts über Ihre Ausbildung schon angerufen und Herrn Czerr im Oktober eine Mail geschickt. Ist er heute zu sprechen?“
 - **Nicht da / in der Backstube:** „Wann erreiche ich ihn am besten?“ Uhrzeit notieren, zusagen: „Dann rufe ich am [Tag] um [Uhrzeit] wieder an.“ Den Verkauf nicht mit dem Projekt belasten.
 - **„Worum geht es?“:** „Um einen kostenlosen Film über die Ausbildung bei Ihnen. Das bespreche ich am besten kurz mit Herrn Czerr selbst.“
 
