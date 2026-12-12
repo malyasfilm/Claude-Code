@@ -74,3 +74,17 @@ Alle: H.264, 1080x1920, 30 fps, ohne Ton. Namensvorschläge mit Präfix D/F/W/B,
 Fahr-Set: Haube (F1) und Innen (F2) vorhanden, **äußere Tracking-Fahrt fehlt**.
 Auto-Konsistenz Straße/Halle/Fahrt nicht belegt: F1 zeigt nur Grill und Haube, ein Abgleich mit den Hallen-Clips ist aus den Standbildern nicht möglich.
 Stand gesamt: 21 Clips katalogisiert.
+
+## Vierter Schwung (2026-12-12): 5 weitere Clips (gesamt 26)
+Alle: H.264, 1080x1920, 30 fps, ohne Ton.
+
+| Kennung | Länge | Inhalt | QA | Vorschlag Name |
+|---|---|---|---|---|
+| YFr66IVS_0237d610476d | 6 s | Orange Bühne, Diego frontal, hebt am Ende die Arme, Handys im Vordergrund | gut; gleiche Welt wie B2 | B3_Buehne_Orange_Arme |
+| vyLxuhMI_9c667b438b4a | 7 s | Regennacht, Straße im US-Stil (Backstein, Neon, Dampf), Diego von hinten, dreht den Kopf | Kopf im Profil, Gesicht nie frontal; andere Welt als S1–S5 und gleiche wie F1 | N1_Nacht_US_Regen_Ruecken |
+| TxN20AfZ_102299837100 | 6 s | Diego zieht die Häkelmaske über den Kopf, blickt am Ende in die Kamera | starker „Maske auf“-Clip; im ersten Frame Kopf gesenkt, Gesicht nicht lesbar | D2_Maske_Aufsetzen |
+| kuo7iEMU_1a64ff9ee0d0 | 7 s | Diego geht von hinten durch dunklen Backstage-Gang auf helle Nebeltür zu | stark; Gesicht nie sichtbar | B4_Backstage_Gang_Licht |
+| 5ZbD21mg_02711e0c2672 | 7 s | Leere Bühnenseite, rote Vorhänge, Lichtkegel, Kamera gleitet | ohne Person; Füller/Establishing | B5_Buehne_Vorhang_Leer |
+
+Zwei Straßenwelten: Berlin-Altbau (S1–S5) und US-Stadt (F1, N1). Nicht im selben Abschnitt mischen.
+Vorhandene Orange-Bühnenwelt: W-Reihe weiß, B1–B5 orange (B2/B3 gleiches Setup).
