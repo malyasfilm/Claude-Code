@@ -40,7 +40,7 @@ Mit freundlichen Grüßen
 
 **MI** · Mohammad Issa
 Videograf · Malya's Film Prod.
-[Geschäftsadresse]
+Malteserstraße 148, 12277 Berlin
 Tel. 0152 02090534
 malyasfilm@gmail.com · www.malyasfilm.eu
 

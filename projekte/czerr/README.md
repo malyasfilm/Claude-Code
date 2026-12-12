@@ -1,6 +1,6 @@
 # Naturbäckerei Czerr – Videocontent-Pilot
 
-Format „Malya's Werkstour“, Host Mohammad Issa, Kamera Hamid. Ziel: Recruiting-Film
+Format „Malya's Werkstour“, Host Mohammad Issa, Kamera Hamid Estanikzai. Ziel: Recruiting-Film
 für die Ausbildung (Bäcker/in, Konditor/in, Fachverkäufer/in) bei der Konditorei Czerr
 GmbH & Co. KG, Berliner Str. 19, 10715 Berlin (Sitz/Filiale, 7–8 Filialen).
 
@@ -61,10 +61,11 @@ veraltet (Projekt „pausiert“, Preise „offen“); es gilt `STATUS.md`.
 - `zielkunden.csv` enthält 72 Firmen mit namentlichen Geschäftsführern und Telefonnummern
   Dritter, darunter eine Mobilnummer. Das ist Akquisematerial für alle Kandidaten, nicht
   nur Czerr, und bleibt deshalb draußen.
-- **Steuernummer** und **Geschäftsadresse** sind in den Kopien durch Platzhalter ersetzt
-  (`[laut firma/malyas-film-prod.md]`, `[Geschäftsadresse]`). Die Originale im
+- Die **Steuernummer** ist in den Kopien durch den Platzhalter
+  `[laut firma/malyas-film-prod.md]` ersetzt. Die Originale im
   Projektordner und auf dem PC (`C:\Users\crimi\Documents\Claude\projekte\firmenportraet\`)
   sind unverändert. Vor dem Druck eines Angebots oder einer Vereinbarung dort die
   vollständige Fassung nehmen.
 - Die Telefonnummer 0152 02090534 ist die Firmennummer laut `firma/malyas-film-prod.md`
-  und bleibt drin.
+  und bleibt drin. Die Geschäftsadresse Malteserstraße 148, 12277 Berlin darf laut
+  Mohammad (12.12.2026) öffentlich sein und bleibt ebenfalls drin.

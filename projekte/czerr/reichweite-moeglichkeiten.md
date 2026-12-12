@@ -251,7 +251,7 @@ Keine Rechtsberatung. Im Zweifel fragen Sie Ihre Rechtsberatung oder Ihren Verba
 - Was Sie investieren, ist vor allem **Zeit und Regelmäßigkeit**.
 - Messen Sie, lernen Sie, machen Sie weiter.
 
-**Kontakt:** Mohammad Issa · Malya's Film Prod. · [Geschäftsadresse] · 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu
+**Kontakt:** Mohammad Issa · Malya's Film Prod. · Malteserstraße 148, 12277 Berlin · 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu
 
 ---
 

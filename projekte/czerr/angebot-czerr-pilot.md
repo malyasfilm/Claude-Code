@@ -2,7 +2,7 @@
 
 > **Interner Vermerk, vor dem Druck löschen:** Entwurf, nicht versendet. Mohammad gibt frei und überbringt das Angebot nach dem Telefonat bzw. dem Vor-Ort-Gespräch. Alle Felder in [eckigen Klammern] und alle [zu klären] sind unbelegt und vor Versand zu füllen oder zu streichen. Belegte Fakten stammen aus `zielkunden.csv` (Zeile Czerr, Quelle Website/Ausbildungsseite) – nichts dazuerfinden. Vereinbarung (`pilot-vereinbarung.md`) juristisch prüfen lassen. Steuerliche Behandlung des Pilots (Leistungsaustausch) mit Steuerberatung klären. Backstuben-Dreh mit Karim planen (`drehgenehmigung-checkliste.md`). Hinweis aus `kalkulation-intern.md` Abschnitt 8: Bei 7–8 Filialen und belegtem Ausbildungsbedarf wäre als bezahlte Alternative eher Paket B als Paket S passend – Mohammad hat für Czerr Paket S bestätigt, Paket B bleibt als Upgrade im Gespräch.
 
-**Malya's Film Prod.** · Inhaber Mohammad Issa · [Geschäftsadresse]
+**Malya's Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer [laut firma/malyas-film-prod.md]
 
 | | |

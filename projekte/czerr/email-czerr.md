@@ -40,7 +40,7 @@ Alternativen, falls der erste zu werblich klingt:
 >
 > Viele Grüße
 > Mohammad Issa
-> Malya's Film Prod. · [Geschäftsadresse]
+> Malya's Film Prod. · Malteserstraße 148, 12277 Berlin
 > 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu
 
 ---

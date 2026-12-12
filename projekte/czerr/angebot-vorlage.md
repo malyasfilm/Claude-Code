@@ -2,7 +2,7 @@
 
 > **Interner Vermerk, vor dem Druck löschen:** Entwurf, nichts versendet. Preise der Pakete sind von Mohammad bestätigt (13.10.2026). Zusatzoptionen sind "ca."-Preise (Vorschlag), Lieferzeit des Hauptfilms bei A, B, C ist Vorschlag und von Mohammad zu entscheiden. Rechenweg und Annahmen stehen nur in `kalkulation-intern.md`. Vertragstexte vor Nutzung juristisch prüfen lassen.
 
-**Malya's Film Prod.** · Inhaber Mohammad Issa · [Geschäftsadresse]
+**Malya's Film Prod.** · Inhaber Mohammad Issa · Malteserstraße 148, 12277 Berlin
 0152 02090534 · malyasfilm@gmail.com · www.malyasfilm.eu · Steuernummer [laut firma/malyas-film-prod.md]
 
 Stand: 13.10.2026

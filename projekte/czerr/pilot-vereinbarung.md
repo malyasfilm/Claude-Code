@@ -18,7 +18,7 @@
 
 **zwischen**
 
-Malya's Film Prod., Inhaber Mohammad Issa, Einzelunternehmen, [Geschäftsadresse], Telefon 0152 02090534, E-Mail malyasfilm@gmail.com (nachfolgend „**Produzent**“)
+Malya's Film Prod., Inhaber Mohammad Issa, Einzelunternehmen, Malteserstraße 148, 12277 Berlin, Telefon 0152 02090534, E-Mail malyasfilm@gmail.com (nachfolgend „**Produzent**“)
 
 und
 

@@ -15,7 +15,7 @@
 ### Einwilligung in Bild- und Tonaufnahmen und deren Veröffentlichung
 
 **Projekt:** Firmenporträt „[Arbeitstitel]“ der Firma [Firmenname]
-**Produzent / Verantwortlicher für die Aufnahmen:** Malya's Film Prod., Inhaber Mohammad Issa, [Geschäftsadresse], Telefon 0152 02090534, E-Mail malyasfilm@gmail.com
+**Produzent / Verantwortlicher für die Aufnahmen:** Malya's Film Prod., Inhaber Mohammad Issa, Malteserstraße 148, 12277 Berlin, Telefon 0152 02090534, E-Mail malyasfilm@gmail.com
 **Drehdatum / -ort:** [Datum], [Ort]
 
 **1. Worum geht es?**
@@ -76,7 +76,7 @@ Name: ______________________ Unterschrift: ______________________
 ### Einwilligung und Rechteeinräumung der Inhaberin / des Inhabers
 
 **Projekt:** Firmenporträt „[Arbeitstitel]“ von **[Firmenname]**
-**Produzent:** Malya's Film Prod., Inhaber Mohammad Issa, [Geschäftsadresse], Telefon 0152 02090534, E-Mail malyasfilm@gmail.com
+**Produzent:** Malya's Film Prod., Inhaber Mohammad Issa, Malteserstraße 148, 12277 Berlin, Telefon 0152 02090534, E-Mail malyasfilm@gmail.com
 
 **1. Person und Betrieb**
 Name: [z. B. Eftekhar Mian bei Kräuter-Mian; sonst zu ergänzen]
