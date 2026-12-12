@@ -10,6 +10,7 @@ Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 | Firmenname | Malyas Film Prod. |
 | Rechtsform | Einzelunternehmen |
 | Sitz | Berlin |
+| Geschäftsadresse | Malteserstraße 148, 12277 Berlin (darf öffentlich genannt werden, auch in der Signatur) |
 | Steuernummer | 30/358/506641 |
 | Telefon | 0152 02090534 |
 | E-Mail | malyasfilm@gmail.com |
@@ -33,8 +34,8 @@ Hinweise:
 
 | Person | Rolle |
 |---|---|
-| Mohammad | Inhaber, Regie und Produktion |
-| Hamid | Inhaber |
+| Mohammad Issa | Inhaber, Regie und Produktion, Host |
+| Hamid-Gul Estanikzai | Inhaber, Kamera und Schnitt |
 
 Die neun Rollen in `.claude/agents/` sind Arbeitsrollen der KI-Unterstützung,
 keine Angestellten. Sie werden nach außen nie als Mitarbeiter genannt.
@@ -58,7 +59,19 @@ Stand der Profitabilitätsanalyse, nicht als Preisliste nach außen bestätigt:
 | Kamera-/Schnittzuarbeit für Agenturen | 1.500–3.000 € pro Monat möglich | 50–75 € |
 | Musikvideos | 150–800 € pro Monat Umsatz | 15–40 € — zu niedrig |
 
-Offen: verbindliche Paketpreise für Firmenporträts. **[zu prüfen]**
+Paketpreise Firmenporträt mit Host, bestätigt am 13.10.2026 (Details in
+`projekte/firmenportraet/angebot-vorlage.md`). Die Pakete sind Beispiele für
+künftige Angebote:
+
+| Paket | Umfang | Netto | MwSt. 19 % | Brutto |
+|---|---|---|---|---|
+| A Pilot | 1 Drehtag, nur ein Referenzbetrieb | 0 € gegen Gegenleistung | – | – |
+| S | ½ Drehtag, Hauptfilm 3–5 min, 3 Shorts | 1.500,00 € | 285,00 € | 1.785,00 € |
+| B | 1 Drehtag, Hauptfilm 8–12 min, 5 Shorts | 3.300,00 € | 627,00 € | 3.927,00 € |
+| C | 2 Drehtage, Hauptfilm 10–15 min, 10 Shorts | 6.400,00 € | 1.216,00 € | 7.616,00 € |
+
+Fahrtkosten: in Berlin enthalten, außerhalb Berlins 150 € netto je Drehtag
+(bestätigt 12.12.2026).
 
 Grundsatz: Musikvideos werden derzeit unter Wert verkauft. Jede neue
 Musikvideo-Anfrage wird mit mindestens 40 € Stundensatz kalkuliert.
@@ -148,13 +161,13 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
 
 ## 10. Laufende Themen
 
-- Firmenporträt-Projekt: Entscheidungen getroffen, Pakete und Name offen
+- Firmenporträt-Projekt: Pakete und Preise stehen, Formatname offen
   (`projekte/firmenportraet/entscheidungen.md`)
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
 - Namensabweichung im Google-Unternehmensprofil beheben (Felix)
-- Offen: LinkedIn-Stand, Paketpreise Firmenporträt
+- Offen: LinkedIn-Stand
 
 ## 11. Agenten-Regeln
 
