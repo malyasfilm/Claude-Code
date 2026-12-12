@@ -37,7 +37,7 @@ Ihr Betrieb wäre mein Pilotprojekt. Für Sie ist das Ganze deshalb komplett kos
 
 Kurz zu mir: Ich komme aus dem Musikvideo-Bereich und habe überwiegend für andere, größere Produktionen gedreht. Jetzt möchte ich mein eigenes Projekt auf die Beine stellen und bin überzeugt, dass es dafür viel Interesse gibt. Mein Ziel ist es, Betriebe und ihre Arbeit der Öffentlichkeit zu zeigen. Mit Unterstützung moderner KI-Werkzeuge kann ich das professionell und spannend umsetzen.
 
-Für den Dreh bringe ich die gesamte Ausrüstung selbst mit, der Aufwand für Sie bleibt gering. Wir sind zu zweit: ich, Mohammad Issa, vor der Kamera und Hamid Gul Estanikzai hinter der Kamera. Dazu kommen ein Mikrofon und, falls nötig, ein kleines Licht auf der Kamera.
+Für den Dreh bringe ich die gesamte Ausrüstung selbst mit, der Aufwand für Sie bleibt gering. Wir sind zu zweit: ich, Mohammad Issa, vor der Kamera und Hamid-Gul Estanikzai hinter der Kamera. Dazu kommen ein Mikrofon und, falls nötig, ein kleines Licht auf der Kamera.
 
 Ich würde mich freuen, Ihnen das Projekt in einem kurzen Gespräch bei Ihnen vor Ort vorzustellen. Nennen Sie mir gern einen Termin, der Ihnen passt. Ich richte mich ganz nach Ihnen.
 
@@ -56,7 +56,7 @@ malyasfilm@gmail.com · www.malyasfilm.eu
 - **Einstieg:** „Telefonat heute“ stimmte nicht mehr, und du hattest nicht mit Herrn Czerr gesprochen. Jetzt steht dort die Mitarbeiterin, die um die Mail gebeten hat. Ein Datum steht nicht drin, weil der Tag des Anrufs nicht vermerkt ist.
 - **Anrede:** „Guten Tag, Herr Czerr,“ mit Komma nach „Tag“.
 - **Ausrüstungsabsatz:** Satzbau und Großschreibung korrigiert. Die Aussage ist dieselbe: zwei Personen, Mikrofon und bei Bedarf ein kleines Licht.
-- **Hamids Name:** „Hamid Gul Estanikzai“, wie im Pilot-Angebot. Deine Fassung hatte „Hamit-Gul“. **Bitte bestätige die Schreibweise.**
+- **Hamids Name:** „Hamid-Gul Estanikzai“, von dir bestätigt am 12.12.2026 (deine Fassung hatte „Hamit-Gul“).
 - **Signatur:** Die Zeile „Malya's Film MI“ war vermutlich der Alternativtext des Logos, der beim Kopieren mitkam. Im Gmail-Entwurf sitzt dort das Logo. Sonst ist die Signatur unverändert, mit „Malya's“ und Straße.
 - **Fragen nummeriert** wie in der Mail vom 23.10.
 
@@ -104,7 +104,6 @@ malyasfilm@gmail.com · www.malyasfilm.eu
 
 ## Vor dem Senden prüfen
 
-- **Hamids Schreibweise** bestätigen (Hamid Gul Estanikzai oder Hamit-Gul Estanikzai).
 - **Signatur:** Hängt Gmail die Logo-Signatur automatisch an, den Signaturblock oben löschen.
 - **Kein Anhang.** Wird das Pilot-Angebot später verschickt, dann nur neu datiert (das alte galt bis 04.11.2026).
 - **Die einzige Mail.** Kommt bis 04.01.2027 keine Antwort, rufst du am 07.01.2027 an (`anrufleitfaden-czerr-nachfass.md`). Eine dritte Mail wird nicht geschrieben.
