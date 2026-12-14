@@ -49,3 +49,24 @@ Alle Dateien: 48 kHz Stereo, 192 kbit/s (Intros 44,1 kHz Mono, 128 kbit/s).
 | 52–55 | 153,0–165,0 | Ausklang |
 
 **Offen: welcher Abschnitt der Hook ist.** Aus den Daten allein nicht entscheidbar (kein Text, Transkription war hier nicht möglich). Kandidaten für den Hook-Einsatz: 24,02 · 48,02 · 72,02 · 105,02 s.
+
+## Transkript der Vollversion (Whisper small, automatisch, fehlerhaft)
+Grundlage: faster-whisper `small`, Deutsch. **Einzelne Wörter sind falsch gehört** (z. B. „an die Spray“, „halte dich da, fühle dich wach“). Den Originaltext des Nutzers ersetzt das nicht, Zeiten sind aber brauchbar.
+
+| Takt | Zeit (s) | Text (roh) |
+|---|---|---|
+| 9–14 | 24,3–41,7 | Strophe 1: „Der Regen zieht die Lichter an …“ bis „… ob das wirklich alles war“ |
+| 16–19 | 45,5–54,6 | Vor-Hook: „Ich hab gesagt, ich komm auch ohne dich klar / Und jede Nacht beweist mir, was das war“ |
+| **20–23** | **57,8–66,4** | **Hook 1:** „Zwei Uhr und ich halte (die Stadt für) dich wach / Du schläfst schon lang, ich lieg noch wach“ |
+| 24–32 | 70,2–92,9 | Strophe 2: „Ich lauf die Straßen ab …“ bis „… es hat kein Zweck“ |
+| 35–38 | 101,9–111,3 | Vor-Hook, Wiederholung |
+| **39–43** | **112,8–123,2** | **Hook 2:** „Was das war, Zwei Uhr und ich halte die Stadt für dich wach … für dich wach … Du schläfst schon lange, ich lieg noch wach“ |
+| 43–45 | 127,4–135,2 | Bridge: „Ich war zu laut, du warst zu nah …“ |
+| 49–51 | 144,6–150,2 | Schluss: „Zwei Uhr, die Stadt gehört nur mir“ |
+
+Kontrolle des Rasters: Der Hook-Einsatz „Zwei“ liegt beide Male exakt auf **Schlag 2** eines Takts (57,02 + 0,75 = 57,77 s und 114,02 + 0,75 = 114,77 s; gemessen 57,84 und 114,72 s).
+
+## Vorschlag Hook-Loop (12 s = 4 Takte = 360 Frames bei 30 fps)
+- **Takte 20–23: 57,02 s bis 69,02 s.** Der Gesang liegt komplett darin („Zwei“ bei +0,75 s, letzte Zeile endet bei ca. +9,4 s), und danach beginnt bei Takt 24 der Break.
+- Frame-Marken (0-basiert, Audiodatei ab Frame 0): Start **1711**, Ende **2071** (exklusiv), Abweichung zur Takt-Grenze unter 0,02 s.
+- Alternative Hook 2: Takte 39–42, 114,02 s bis 126,02 s (längerer „für dich wach“-Auslauf). **Noch nicht vom Nutzer bestätigt.**
