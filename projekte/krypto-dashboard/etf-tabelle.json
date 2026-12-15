@@ -1,0 +1,130 @@
+[
+ {
+  "produkt": "Direxion ANTO / ANTD",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, 2-fach long / 2-fach short",
+  "termin": "23.11.2026",
+  "status": "handelt, Kostenquote 0,99 %",
+  "hinweis": "Hebel gilt nur für einen Tag"
+ },
+ {
+  "produkt": "ProShares ANTU / ANTY",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, gehebelt long / invers",
+  "termin": "23.11.2026",
+  "status": "handelt",
+  "hinweis": "ANTY ist der erste inverse Einzelaktien-ETF von ProShares"
+ },
+ {
+  "produkt": "GraniteShares AIL / ANS",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, 2-fach long / 2-fach short",
+  "termin": "23.11.2026",
+  "status": "handelt an der Nasdaq",
+  "hinweis": "Hebel gilt nur für einen Tag"
+ },
+ {
+  "produkt": "REX/Tuttle CLAU",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, 2-fach long",
+  "termin": "23.11.2026",
+  "status": "handelt, Kostenquote 1,50 %",
+  "hinweis": "Hebel gilt nur für einen Tag"
+ },
+ {
+  "produkt": "Leverage Shares Anthropic-ETFs",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, 2-fach long, 2-fach short, 1-fach short (ANSS)",
+  "termin": "23.11.2026",
+  "status": "handelt an der Cboe",
+  "hinweis": "Kürzel der 2-fach-Fonds nicht gefunden"
+ },
+ {
+  "produkt": "Defiance ANTC / ANTQ",
+  "phase": "gestartet",
+  "basis": "Anthropic-Aktie, 2-fach long / 2-fach short",
+  "termin": "um den 23.11.2026",
+  "status": "handelt",
+  "hinweis": "Starttag nicht exakt belegt"
+ },
+ {
+  "produkt": "Harbor ANTW",
+  "phase": "gestartet",
+  "basis": "Anthropic-Umfeld, hält keine Anthropic-Aktien",
+  "termin": "12.08.2026",
+  "status": "handelt, Kostenquote 0,59 %",
+  "hinweis": "ca. 5,3 Mio. $ Fondsvermögen (16.11.)"
+ },
+ {
+  "produkt": "Harbor OAIW",
+  "phase": "gestartet",
+  "basis": "OpenAI-Umfeld, hält keine OpenAI-Anteile",
+  "termin": "12.08.2026",
+  "status": "handelt, Kostenquote 0,59 %",
+  "hinweis": "ca. 5,3 Mio. $ Fondsvermögen (16.11.)"
+ },
+ {
+  "produkt": "Tuttle OpenAI 0DTE Covered Call ETF",
+  "phase": "eingereicht",
+  "basis": "OpenAI über Derivate",
+  "termin": "08.01.2027",
+  "status": "geplantes Wirksamkeitsdatum laut Änderung vom 10.12.2026",
+  "hinweis": "Termin wurde bereits verschoben"
+ },
+ {
+  "produkt": "Tuttle 2-fach-ETFs auf private Firmen",
+  "phase": "eingereicht",
+  "basis": "u. a. OpenAI und SpaceX über Perpetual Futures",
+  "termin": "offen",
+  "status": "Registrierung vom 26.10.2026",
+  "hinweis": "tauscht bei Börsengang auf die Aktie um"
+ },
+ {
+  "produkt": "GraniteShares 3-fach-Krypto-ETFs",
+  "phase": "eingereicht",
+  "basis": "BTC, ETH, SOL, XRP, 3-fach gehebelt",
+  "termin": "30.11.2026",
+  "status": "geplantes Wirksamkeitsdatum",
+  "hinweis": "Start nicht bestätigt"
+ },
+ {
+  "produkt": "Grayscale BNB ETF (GBNB)",
+  "phase": "eingereicht",
+  "basis": "BNB (Spot), ohne Staking",
+  "termin": "offen",
+  "status": "3. Änderung des S-1, Stand Mai 2026",
+  "hinweis": "neuere Meldungen nicht gefunden"
+ },
+ {
+  "produkt": "Franklin Ethereum ETF (Staking-Zusatz)",
+  "phase": "unklar",
+  "basis": "ETH-Staking",
+  "termin": "Frist war 13.11.2025",
+  "status": "keine Entscheidung gefunden",
+  "hinweis": "Frist lag 2025, nicht 2026"
+ },
+ {
+  "produkt": "Franklin Solana (SOEZ) / XRP (XRPZ)",
+  "phase": "gestartet",
+  "basis": "SOL mit Staking / XRP",
+  "termin": "03.12.2025 / 24.11.2025",
+  "status": "handeln an der NYSE Arca",
+  "hinweis": "bisher fälschlich als offen geführt"
+ },
+ {
+  "produkt": "VanEck JitoSOL ETF",
+  "phase": "zurückgezogen",
+  "basis": "gestaktes Solana",
+  "termin": "14.10.2026",
+  "status": "Nasdaq zog den Börsenantrag zurück",
+  "hinweis": "Frist 15.11. damit entfallen"
+ },
+ {
+  "produkt": "Grayscale Cardano ETF",
+  "phase": "zurückgezogen",
+  "basis": "ADA (Spot)",
+  "termin": "10.08.2026",
+  "status": "Registrierung zurückgezogen",
+  "hinweis": "ADA nur noch in Fonds mit mehreren Coins"
+ }
+]
