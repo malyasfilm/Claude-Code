@@ -42,9 +42,9 @@ Bedingung: Firma mit Vorzeigewert, schriftlich vereinbarte Nutzungsrechte.
 
 1. **Projektname.** Noch nicht festgelegt. Zuständig: Mira.
 2. **Dritte Person.** Genaue Kriterien.
-4. **Einverständnis für Kunden und Passanten.** Eigene Variante ja oder nein, wartet auf Mohammad.
-5. **Rechtsprüfung.** Verträge, Einverständnisse, Health Claims, Nachtdreh unter 18.
-6. **Steuer.** Behandlung des Piloten als Sachwert klären.
+3. **Einverständnis für Kunden und Passanten.** Eigene Variante ja oder nein, wartet auf Mohammad.
+4. **Rechtsprüfung.** Verträge, Einverständnisse, Health Claims, Nachtdreh unter 18.
+5. **Steuer.** Behandlung des Piloten als Sachwert klären.
 
 ## Nächster Schritt
 
