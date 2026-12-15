@@ -58,7 +58,11 @@ Stand der Profitabilitätsanalyse, nicht als Preisliste nach außen bestätigt:
 | Kamera-/Schnittzuarbeit für Agenturen | 1.500–3.000 € pro Monat möglich | 50–75 € |
 | Musikvideos | 150–800 € pro Monat Umsatz | 15–40 € — zu niedrig |
 
-Offen: verbindliche Paketpreise für Firmenporträts. **[zu prüfen]**
+Firmenporträt-Pakete, von Mohammad im Chat bestätigt (15.12.2026), netto:
+S Compact 1.500 €, B Standard 3.300 €, C Premium 6.400 €. Express 375 €.
+Pilot kostenlos oder bezahlt, Preis auf Nachfrage. Bedingungen und Rechte:
+`projekte/firmenportraet/entscheidungen.md`. Eine veröffentlichte Preisliste
+gibt es noch nicht. **[zu prüfen]**
 
 Grundsatz: Musikvideos werden derzeit unter Wert verkauft. Jede neue
 Musikvideo-Anfrage wird mit mindestens 40 € Stundensatz kalkuliert.
@@ -148,13 +152,13 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
 
 ## 10. Laufende Themen
 
-- Firmenporträt-Projekt: Entscheidungen getroffen, Pakete und Name offen
-  (`projekte/firmenportraet/entscheidungen.md`)
+- Firmenporträt-Projekt: Pakete stehen, Name offen, erste Anrufe stehen aus
+  (`projekte/firmenportraet/entscheidungen.md`, `uebergabe-stand.md`)
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
 - Namensabweichung im Google-Unternehmensprofil beheben (Felix)
-- Offen: LinkedIn-Stand, Paketpreise Firmenporträt
+- Offen: LinkedIn-Stand, veröffentlichte Preisliste Firmenporträt
 
 ## 11. Agenten-Regeln
 
