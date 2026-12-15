@@ -95,9 +95,9 @@ Aus dem zweiten Chat offen, hier mit dem Stand aus dem ersten Chat:
 |---|---|
 | Welche Bäckerei? | Beantwortet: Czerr und Zimmermann, beide per Telefon. Fahland wartet. |
 | Werktage oder Kalendertage, Express? | Beantwortet: Werktage, Express 375 € netto. |
-| Mian-Pilot 8–12 Min. oder 3–5 Min.? | **Offen** |
+| Mian-Pilot 8–12 Min. oder 3–5 Min.? | Beantwortet: immer 8–12 Min., bei Bedarf länger |
 | Kriterien dritte Person (3+ Sprecher, 2+ Orte, 5+ Personen im Bild, Maschinenlärm, 2+ Drehtage)? | **Offen**, Nutzer hat nur "größere Drehs" gesagt |
-| Wochenend-Aufschlag? | **Offen** |
+| Wochenend-Aufschlag? | Beantwortet: keiner |
 | Mian: zwei Termine (Werktag und Samstagsmarkt)? | **Offen**, Mian ist ohnehin bis Januar zurückgestellt |
 | Einverständnis-Variante für Kunden und Passanten? | **Offen** |
 | Mit der Pilot-Frage: kostenlos oder auch bezahlt? | Beantwortet: "kann auch kosten" |

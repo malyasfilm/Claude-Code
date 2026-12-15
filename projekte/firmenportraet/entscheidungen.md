@@ -16,6 +16,9 @@ Gesamtstand und Aufgaben: `uebergabe-stand.md`.
 | Express | 375 € netto |
 | Lieferzeit | Werktage. Shorts und Paket S 4–5, Hauptfilm bis 10 |
 | Dritte Person | Nur bei größeren Drehs |
+| Pilotlänge | Immer 8–12 Minuten, bei Bedarf länger (bestätigt 15.12.2026) |
+| Wochenend-Aufschlag | Keiner (bestätigt 15.12.2026) |
+| Zielkunden-Liste | Die 52er Liste ist die gültige (bestätigt 15.12.2026) |
 | Google-Bewertung | Freiwillige Bitte nach der Lieferung, keine Vertragspflicht |
 | Akquisekanäle | Telefon und persönlich zuerst, danach LinkedIn. Keine Kalt-E-Mail (UWG § 7). |
 | Vorbereitung | Testaufnahmen als Host vor dem ersten Dreh |
@@ -38,12 +41,10 @@ Bedingung: Firma mit Vorzeigewert, schriftlich vereinbarte Nutzungsrechte.
 ## Offene Punkte
 
 1. **Projektname.** Noch nicht festgelegt. Zuständig: Mira.
-2. **Pilotlänge Kräuter-Mian.** 8–12 oder 3–5 Minuten.
-3. **Dritte Person.** Genaue Kriterien.
-4. **Wochenend-Aufschlag.** Ja oder nein.
-5. **Einverständnis für Kunden und Passanten.** Eigene Variante ja oder nein.
-6. **Rechtsprüfung.** Verträge, Einverständnisse, Health Claims, Nachtdreh unter 18.
-7. **Steuer.** Behandlung des Piloten als Sachwert klären.
+2. **Dritte Person.** Genaue Kriterien.
+4. **Einverständnis für Kunden und Passanten.** Eigene Variante ja oder nein, wartet auf Mohammad.
+5. **Rechtsprüfung.** Verträge, Einverständnisse, Health Claims, Nachtdreh unter 18.
+6. **Steuer.** Behandlung des Piloten als Sachwert klären.
 
 ## Nächster Schritt
 
