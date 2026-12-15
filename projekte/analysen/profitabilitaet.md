@@ -65,3 +65,54 @@ reicht nicht für belastbare Vergleiche.
 2. Firmenporträt-Vertrieb parallel aufbauen — Lena und Viktor.
 3. Musikvideopreise anheben — Viktor und Anna.
 4. Bei Reichweitenaufbau Formate mit Publikum bevorzugen — Jamal.
+
+## Nachtrag aus dem früheren Chat
+
+Angaben aus den Originaldateien `lena-profitabilitaet.md` und
+`jamal-profile-analyse.md` auf dem PC, soweit sie im Chat genannt wurden.
+Die Originale liegen nicht im Repo.
+
+**Lena**
+
+- Der Engpass ist die Nachfrage, nicht der Preis. Für 6.000 € im Monat
+  reichen 10 bis 11 Kameratage zu je 550 €. Es kommen aber nur 3 bis 4
+  Anfragen im Monat.
+- Firmen-Content: 1.250 bis 2.000 € zum Start, mit Retainer bis etwa 3.750 €
+  im Monat. Diese Spanne ist durch die bestätigten Pakete (1.500 / 3.300 /
+  6.400 €) überholt.
+- Musikvideos laufen intern ab 150 € pro Projekt, das sind 15 bis 40 € pro
+  Stunde. Für Neukunden ist ein höherer Preis nötig.
+- KI-Musik: Mehrere Plattformen nehmen KI-Titel aus den Auszahlungen aus oder
+  schränken sie ein. Einige Angaben stammen nur aus Sekundärquellen und sind
+  vor Preisentscheidungen an den Originalquellen zu prüfen.
+
+**Jamal, Levant**
+
+| Kennzahl | Wert |
+|---|---|
+| YouTube beigetreten | 12.06.2026 |
+| YouTube-Videos | 81 |
+| YouTube-Aufrufe gesamt | 36.140.336 |
+| Abonnenten pro Tag im Schnitt | rund 695 |
+| TikTok: lesbare Kacheln | 36, davon 19 Live-Clips |
+| Live-Clips, Median | rund 585.000 Aufrufe |
+| Piano-Clips mit Liedzeile (7) | rund 62.000 Aufrufe |
+| Kacheln über 1 Mio. | 5, alle mit Bühne und viel Publikum |
+
+Der Vergleich beruht auf einer kleinen Stichprobe ohne Upload-Daten und ist
+nur eine Tendenz. Die Screenshots trugen kein Datum, eine Entwicklung lässt
+sich daraus nicht ablesen. Das Profil gehört einem anderen Künstler. Es
+werden nur öffentliche Zahlen ausgewertet, keine Inhalte oder Konzepte
+übernommen.
+
+Übertragbar auf Malya's: Publikums-Totalen bei Event- und Aftermovie-Clips.
+Nicht übertragbar: die Maske. Die B2B-Arbeit lebt vom Gesicht und Namen von
+Mohammad.
+
+**Offene Entscheidungen aus dem früheren Chat**
+
+1. Track A zuerst, parallel Track B, oder anders?
+2. Neuer Preis für Musikvideos.
+3. KI-Musik und Familien-Content aus dem Plan streichen? Diego läuft
+   inzwischen als Lernprojekt.
+4. Angaben zu Maurice (Berlin-Content) und zu City65 nachliefern.

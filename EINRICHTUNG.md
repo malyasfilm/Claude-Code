@@ -75,6 +75,55 @@ Anweisung, arbeiten aber nicht eigenständig parallel. Für Strategie,
 Textarbeit und Entscheidungen genügt das. Für mehrstufige Arbeit ist Weg 1
 besser.
 
+## Weg 3 — Dein PC (laut früherem Chat bereits eingerichtet)
+
+Der frühere Chat nennt eine globale Einrichtung auf deinem Windows-PC:
+
+| Was | Wo |
+|---|---|
+| Teamregeln | `C:\Users\crimi\.claude\CLAUDE.md` |
+| Neun Mitarbeiter | `C:\Users\crimi\.claude\agents\` |
+| 51 Skills | `C:\Users\crimi\.claude\skills\` |
+| Firmenwissen, Projekte | `C:\Users\crimi\Documents\Claude\` |
+
+Dateien in `~/.claude` gelten in jeder Claude-Code-Sitzung auf diesem PC,
+unabhängig vom Ordner. Damit ist "in jedem Chat" für Claude Code am PC schon
+erfüllt. Auf claude.ai und in Cloud-Sitzungen greift das nicht, dafür sind
+Weg 1 und Weg 2 da.
+
+**Wichtig: Nichts auf dem PC mit den Repo-Dateien überschreiben.** Die
+Repo-Fassung der Rollen und des Firmenwissens ist aus Zusammenfassungen neu
+gebaut. Die PC-Fassung ist die Originalarbeit, mit zugeteilten Skills,
+12 Regeln und 28 Dateien zum Firmenporträt. Der Weg läuft vom PC ins Repo,
+nicht umgekehrt. Bis dahin ist der PC die führende Quelle für alles, was dort
+liegt.
+
+### Originale ins Repo holen
+
+Dieser Cloud-Sitzung ist der PC nicht zugänglich (die Ordner `Claude` und
+`Documents` sind für Cloud-Sitzungen nicht freigegeben). Deshalb:
+
+1. Auf dem Desktop einen neuen Ordner `pc-original` anlegen.
+2. Hineinkopieren (kopieren, nicht verschieben):
+   - den Ordner `C:\Users\crimi\.claude\agents`
+   - aus `C:\Users\crimi\Documents\Claude` die Ordner `firma`, `projekte`
+     und `.agents` sowie die Datei `CLAUDE.md`
+3. Auf GitHub das Repository `Claude-Code` öffnen, **Add file** →
+   **Upload files**, den Ordner `pc-original` hineinziehen, committen.
+   Pro Upload sind höchstens 100 Dateien erlaubt. Bei mehr den Ordner in zwei
+   Teile aufteilen (`pc-original-1`, `pc-original-2`).
+4. In einer neuen Sitzung mit diesem Repository sagen: "Gleiche pc-original
+   mit dem Repo ab." Ich übernehme, was fehlt oder besser ist, und lösche den
+   Ordner danach.
+
+Der Ordner heißt absichtlich `pc-original`. Direkt in `firma` oder
+`projekte` hochgeladen würde er neuere Dateien im Repo überschreiben.
+
+Die Skills (`marketingskills-main`, `andrej-karpathy-skills-main`) liegen in
+deinem Download-Ordner. Wenn Cloud-Sitzungen sie nutzen sollen, kommen sie
+ebenfalls ins Repo, unter `.claude/skills/`. Sag Bescheid, dann baue ich das
+ein.
+
 ## Beide Wege zusammen
 
 Sinnvoll ist beides: Weg 1 für die eigentliche Arbeit, Weg 2 für schnelle

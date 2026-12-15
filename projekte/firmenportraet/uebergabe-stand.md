@@ -71,7 +71,9 @@ telefoniert wurde. Bisher wurde **kein Kontakt** aufgenommen.
 
 Alle Unterlagen im Malyas-Design. Entspricht `firma/design.md`: Big Shoulders
 Display, Rec-Rot, REC-Timecode links, Logo rechts im schwarzen Kopfband.
-Logo: schwarz mit roter Kontur, 752 × 444 px, `firma/assets/logo.png`.
+Logo: Farbverlauf von Rot nach Orange, 320 × 211 px, `firma/assets/logo.png`.
+(Bestätigt von Mohammad am 15.12.2026. Die frühere Angabe "schwarz mit roter
+Kontur, 752 × 444 px" gilt nicht.)
 
 ## 3. Firmen im Blick
 

@@ -7,6 +7,7 @@ Thumbnails, Social-Media-Grafiken.
 ## Logo
 
 `firma/assets/logo.png` — 320 × 211 Pixel, transparenter Hintergrund.
+Bestätigt von Mohammad am 15.12.2026: Das Logo ist der rot-orange Verlauf.
 
 Motiv: Filmklappe und Kamera als Umrisszeichnung, darin ein Play-Symbol im
 Kreis. Durchgehender Farbverlauf von Rot oben links nach Orange rechts.

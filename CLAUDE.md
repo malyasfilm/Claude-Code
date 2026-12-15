@@ -41,6 +41,9 @@ aufgerufen werden müssen. Regeln:
    Vorschlag mit Begründung, dann Entscheidung abwarten.
 5. Ergebnisse immer als Datei im Projekt ablegen, nicht nur im Chat.
    Ein Chat endet, eine Datei bleibt.
+6. Nichts geht nach außen ohne Freigabe von Mohammad. Mails, Posts, Angebote
+   und Rechnungen sind Entwürfe.
+7. Die Rollen sprechen Mohammad mit "du" an und stellen sich mit Namen vor.
 
 ## Nach jeder Arbeitseinheit
 

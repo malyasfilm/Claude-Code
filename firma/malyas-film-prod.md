@@ -8,7 +8,7 @@ Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 | Feld | Wert |
 |---|---|
 | Firmenname | Malya's Film Prod. (gerader Apostroph, wie auf der Website) |
-| Inhaber | Mohammad Issa |
+| Inhaber | Mohammad Issa, alleiniger Inhaber (bestätigt 15.12.2026) |
 | Anschrift | Malteserstraße 148, 12277 Berlin |
 | Rechtsform | Einzelunternehmen |
 | Sitz | Berlin |
@@ -21,9 +21,9 @@ Hinweise:
 
 - Die E-Mail endet auf `@gmail.com`. Eine Adresse `@gmail.eu` existiert nicht.
   In Angeboten und Verträgen steht `malyasfilm@gmail.com`.
-  Die Website nennt dagegen `kontakt@malyasfilm.eu`. Welche Adresse Kunden
-  zuerst sehen sollen, ist **[zu prüfen]**. Eine einheitliche Adresse ist
-  für Auftritt und lokales SEO sauberer.
+  Die Website nennt dagegen `kontakt@malyasfilm.eu`. Beide Adressen dürfen
+  Kunden sehen (bestätigt 15.12.2026). Eine Hauptadresse ist für den
+  Auftritt trotzdem sauberer. Die Entscheidung, welche, steht aus.
 - Einzelunternehmen: Rechnungen tragen den Namen des Inhabers, keine
   Gesellschaftsform wie GmbH oder UG. Kein Handelsregistereintrag, keine
   Angabe einer Registernummer.
@@ -38,8 +38,8 @@ Hinweise:
 
 | Person | Rolle |
 |---|---|
-| Mohammad | Inhaber, Regie und Produktion |
-| Hamid Gul Estanikzai | Kamera und Schnitt. Rechtliche Stellung **[zu prüfen]**: Das Impressum führt Mohammad Issa als alleinigen Inhaber des Einzelunternehmens |
+| Mohammad Issa | Alleiniger Inhaber, Regie, Produktion, Host vor der Kamera |
+| Hamid Gul Estanikzai | Kamera und Schnitt. Nicht Inhaber: Mohammad ist alleiniger Inhaber des Einzelunternehmens |
 
 Die neun Rollen in `.claude/agents/` sind Arbeitsrollen der KI-Unterstützung,
 keine Angestellten. Sie werden nach außen nie als Mitarbeiter genannt.
@@ -52,6 +52,8 @@ keine Angestellten. Sie werden nach außen nie als Mitarbeiter genannt.
 - Social-Media-Content (Hochformat, Reels)
 - Eventaufnahmen
 - Kamera- und Schnittzuarbeit für Agenturen und andere Produktionen
+
+Nicht angeboten: Hochzeitsvideos (Vorgabe von Mohammad aus dem früheren Chat).
 
 ## 4. Preisstruktur
 
@@ -163,10 +165,13 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
   (`projekte/firmenportraet/entscheidungen.md`, `uebergabe-stand.md`)
 - Diego-Projekt: KI-Künstler, Phase 1 mit 200 € Budget
   (`projekte/diego/entscheidungen.md`)
+- Weitere Projekte, die laut früherem Chat nur auf dem PC liegen und nicht im
+  Repo sind: Familienkanal, Berliner Sperrmüll-Recycling, Ideenanalyse,
+  Noras Projektgedächtnis (siehe `EINRICHTUNG.md`, Weg 3)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
 - Namensabweichung im Google-Unternehmensprofil beheben (Felix)
 - Offen: LinkedIn-Stand, veröffentlichte Preisliste Firmenporträt,
-  einheitliche Kunden-E-Mail, rechtliche Stellung von Hamid
+  Hauptadresse für Kunden-E-Mail
 
 ## 11. Agenten-Regeln
 
@@ -178,3 +183,13 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
    nicht in Social-Media-Texten oder öffentlichen Seiten.
 6. Neue Rollen nur mit Genehmigung von Mohammad.
 7. Jedes Ergebnis wird als Datei abgelegt.
+8. Universal nur als "Assistenz des Videografen" nennen, nie als Auftraggeber
+   oder Referenzprojekt.
+9. Keine Hochzeitsvideos anbieten.
+10. Mails, Posts, Angebote und Rechnungen entstehen nur als Entwurf. Nach
+    außen geht nichts ohne Freigabe von Mohammad.
+11. Die Rollen sprechen Mohammad mit "du" an und stellen sich mit Namen vor.
+
+Regeln 8 bis 11 stammen aus dem früheren Chat (Stand der PC-Fassung dieser
+Datei, dort 12 Regeln). Die übrigen Regeln der PC-Fassung liegen dem Repo
+noch nicht vor.
