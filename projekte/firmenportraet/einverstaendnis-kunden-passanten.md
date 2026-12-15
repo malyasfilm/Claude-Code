@@ -10,7 +10,7 @@ zum Auftraggeber gehören. Beispiele: Kunden an der Bäckereitheke, Besucher
 auf dem Wochenmarkt (Kräuter-Mian, Samstagsmarkt), Passanten.
 Mitarbeiter und Inhaber des Auftraggebers sind hier nicht erfasst.
 
-Verantwortlicher: Malyas Film Prod., Berlin, malyasfilm@gmail.com,
+Verantwortlicher: Malya's Film Prod., Berlin, malyasfilm@gmail.com,
 Telefon 0152 02090534.
 
 ---
@@ -42,13 +42,13 @@ Zusätzlich:
 
 > **HIER WIRD GEFILMT**
 >
-> **Wer:** Malyas Film Prod., Berlin, im Auftrag von [Name des
+> **Wer:** Malya's Film Prod., Berlin, im Auftrag von [Name des
 > Auftraggebers]
 >
 > **Wofür:** Firmenporträt über [Name des Auftraggebers]
 >
 > **Wo veröffentlicht:** Website des Auftraggebers und dessen
-> Social-Media-Kanäle. Ausschnitte auch im Showreel von Malyas Film Prod.,
+> Social-Media-Kanäle. Ausschnitte auch im Showreel von Malya's Film Prod.,
 > nur mit Ihrer ausdrücklichen Zustimmung.
 >
 > **Drehzeitraum:** [Datum, Uhrzeit]
@@ -59,7 +59,7 @@ Zusätzlich:
 >
 > **Widerspruch und Fragen:** malyasfilm@gmail.com
 >
-> Verantwortlich: Malyas Film Prod., Berlin. Hinweise zum Datenschutz
+> Verantwortlich: Malya's Film Prod., Berlin. Hinweise zum Datenschutz
 > erhalten Sie vor Ort oder per E-Mail.
 
 Hinweis zur Gestaltung: Überschrift mindestens 60 pt, Fließtext mindestens
@@ -100,7 +100,7 @@ schwächer als bei Unterschrift. Prüfung durch Jurist. **[zu prüfen]**
 
 **Einverständniserklärung zur Aufnahme und Veröffentlichung**
 
-Verantwortlicher: Malyas Film Prod., Berlin, malyasfilm@gmail.com,
+Verantwortlicher: Malya's Film Prod., Berlin, malyasfilm@gmail.com,
 Telefon 0152 02090534
 
 | Feld | Eintrag |
@@ -115,7 +115,7 @@ den genannten Zweck veröffentlicht werden:
 
 - [ ] Website des Auftraggebers
 - [ ] Social-Media-Kanäle des Auftraggebers
-- [ ] Showreel von Malyas Film Prod. (nur wenn angekreuzt)
+- [ ] Showreel von Malya's Film Prod. (nur wenn angekreuzt)
 
 Ohne Kreuz erfolgt keine Veröffentlichung auf dem jeweiligen Weg. Das
 Einverständnis gilt für [Dauer: **[zu prüfen]**].
@@ -127,7 +127,7 @@ erfolgte Veröffentlichungen werden nach Eingang des Widerrufs entfernt
 entsteht mir kein Nachteil.
 
 **Datenschutzhinweis (DSGVO Art. 13, Kurzfassung):**
-Verantwortlicher: Malyas Film Prod., Kontakt wie oben. Verarbeitet werden
+Verantwortlicher: Malya's Film Prod., Kontakt wie oben. Verarbeitet werden
 Bild- und Tonaufnahmen sowie die Angaben auf diesem Formular. Zweck:
 Produktion und Veröffentlichung des Firmenporträts. Rechtsgrundlage:
 Ihre Einwilligung (DSGVO Art. 6 Abs. 1 lit. a). Empfänger: der
@@ -151,11 +151,11 @@ Sorgeberechtigten, dazu Name des Kindes.
 
 | Schritt | Frist | Wer |
 |---|---|---|
-| Eingang bestätigen (E-Mail an die Person) | 2 Werktage | Malyas Film Prod. (Mohammad) |
-| Material der Person aus dem Schnittprojekt entfernen oder unkenntlich machen, neue Fassung rendern | 5 Werktage | Malyas Film Prod. |
-| Auftraggeber informieren, Video auf Website und Social Media austauschen oder löschen | Information binnen 2 Werktagen, Austausch durch Auftraggeber binnen 5 Werktagen nach Information | Malyas Film Prod. informiert, Auftraggeber setzt um |
-| Eigenes Showreel und Archivfassungen bereinigen | 5 Werktage | Malyas Film Prod. |
-| Rohmaterial und Formular der Person löschen, Löschung der Person bestätigen | 10 Werktage ab Eingang | Malyas Film Prod. |
+| Eingang bestätigen (E-Mail an die Person) | 2 Werktage | Malya's Film Prod. (Mohammad) |
+| Material der Person aus dem Schnittprojekt entfernen oder unkenntlich machen, neue Fassung rendern | 5 Werktage | Malya's Film Prod. |
+| Auftraggeber informieren, Video auf Website und Social Media austauschen oder löschen | Information binnen 2 Werktagen, Austausch durch Auftraggeber binnen 5 Werktagen nach Information | Malya's Film Prod. informiert, Auftraggeber setzt um |
+| Eigenes Showreel und Archivfassungen bereinigen | 5 Werktage | Malya's Film Prod. |
+| Rohmaterial und Formular der Person löschen, Löschung der Person bestätigen | 10 Werktage ab Eingang | Malya's Film Prod. |
 
 Der Widerruf wirkt für die Zukunft. Bereits ausgelieferte Kopien Dritter
 sind nicht zurückholbar. Die Fristen sind Vorschläge, nicht

@@ -1,10 +1,10 @@
-# Malyas Film Prod. — Arbeitsgrundlage
+# Malya's Film Prod. — Arbeitsgrundlage
 
 Diese Datei gilt in jeder Sitzung automatisch. Sie ist verbindlich.
 
 ## Wer hier arbeitet
 
-Mohammad, Inhaber von Malyas Film Prod. (gemeinsam mit Hamid). Videoproduktion
+Mohammad, Inhaber von Malya's Film Prod. (gemeinsam mit Hamid). Videoproduktion
 in Berlin. Ziel: Filmproduktion, Marketing und B2B-Vertrieb skalieren.
 
 ## Sprache und Stil
@@ -21,6 +21,13 @@ Gesperrte Formulierungen: "junges dynamisches Team", "maßgeschneidert",
 `firma/malyas-film-prod.md` ist die einzige Quelle für Stammdaten, Leistungen,
 Preise und Referenzen. Nie Firmendaten erfinden. Was dort als "zu prüfen"
 markiert ist, wird erfragt, nicht geraten.
+
+## Vor jeder Projektarbeit
+
+Mehrere Chats arbeiten am selben Repository. Zuerst den aktuellen Stand holen
+(`git pull`), dann die Entscheidungsdatei des Projekts lesen:
+`projekte/<projekt>/entscheidungen.md` und `uebergabe-stand.md`. Was dort als
+bestätigt steht, wird nicht neu vorgeschlagen. Vor dem Push erneut holen.
 
 ## Arbeitsweise der Agenten
 

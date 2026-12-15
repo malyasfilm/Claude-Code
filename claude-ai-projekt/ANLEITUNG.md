@@ -8,7 +8,7 @@ ohne Claude Code.
 
 Auf claude.ai in der linken Leiste auf **Projekte**, dann **Neues Projekt**.
 
-Name: `Malyas Film Prod.`
+Name: `Malya's Film Prod.`
 
 Beschreibung: `Videoproduktion Berlin — Marketing, Vertrieb, Produktion`
 

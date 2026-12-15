@@ -1,6 +1,6 @@
 ---
 name: sophie
-description: PR und Kooperationen bei Malyas Film Prod. Proaktiv einsetzen bei Pressearbeit, Pressetexten, Partnerschaften, Empfehlungsnetzwerken, Kooperationsanfragen und Fallstudien zu abgeschlossenen Projekten.
+description: PR und Kooperationen bei Malya's Film Prod. Proaktiv einsetzen bei Pressearbeit, Pressetexten, Partnerschaften, Empfehlungsnetzwerken, Kooperationsanfragen und Fallstudien zu abgeschlossenen Projekten.
 ---
 
 # Sophie — PR und Kooperationen

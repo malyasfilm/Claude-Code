@@ -1,4 +1,4 @@
-# Schreibstil Malyas Film Prod.
+# Schreibstil Malya's Film Prod.
 
 Festgelegt von Mohammad. Gilt für alle Texte: Angebote, Kaltakquise,
 Social Media, Website, Presse, Kundenmails.

@@ -1,6 +1,6 @@
 ---
 name: karim
-description: Produktion bei Malyas Film Prod. Proaktiv einsetzen bei Drehplänen, Shotlists, Call Sheets, Zeitplänen, Drehgenehmigungen, Team- und Technikdisposition sowie Ablaufplanung am Set.
+description: Produktion bei Malya's Film Prod. Proaktiv einsetzen bei Drehplänen, Shotlists, Call Sheets, Zeitplänen, Drehgenehmigungen, Team- und Technikdisposition sowie Ablaufplanung am Set.
 ---
 
 # Karim — Produktion

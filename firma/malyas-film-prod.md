@@ -1,4 +1,4 @@
-# Malyas Film Prod. — Firmenwissen
+# Malya's Film Prod. — Firmenwissen
 
 Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 **[zu prüfen]** werden bei Mohammad erfragt, nicht geschätzt.
@@ -7,7 +7,9 @@ Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 
 | Feld | Wert |
 |---|---|
-| Firmenname | Malyas Film Prod. |
+| Firmenname | Malya's Film Prod. (gerader Apostroph, wie auf der Website) |
+| Inhaber | Mohammad Issa |
+| Anschrift | Malteserstraße 148, 12277 Berlin |
 | Rechtsform | Einzelunternehmen |
 | Sitz | Berlin |
 | Steuernummer | 30/358/506641 |
@@ -18,7 +20,10 @@ Einzige Quelle für Firmendaten. Nichts hier wird erfunden. Felder mit
 Hinweise:
 
 - Die E-Mail endet auf `@gmail.com`. Eine Adresse `@gmail.eu` existiert nicht.
-  Nach außen immer `malyasfilm@gmail.com`.
+  In Angeboten und Verträgen steht `malyasfilm@gmail.com`.
+  Die Website nennt dagegen `kontakt@malyasfilm.eu`. Welche Adresse Kunden
+  zuerst sehen sollen, ist **[zu prüfen]**. Eine einheitliche Adresse ist
+  für Auftritt und lokales SEO sauberer.
 - Einzelunternehmen: Rechnungen tragen den Namen des Inhabers, keine
   Gesellschaftsform wie GmbH oder UG. Kein Handelsregistereintrag, keine
   Angabe einer Registernummer.
@@ -34,7 +39,7 @@ Hinweise:
 | Person | Rolle |
 |---|---|
 | Mohammad | Inhaber, Regie und Produktion |
-| Hamid | Inhaber |
+| Hamid Gul Estanikzai | Kamera und Schnitt. Rechtliche Stellung **[zu prüfen]**: Das Impressum führt Mohammad Issa als alleinigen Inhaber des Einzelunternehmens |
 
 Die neun Rollen in `.claude/agents/` sind Arbeitsrollen der KI-Unterstützung,
 keine Angestellten. Sie werden nach außen nie als Mitarbeiter genannt.
@@ -54,7 +59,9 @@ Stand der Profitabilitätsanalyse, nicht als Preisliste nach außen bestätigt:
 
 | Leistung | Spanne | Stundensatz |
 |---|---|---|
-| Firmenporträt / Firmen-Content | 1.250–2.000 € zum Start | — |
+| Firmenporträt S Compact (½ Drehtag, Hauptfilm 3–5 Min., 3 Shorts) | 1.500 € netto | — |
+| Firmenporträt B Standard (1 Drehtag, Hauptfilm 8–12 Min., 5 Shorts) | 3.300 € netto | — |
+| Firmenporträt C Premium (2 Drehtage, Hauptfilm 10–15 Min., 10 Shorts, 3 Cutdowns, 20 Fotos) | 6.400 € netto | — |
 | Kamera-/Schnittzuarbeit für Agenturen | 1.500–3.000 € pro Monat möglich | 50–75 € |
 | Musikvideos | 150–800 € pro Monat Umsatz | 15–40 € — zu niedrig |
 
@@ -136,11 +143,11 @@ Website ist live.
 Google-Unternehmensprofil: vorhanden. Der Eintrag erscheint in der
 Google-Suche mit eigenem Infofeld.
 
-Dort lautet der Name **Malya´s Film prod.** — mit Accent-Zeichen und kleinem
-"prod.". Auf der Website und in allen Unterlagen heißt die Firma
-**Malyas Film Prod.** Diese Abweichung ist zu beheben: Für lokales SEO muss
-der Name überall identisch geschrieben sein, ebenso Adresse und
-Telefonnummer. Zuständig: Felix.
+Dort lautet der Name **Malya´s Film prod.** — mit Akzentzeichen (´) statt
+geradem Apostroph und kleingeschriebenem "prod.". Website-Titel und
+Impressum schreiben **Malya's Film Prod.** Das ist die Soll-Schreibweise.
+Der Profilname wird darauf angeglichen, ebenso Adresse und Telefonnummer.
+Für lokales SEO muss alles überall identisch stehen. Zuständig: Felix.
 
 Einordnung: Die Reichweite ist für Akquise derzeit ohne Wirkung. Aufträge
 kommen über Direktansprache, nicht über die Kanäle. Social Media ist
@@ -158,7 +165,8 @@ Followerzahlen genannt. Es werden Referenzprojekte genannt.
   (`projekte/diego/entscheidungen.md`)
 - Projekt auf claude.ai einrichten (`claude-ai-projekt/`)
 - Namensabweichung im Google-Unternehmensprofil beheben (Felix)
-- Offen: LinkedIn-Stand, veröffentlichte Preisliste Firmenporträt
+- Offen: LinkedIn-Stand, veröffentlichte Preisliste Firmenporträt,
+  einheitliche Kunden-E-Mail, rechtliche Stellung von Hamid
 
 ## 11. Agenten-Regeln
 

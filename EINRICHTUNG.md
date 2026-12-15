@@ -66,7 +66,7 @@ Die vollständige Anleitung mit allen vier Schritten steht in
 `claude-ai-projekt/ANLEITUNG.md`. Der Text für die Projektanweisungen liegt
 fertig zum Kopieren in `claude-ai-projekt/projektanweisungen.md`.
 
-Kurzfassung: Projekt `Malyas Film Prod.` anlegen, die Projektanweisungen
+Kurzfassung: Projekt `Malya's Film Prod.` anlegen, die Projektanweisungen
 einfügen, `firma/malyas-film-prod.md`, `firma/schreibstil.md` und
 `projekte/analysen/profitabilitaet.md` als Projektwissen hochladen.
 
