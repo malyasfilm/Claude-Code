@@ -108,7 +108,7 @@ Mit freundlichen Grüßen
 **Warmer Kontakt:** laut BoxRec Promoter und Matchmaker von Abdels Titelkampf am 15.02.2025 (Screenshot Mohammad, 18.12.). Polizzi leitet den Club L'Esquive Carolo; die Ultimate Boxing Show V lief am 07.02.2026 in La Garenne mit über 500 Zuschauern (telesambre.be, 08.02.2026).
 **An:** Alexandre Polizzi, Boxing Club L'Esquive Carolo, Rue du Chemin Vert 125, Charleroi · Tel./WhatsApp +32 485 22 42 14
 **Kontakt-Beleg:** nur Branchenverzeichnisse (bizique.be, readymap.be), keine E-Mail gefunden. Vor Versand bei Abdel nach E-Mail/WhatsApp fragen oder die Nummer anrufen. Eventbrite nennt L'Esquive Carolo als Organisator (La Garenne, Rue des Olympiades 2, 6000 Charleroi).
-**Empfehlung:** Erstkontakt per WhatsApp oder Anruf durch Abdel selbst, dann diese Mail. Polizzi ist frankophon: französische Fassung vor Versand ergänzen.
+**Empfehlung:** Erstkontakt per WhatsApp oder Anruf durch Abdel selbst, dann diese Mail. Polizzi ist frankophon: französische Fassung und WhatsApp siehe fr-02-polizzi.md.
 **Anhang:** Fight-Profil
 
 ### EN
