@@ -1,6 +1,6 @@
 # Pitch Kampfangebot Abdeladim Mis – EN/DE (Entwurf)
 
-Stand 17.12.2026. **Entwurf, nicht versenden.** Freigabe durch Mohammad, Absender und Kontaktweg müssen vorher geklärt sein (siehe promoter-und-events-2027.md, Abschnitt 6). Anhang: Fight-Profil (pdf/fight-profile-abdeladim-mis-en-de-entwurf.pdf), nicht das Google-PDF.
+Stand 17.12.2026. **Entwurf, nicht versenden.** Freigabe durch Mohammad. Absender: Abdels Trainer beim Berliner TSC (Mohammad, 18.12.), Name und Kontakt folgen. Verfügbar ab sofort. Andreas Greiner wird nicht genannt. Signaturzeile Medien siehe anschreiben-zielgruppen-en-de.md. Anhang: Fight-Profil (pdf/fight-profile-abdeladim-mis-en-de-entwurf.pdf), nicht das Google-PDF.
 
 Der Pitch nutzt nur Angaben, die BoxRec, Presse oder Mohammads Screenshots belegen. Gelbe Platzhalter in [eckigen Klammern] füllt Abdels Team.
 
@@ -14,13 +14,13 @@ Der Pitch nutzt nur Angaben, die BoxRec, Presse oder Mohammads Screenshots beleg
 
 Dear [Almin Kuc / Mario Pokowietz / Ingo Volckmann],
 
-Abdeladim "Atlas Lion" Mis is available for your 2027 cards in Berlin and Brandenburg: [6 to 10] rounds, super welterweight, from [date].
+Abdeladim "Atlas Lion" Mis is available for your 2027 cards in Berlin and Brandenburg: [6 to 10] rounds, super welterweight, available immediately.
 
 - **Record:** 8 wins, 6 by KO, 3 losses (BoxRec ID 1141754)
 - **Titles:** WBF International champion, won 12 Oct 2024 in Holzminden by KO in round 6. Intercontinental belt won 15 Feb 2025 in Charleroi, Belgium, by TKO in round 3.
 - **Experience:** 11 pro fights in Germany and Belgium since June 2023
 - **Based in:** Berlin
-- **Reach:** 35,600 Instagram followers (@abdeladimmis)
+- **Reach:** 35,600 Instagram followers (@abdeladimmis), 8,100 on Facebook
 - **License:** [BDB, valid for 2027, medicals submitted on (date)]
 - **Fight weight:** [kg]
 
@@ -29,7 +29,7 @@ Abdeladim "Atlas Lion" Mis is available for your 2027 cards in Berlin and Brande
 The fight profile with all bouts is attached. I will call you on [day] to discuss open slots.
 
 [Name]
-[Role: trainer / manager of Abdeladim Mis]
+Coach of Abdeladim Mis, Berliner TSC
 [Phone / WhatsApp] · [E-mail]
 
 ### Deutsch (Versandfassung an Berliner Promoter)
@@ -38,13 +38,13 @@ The fight profile with all bouts is attached. I will call you on [day] to discus
 
 Hallo [Herr Kuc / Herr Pokowietz / Herr Volckmann],
 
-Abdeladim "Atlas Lion" Mis steht für Ihre Kampfabende 2027 in Berlin und Brandenburg zur Verfügung: [6 bis 10] Runden, Superweltergewicht, ab [Datum].
+Abdeladim "Atlas Lion" Mis steht für Ihre Kampfabende 2027 in Berlin und Brandenburg zur Verfügung: [6 bis 10] Runden, Superweltergewicht, ab sofort.
 
 - **Bilanz:** 8 Siege, davon 6 durch K. o., 3 Niederlagen (BoxRec-ID 1141754)
 - **Titel:** WBF International, gewonnen am 12.10.2024 in Holzminden durch K. o. in Runde 6. Intercontinental-Gürtel, gewonnen am 15.02.2025 in Charleroi (Belgien) durch Abbruch in Runde 3.
 - **Erfahrung:** 11 Profikämpfe in Deutschland und Belgien seit Juni 2023
 - **Wohnort:** Berlin
-- **Reichweite:** 35.600 Follower auf Instagram (@abdeladimmis)
+- **Reichweite:** 35.600 Follower auf Instagram (@abdeladimmis), 8.100 auf Facebook
 - **Lizenz:** [BDB, gültig für 2027, Medizinnachweise eingereicht am (Datum)]
 - **Kampfgewicht:** [kg]
 
@@ -53,7 +53,7 @@ Abdeladim "Atlas Lion" Mis steht für Ihre Kampfabende 2027 in Berlin und Brande
 Das Kampfprofil mit allen Kämpfen liegt bei. Ich rufe Sie am [Tag] an, um freie Plätze auf Ihren Karten abzustimmen.
 
 [Name]
-[Funktion: Trainer / Manager von Abdeladim Mis]
+Trainer von Abdeladim Mis, Berliner TSC
 [Telefon / WhatsApp] · [E-Mail]
 
 ---
@@ -66,28 +66,28 @@ Das Kampfprofil mit allen Kämpfen liegt bei. Ich rufe Sie am [Tag] an, um freie
 
 Dear [name],
 
-Abdeladim "Atlas Lion" Mis is available for 6 to 10-round bouts and regional title fights in Europe in 2027, at super welterweight, from [date]. He has already fought and won in Belgium.
+Abdeladim "Atlas Lion" Mis is available for 6 to 10-round bouts and regional title fights in Europe in 2027, at super welterweight, available immediately. He has already fought and won in Belgium.
 
 - **Record:** 8-3-0, 6 KOs (BoxRec ID 1141754)
 - **Titles:** WBF International champion (KO 6, Holzminden, Germany, 12 Oct 2024). Intercontinental belt (TKO 3, Charleroi, Belgium, 15 Feb 2025).
 - **Experience:** 11 pro fights in Germany and Belgium since June 2023
 - **Height:** 182 cm
 - **Based in:** Berlin, Germany
-- **Instagram:** 35,600 followers (@abdeladimmis)
+- **Reach:** 35,600 Instagram followers (@abdeladimmis), 8,100 on Facebook
 - **License:** [German BDB license, valid for 2027]
-- **Notice needed:** [weeks]
+- **Availability:** immediately
 
 His fight profile is attached. Please send me the dates where a super welterweight slot is open.
 
 [Name]
-[Role]
+Coach of Abdeladim Mis, Berliner TSC
 [Phone / WhatsApp with +49 or +32] · [E-mail]
 
 ### Deutsch (zur Kontrolle für Mohammad)
 
 **Betreff:** Boxer verfügbar 2027: Abdeladim Mis, 8-3-0 (6 K. o.), Superweltergewicht, Berlin
 
-Abdeladim "Atlas Lion" Mis steht 2027 für Kämpfe über 6 bis 10 Runden und regionale Titelkämpfe in Europa bereit, Superweltergewicht, ab [Datum]. In Belgien hat er bereits gekämpft und gewonnen. Es folgen dieselben Eckdaten wie oben, zusätzlich 182 cm Körpergröße. Bitte um Rückmeldung mit Terminen, an denen ein Platz im Superweltergewicht frei ist.
+Abdeladim "Atlas Lion" Mis steht 2027 für Kämpfe über 6 bis 10 Runden und regionale Titelkämpfe in Europa bereit, Superweltergewicht, ab sofort. In Belgien hat er bereits gekämpft und gewonnen. Es folgen dieselben Eckdaten wie oben, zusätzlich 182 cm Körpergröße. Bitte um Rückmeldung mit Terminen, an denen ein Platz im Superweltergewicht frei ist.
 
 ---
 

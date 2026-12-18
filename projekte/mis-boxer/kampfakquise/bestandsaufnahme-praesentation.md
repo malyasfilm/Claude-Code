@@ -15,9 +15,9 @@
 
 ## 2. Was fehlt (nach Wirkung sortiert)
 
-1. **Ein Ansprechpartner für Abdel.** Fight-Profil und Mappe nennen "Team Mis" mit belgischer WhatsApp-Nummer und iCloud-Adresse. 88news nennt Trainer Küchler und Manager Greiner. Solange das nicht entschieden ist, geht keine Mail raus. Ein Promoter, der zwei Absender für denselben Boxer sieht, sagt ab.
-2. **Ein Kampf-Highlight-Video, 60–90 Sekunden, plus Links zu 2–3 kompletten Kämpfen.** Matchmaker entscheiden nach Video, nicht nach PDF. Das Material liegt bei dir. Das ist der größte Hebel, den nur wir liefern können.
-3. **Auslage, Kampfgewicht, Verfügbar ab, Vorlauf in Wochen.** Ohne diese vier Angaben kann kein Matchmaker einen Platz anbieten.
+1. ~~Ein Ansprechpartner für Abdel.~~ **Geklärt 18.12.: TSC-Trainer, Name und Nummer fehlen noch. Greiner wird nicht genannt.** Fight-Profil und Mappe nennen "Team Mis" mit belgischer WhatsApp-Nummer und iCloud-Adresse. 88news nennt Trainer Küchler und Manager Greiner. Solange das nicht entschieden ist, geht keine Mail raus. Ein Promoter, der zwei Absender für denselben Boxer sieht, sagt ab.
+2. **Ein Kampf-Highlight-Video, 60–90 Sekunden, plus Links zu 2–3 kompletten Kämpfen.** Ein YouTube- oder Instagram-Link als QR-Code in Mappe und Profil reicht (Mohammad, 18.12.); YouTube ist besser, weil es ohne App und Login abspielt. Matchmaker entscheiden nach Video, nicht nach PDF. Das Material liegt bei dir. Das ist der größte Hebel, den nur wir liefern können.
+3. **Auslage und Kampfgewicht** (Verfügbarkeit geklärt: ab sofort; Gewicht kommt laut Mohammad). Ohne diese vier Angaben kann kein Matchmaker einen Platz anbieten.
 4. **Lizenzstatus 2027 (BDB) und Datum der Medizinnachweise.** Promoter fragen das als Erstes.
 5. **Sponsoring pro Kampf.** Die Mappe hat nur Jahrespakete (1.000 bis 9.000 €). Für kleine Firmen und für den ersten Kampf 2027 fehlt ein Einzelkampf-Paket (Richtwert laut sponsoring-richtwerte: 300 bis 2.000 € je Kampf, z. B. Hosenlogo plus zwei Posts).
 6. **Pressefotos in hoher Auflösung als Download-Ordner** (Wiegen, Ring, Porträt). Aus den 71 RAW-Fotos vom Sparring entwickeln.
