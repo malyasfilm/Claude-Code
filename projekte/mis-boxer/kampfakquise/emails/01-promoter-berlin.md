@@ -17,6 +17,7 @@ Sehr geehrter Herr Kuc,
 Abdeladim Mis steht ab sofort für Ihre nächste Profibox-Gala zur Verfügung: Superweltergewicht, 69,85 kg, 6 bis 10 Runden.
 
 - Bilanz 8-3-0, davon 6 Siege durch K. o. (BoxRec-ID 1141754)
+- BDB-Profilizenz 2027 in Verlängerung
 - WBF-International-Champion (K. o. in Runde 6, Holzminden 2024) und WBF-Intercontinental-Champion (TKO in Runde 3, Charleroi 2025)
 - 11 Profikämpfe in Deutschland und Belgien, lebt und trainiert in Berlin
 - 35.600 Follower auf Instagram, 8.100 auf Facebook, 75.356 Instagram-Aufrufe in 30 Tagen
@@ -39,6 +40,7 @@ Dear Mr Kuc,
 Abdeladim Mis is available now for your next pro boxing gala: super welterweight, 69.85 kg, 6 to 10 rounds.
 
 - Record 8-3-0, 6 wins by KO (BoxRec ID 1141754)
+- BDB pro licence for 2027 being renewed
 - WBF International champion (KO 6, Holzminden 2024) and WBF Intercontinental champion (TKO 3, Charleroi 2025)
 - 11 pro fights in Germany and Belgium, lives and trains in Berlin
 - 35,600 Instagram followers, 8,100 on Facebook, 75,356 Instagram views in 30 days
@@ -68,6 +70,7 @@ Sehr geehrter Herr Pokowietz,
 für Ihre Shows 2027 in der Columbiahalle bieten wir Ihnen einen Berliner Profi mit Titelerfahrung an: Abdeladim Mis, Superweltergewicht, 69,85 kg, ab sofort verfügbar.
 
 - Bilanz 8-3-0, 6 K. o. (BoxRec-ID 1141754)
+- BDB-Profilizenz 2027 in Verlängerung
 - WBF International 2024 und WBF Intercontinental 2025
 - 11 Profikämpfe in Deutschland und Belgien
 - 35.600 Instagram-Follower, 8.100 auf Facebook
@@ -90,6 +93,7 @@ Dear Mr Pokowietz,
 For your 2027 shows at Columbiahalle we offer you a Berlin-based pro with title experience: Abdeladim Mis, super welterweight, 69.85 kg, available now.
 
 - Record 8-3-0, 6 KOs (BoxRec ID 1141754)
+- BDB pro licence for 2027 being renewed
 - WBF International 2024 and WBF Intercontinental 2025
 - 11 pro fights in Germany and Belgium
 - 35,600 Instagram followers, 8,100 on Facebook
@@ -121,7 +125,7 @@ Abdeladim Mis, Profi im Superweltergewicht aus Berlin, steht Ihnen ab sofort fü
 1. **Undercard** bei Ihren Berliner Galas, 6 bis 10 Runden, 69,85 kg.
 2. **Bezahltes Sparring** für Ihre Boxer im Superweltergewicht in der Vorbereitung auf ihre nächsten Kämpfe.
 
-Was er mitbringt: Bilanz 8-3-0 mit 6 K. o. (BoxRec-ID 1141754), WBF International 2024 und WBF Intercontinental 2025, 11 Profikämpfe in Deutschland und Belgien, 182 cm.
+Was er mitbringt: Bilanz 8-3-0 mit 6 K. o. (BoxRec-ID 1141754), WBF International 2024 und WBF Intercontinental 2025, 11 Profikämpfe in Deutschland und Belgien, 182 cm. Die BDB-Lizenz für 2027 ist in Verlängerung.
 
 Das Kampfprofil liegt bei, Kampfausschnitte: [LINK HIGHLIGHT-VIDEO].
 
@@ -141,7 +145,7 @@ Abdeladim Mis, a Berlin-based super welterweight pro, is available now for two t
 1. **Undercard** on your Berlin galas, 6 to 10 rounds, 69.85 kg.
 2. **Paid sparring** for your super welterweights in camp for their next fights.
 
-What he brings: record 8-3-0 with 6 KOs (BoxRec ID 1141754), WBF International 2024 and WBF Intercontinental 2025, 11 pro fights in Germany and Belgium, 182 cm.
+What he brings: record 8-3-0 with 6 KOs (BoxRec ID 1141754), WBF International 2024 and WBF Intercontinental 2025, 11 pro fights in Germany and Belgium, 182 cm. His BDB licence for 2027 is being renewed.
 
 Fight profile attached, fight footage: [LINK HIGHLIGHT VIDEO].
 

@@ -17,6 +17,7 @@ falls auf Ihrer Karte für Fight 4 Life am 16.01.2027 ein Kampf ausfällt: Abdel
 
 - Superweltergewicht, 69,85 kg, 6 bis 10 Runden
 - Bilanz 8-3-0, 6 K. o. (BoxRec-ID 1141754)
+- BDB-Profilizenz 2027 in Verlängerung
 - WBF International 2024, WBF Intercontinental 2025
 - 35.600 Instagram-Follower, 8.100 auf Facebook
 
@@ -35,6 +36,7 @@ If a fight drops off your Fight 4 Life card on 16 January 2027: Abdeladim Mis is
 
 - Super welterweight, 69.85 kg, 6 to 10 rounds
 - Record 8-3-0, 6 KOs (BoxRec ID 1141754)
+- BDB pro licence for 2027 being renewed
 - WBF International 2024, WBF Intercontinental 2025
 - 35,600 Instagram followers, 8,100 on Facebook
 

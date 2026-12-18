@@ -21,7 +21,7 @@ Abdeladim "Atlas Lion" Mis is available for your 2027 cards in Berlin and Brande
 - **Experience:** 11 pro fights in Germany and Belgium since June 2023
 - **Based in:** Berlin
 - **Reach:** 35,600 Instagram followers (@abdeladimmis), 8,100 on Facebook
-- **License:** [BDB, valid for 2027, medicals submitted on (date)]
+- **License:** BDB pro licence for 2027 being renewed (previous licence valid until 31.12.2025)
 - **Fight weight:** [kg]
 
 [For KUC: Abdel is available as an opponent for a BDB title fight at super welterweight.]
@@ -45,7 +45,7 @@ Abdeladim "Atlas Lion" Mis steht für Ihre Kampfabende 2027 in Berlin und Brande
 - **Erfahrung:** 11 Profikämpfe in Deutschland und Belgien seit Juni 2023
 - **Wohnort:** Berlin
 - **Reichweite:** 35.600 Follower auf Instagram (@abdeladimmis), 8.100 auf Facebook
-- **Lizenz:** [BDB, gültig für 2027, Medizinnachweise eingereicht am (Datum)]
+- **Lizenz:** BDB-Profilizenz 2027 in Verlängerung (bisherige Lizenz gültig bis 31.12.2025)
 - **Kampfgewicht:** [kg]
 
 [Nur KUC: Abdel steht als Gegner für einen BDB-Titelkampf im Superweltergewicht bereit.]
@@ -74,7 +74,7 @@ Abdeladim "Atlas Lion" Mis is available for 6 to 10-round bouts and regional tit
 - **Height:** 182 cm
 - **Based in:** Berlin, Germany
 - **Reach:** 35,600 Instagram followers (@abdeladimmis), 8,100 on Facebook
-- **License:** [German BDB license, valid for 2027]
+- **License:** German BDB pro licence for 2027 being renewed
 - **Availability:** immediately
 
 His fight profile is attached. Please send me the dates where a super welterweight slot is open.
@@ -99,7 +99,7 @@ Abdeladim "Atlas Lion" Mis steht 2027 für Kämpfe über 6 bis 10 Runden und reg
 | "WBF Intercontinental" | Gürtel in Charleroi belegt (belgische Presse), der Verbandsname WBF nur durch Teamquellen. Deshalb "Intercontinental belt" ohne WBF. |
 | "Aktive BDB-Lizenz", "Medicals up to date" | Nicht belegt. Platzhalter. |
 | "Berliner TSC" als Gym | Mohammads Angabe gegenüber der KI, widerspricht 88news (Trainer Steven Küchler). Erst klären. |
-| "UD-Sieg über Luis Enrique Romero (13-10-1) über 10 Runden" | BoxRec bestätigt nur Sieg 09/2025 in Wuppertal. Kampfart, Rundenzahl, Gegnerbilanz nicht belegt. |
+| "UD-Sieg über Luis Enrique Romero (13-10-1) über 10 Runden" | Seit 18.12. belegt (BoxRec-Screenshot: 20.09.2025, W-UD 10/10, Romero 13-10-1). Darf verwendet werden. |
 | "Multiple 10-round title bouts" | Beide Titelkämpfe endeten vorzeitig (Runde 6 und 3). |
 | "Starke Fanbasis Berlin/Brandenburg für Ticketverkauf" | Keine Zahl, kein Beleg. Erst Ticketzahlen vergangener Kämpfe von Abdel holen. |
 | "Voll im Training", "sofort reisebereit", "aggressiver Stil" | Nicht belegt. Durch Platzhalter für Verfügbarkeit ersetzt. |

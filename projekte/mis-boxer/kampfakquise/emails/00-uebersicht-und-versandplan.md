@@ -13,6 +13,9 @@ Stand 18.12.2026. **Alles Entwürfe. Nichts versendet.** Versand nur nach Freiga
 | Verfügbarkeit | ab sofort | Mohammad, 18.12. |
 | Reichweite | Instagram 35.600 (verifiziert), Facebook 8.100, 75.356 Instagram-Aufrufe in 30 Tagen | Screenshots, Insights 14.10.–12.11.2026 |
 | Absender | Trainer von Abdel, Berliner TSC | Mohammad, 18.12. |
+| Lizenz | BDB-Profilizenz abgelaufen 31.12.2025. In Mails nur: "BDB-Lizenz 2027 in Verlängerung", nie "lizenziert" | BoxRec-Screenshot, 18.12. |
+| Titelbelege | WBF International (Holzminden, Supervisor Christian Roesen, 69,1 kg) und vakanter WBF Intercontinental (Charleroi, Promoter/Matchmaker Alexandre Polizzi) stehen bei BoxRec | BoxRec-Screenshots, 18.12. |
+| Romero | 20.09.2025 Sieg einstimmig nach Punkten über 10 Runden gegen Luis Enrique Romero (13-10-1) | BoxRec-Screenshot, 18.12. |
 
 Nicht verwenden: "35.000+", Baraou als Weltmeister, Wall als ungeschlagen, AGON 030 214802811, PFB-Mobilnummer, Triple P und Boxing WOEST als Veranstalter, Andreas Greiner.
 
@@ -48,7 +51,7 @@ malyasfilm@gmail.com · +49 152 02090534 · www.malyasfilm.eu
 | 1 | 04-events.md | Fight 4 Life (Late Replacement, 16.01.2027) | DE |
 | 2 | 01-promoter-berlin.md | AGON (Ingo Volckmann) | DE |
 | 2 | 05-konkurrenz-kampf-sparring.md | Teams Meiser, Wall, Cakiqi | DE |
-| 3 | 02-belgien.md | Boxe Belgium, 12 Rounds Promotion, Ultimate Boxing Show | EN |
+| 3 | 02-belgien.md | Alexandre Polizzi (Ultimate Boxing Show) zuerst, dann Boxe Belgium, 12 Rounds Promotion | EN, FR ergänzen |
 | 3 | 03-veranstalter-bisherige-kaempfe.md | Halle, Holzminden | DE |
 | 4 | 06-manager.md | Prolific Boxing, weitere Manager | EN |
 | 4 | 07-sponsoren.md | Banken, Airline, AHK, Supplements, Ausrüster, Gyms | DE |

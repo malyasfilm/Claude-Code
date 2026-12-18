@@ -19,6 +19,7 @@ Dear Prolific Boxing team,
 Abdeladim Mis is looking for management and fights in 2027 and is available now: super welterweight, 69.85 kg, based in Berlin.
 
 - Record 8-3-0, 6 KOs, 11 pro fights in Germany and Belgium (BoxRec ID 1141754)
+- BDB pro licence for 2027 being renewed
 - WBF International champion 2024, WBF Intercontinental champion 2025
 - 35,600 Instagram followers, 8,100 on Facebook, 75,356 Instagram views in 30 days
 - His own videographer and photographer, Malya's Film Prod., documents every camp and fight
@@ -41,6 +42,7 @@ Sehr geehrtes Team von Prolific Boxing,
 Abdeladim Mis sucht für 2027 ein Management und Kämpfe und ist ab sofort verfügbar: Superweltergewicht, 69,85 kg, Wohnort Berlin.
 
 - Bilanz 8-3-0, 6 K. o., 11 Profikämpfe in Deutschland und Belgien (BoxRec-ID 1141754)
+- BDB-Profilizenz 2027 in Verlängerung
 - WBF-International-Champion 2024, WBF-Intercontinental-Champion 2025
 - 35.600 Instagram-Follower, 8.100 auf Facebook, 75.356 Instagram-Aufrufe in 30 Tagen
 - Eigener Videograf und Fotograf, Malya's Film Prod., dokumentiert jedes Camp und jeden Kampf

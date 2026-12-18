@@ -18,7 +18,7 @@ wir fragen über Sie bei Jan Meiser an. Zwei Möglichkeiten:
 1. **Kampf:** ein Berliner Duell Meiser gegen Mis auf Ihrer nächsten Gala in Falkensee.
 2. **Sparring:** bezahlte Sparringsrunden in Berlin für beide Seiten, Termin nach Absprache.
 
-Abdeladim Mis: 8-3-0, 6 K. o. (BoxRec-ID 1141754), WBF International und Intercontinental, Superweltergewicht, 69,85 kg, ab sofort verfügbar.
+Abdeladim Mis: 8-3-0, 6 K. o. (BoxRec-ID 1141754), WBF International und Intercontinental, Superweltergewicht, 69,85 kg, ab sofort verfügbar, BDB-Lizenz 2027 in Verlängerung.
 
 Bitte geben Sie die Anfrage an Jan Meiser und sein Team weiter. Ich rufe Sie am [TAG] an.
 
@@ -36,7 +36,7 @@ We are approaching Jan Meiser through you. Two options:
 1. **Fight:** a Berlin derby Meiser vs Mis on your next gala in Falkensee.
 2. **Sparring:** paid sparring rounds in Berlin for both sides, dates by agreement.
 
-Abdeladim Mis: 8-3-0, 6 KOs (BoxRec ID 1141754), WBF International and Intercontinental, super welterweight, 69.85 kg, available now.
+Abdeladim Mis: 8-3-0, 6 KOs (BoxRec ID 1141754), WBF International and Intercontinental, super welterweight, 69.85 kg, available now, BDB licence for 2027 being renewed.
 
 Please pass this on to Jan Meiser and his team. I will call you on [DAY].
 

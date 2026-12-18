@@ -58,7 +58,7 @@ Die 16.01.2027 liegt in 30 Tagen. Ein Einstieg als Ersatzgegner ist realistisch 
 | **Boxing WOEST** | **Fitness- und Boxclub in Gent, kein Veranstalter.** Telefon laut Website +32 469 67 55 33 (KI: +32 468 14 47 88) | contact@boxingwoest.be | ❌ Kein Promoter |
 | **Boxe Attitude** | **Boxclub in Fontenay-aux-Roses (Frankreich), kein Promoter** | contact@boxe-attitude.com, +33 6 46 40 51 88 | ❌ Kein Promoter |
 
-Besserer Weg nach Belgien: der Veranstalter der "Ultimate Boxing Show IV" in Charleroi (15.02.2025), bei der Abdel bereits gewonnen hat. Kontakt über das Team erfragen.
+Besserer Weg nach Belgien: der Veranstalter der "Ultimate Boxing Show IV" in Charleroi (15.02.2025), bei der Abdel bereits gewonnen hat. Laut BoxRec: Alexandre Polizzi (L'Esquive Carolo), Promoter und Matchmaker. Kontakt siehe kontakte-manager-promoter-sponsoren.md.
 
 ## 5. Ablauf laut KI, geprüft
 

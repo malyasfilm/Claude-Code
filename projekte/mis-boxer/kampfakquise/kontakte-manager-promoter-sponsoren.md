@@ -10,7 +10,7 @@ Berliner Promoter (KUC, PFB, AGON), Events 2027 und Verbände stehen in promoter
 | Kontakt | Was belegt ist | Kontakt | Status |
 |---|---|---|---|
 | **Andreas Greiner** | Kein Vertrag mit Abdel (Mohammad, 18.12.). 88news.de (07.06.2026) nennt ihn trotzdem Abdels Manager und Promoter. 2016 Manager von Ikram Kerwat (boxen1.com). 2026 nur PR-Texte auf kulturigo.de (Team Unity, Charity "Kleiner Stern ganz groß"), Abdel dort als Unterstützer genannt. Keine negative Presse gefunden. | Kein öffentlicher Kontakt | **Nicht nennen.** Sein Name würde Promoter glauben lassen, Greiner sei der Ansprechpartner. |
-| **BDB-Geschäftsstelle** | Verband, bei dem Abdel lizenziert sein soll. Kann bestätigen, welche Manager lizenziert sind. | Carl-Zeiss-Str. 38–40, 24568 Kaltenkirchen, Tel. 04191 996650, info@boxen-bdb.de | ✅ |
+| **BDB-Geschäftsstelle** | Verband, bei dem Abdels Lizenz für 2027 verlängert wird (alte Lizenz bis 31.12.2025). Kann bestätigen, welche Manager lizenziert sind. | Carl-Zeiss-Str. 38–40, 24568 Kaltenkirchen, Tel. 04191 996650, info@boxen-bdb.de | ✅ |
 | **Prolific Boxing** | Matchmaking, Management, Promotion. Sitz VAE und Frankreich, nach eigener Angabe 350 Kämpfe pro Jahr. | Kontaktformular prolificboxing.com, Instagram @prolific.boxing | ✅ |
 
 Absender und Booking-Kontakt ist Abdels Trainer beim Berliner TSC (Mohammad, 18.12.).
@@ -20,7 +20,7 @@ Absender und Booking-Kontakt ist Abdels Trainer beim Berliner TSC (Mohammad, 18.
 | Promoter | Was belegt ist | Kontakt | Status |
 |---|---|---|---|
 | **12 Rounds Promotion** (Alain Vanackère, Brüssel) | Veranstaltete am 30.05.2026 im Grand Palais Charleroi eine WM-Gala (WBC Bridgerweight Merhy vs. Lerena), Budget laut DH 700.000 € | Kein öffentlicher Kontakt gefunden | ⚠️ Beste Belgien-Adresse, weil Abdel in Charleroi gewonnen hat. Kontakt über Abdels Team oder Boxe Belgium. |
-| **Veranstalter Ultimate Boxing Show (La Garenne, Charleroi)** | Abdel gewann dort am 15.02.2025 den Hauptkampf. Veranstalter wird in der Presse nicht genannt. | – | ❓ Abdel kennt ihn. Wiederholungskampf anfragen. |
+| **Alexandre Polizzi – L'Esquive Carolo, Ultimate Boxing Show (La Garenne, Charleroi)** | Laut BoxRec Promoter und Matchmaker von Abdels Titelkampf 15.02.2025. Ultimate Boxing Show V am 07.02.2026, über 500 Zuschauer (telesambre). | Rue du Chemin Vert 125, Charleroi, +32 485 22 42 14 (nur Branchenverzeichnis) | ✅ Warmer Kontakt. Wiederholungskampf anfragen, E-Mail bei Abdel erfragen. |
 | **SES Boxing** (Ulf Steinforth, Magdeburg) | Größter Stall in Ostdeutschland, 25 Jahre im Geschäft (BoxingScene) | ses-boxing.de, Impressum war nicht abrufbar | ⚠️ |
 | **Veranstalter Halle (Saale)** | Abdel boxte zweimal in Halle (12/2023, 04/2026) | Name nicht belegt | ❓ Abdel fragen |
 | **Veranstalter Holzminden** (5. NNH-Fightnight, 12.10.2024) | Abdels WBF-International-Titelkampf | Name nicht belegt | ❓ Abdel fragen |

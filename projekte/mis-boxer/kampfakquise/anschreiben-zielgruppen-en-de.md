@@ -57,7 +57,7 @@ Abdeladim Mis is looking for management for 2027 and is available to fight immed
 - WBF International champion (KO 6, 2024) and an intercontinental belt (TKO 3, Charleroi, 2025)
 - 35,600 Instagram followers, 75,356 views in the last 30 days (Instagram Insights)
 - A portrait documentary in production and full fight footage by Malya's Film Prod. (Mohammad Issa), his videographer and photographer
-- Based in Berlin, licensed with the BDB [to confirm]
+- Based in Berlin, BDB pro licence for 2027 being renewed
 
 What he needs: regular fights, ranking-relevant opponents and a clear path to a bigger regional title.
 
@@ -75,7 +75,7 @@ Abdeladim Mis sucht für 2027 ein Management und ist ab sofort kampfbereit. Was 
 - WBF-International-Champion (K. o. Runde 6, 2024) und ein Intercontinental-Gürtel (Abbruch Runde 3, Charleroi, 2025)
 - 35.600 Instagram-Follower, 75.356 Aufrufe in den letzten 30 Tagen (Instagram Insights)
 - Ein Porträtfilm in Produktion und komplettes Kampfmaterial von Malya's Film Prod. (Mohammad Issa), seinem Videografen und Fotografen
-- Wohnort Berlin, Lizenz beim BDB [zu bestätigen]
+- Wohnort Berlin, BDB-Profilizenz 2027 in Verlängerung
 
 Was er braucht: regelmäßige Kämpfe, Gegner mit Ranglistenwert und einen klaren Weg zu einem größeren regionalen Titel.
 
