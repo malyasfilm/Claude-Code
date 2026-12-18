@@ -22,7 +22,7 @@
 5. **Sponsoring pro Kampf.** Die Mappe hat nur Jahrespakete (1.000 bis 9.000 €). Für kleine Firmen und für den ersten Kampf 2027 fehlt ein Einzelkampf-Paket (Richtwert laut sponsoring-richtwerte: 300 bis 2.000 € je Kampf, z. B. Hosenlogo plus zwei Posts).
 6. **Pressefotos in hoher Auflösung als Download-Ordner** (Wiegen, Ring, Porträt). Aus den 71 RAW-Fotos vom Sparring entwickeln.
 7. **Ticketzahlen vergangener Kämpfe.** Berliner Promoter zahlen für Zuschauer. Wenn Abdel bei einem Kampf 50 Tickets verkauft hat, gehört diese Zahl in den Pitch.
-8. **Korrektur Mappe S. 6: "IBO European title".** Laut Faktencheck vom 16.12. vergibt die IBO keinen Europameistertitel (es gibt IBO Continental, Inter-Continental, International). Ein Sponsor merkt das nicht, ein Promoter schon. Empfehlung: in "IBO Continental" ändern oder streichen, Abdel fragen, was er meint.
+8. ~~Korrektur Mappe S. 6: "IBO European title"~~ **Zurückgenommen 18.12.:** Ein "vacant IBO European middleweight title" wurde am 28.09.2024 in Canals (Spanien) ausgeboxt (Jevgenijs Aleksejevs gegen Misto Abdulaev; mightytips.com, europeangaming.eu, mynewsdesk; laut Faktencheck-Thread auch britishboxingnews.co.uk, Mai 2025). Die Bezeichnung wird also tatsächlich vergeben. Mappe bleibt unverändert. Einschränkung: Die Quellen sind überwiegend Sponsor-Pressemitteilungen, eine offizielle IBO-Titelliste habe ich nicht gefunden.
 9. **Verträge.** Für Sponsoring braucht es eine einfache Vereinbarung (Leistung, Laufzeit, Zahlung). Das ist Annas Bereich und hat Zeit bis zur ersten Zusage.
 
 Was nicht fehlt: eine neue Mappe oder ein neues Profil. Beide sind fertig bis auf die gelben Platzhalter.
