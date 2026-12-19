@@ -85,6 +85,6 @@ Ton nur die erste Hook: 45,02–57,02 s (Takte 16–19), loopfähig, Limiter −
 |---|---|---|---|---|
 | H1 Nacht | S2 ab 3,5 s | F3 ab 4 s | N1 ab 4 s | F1 ab 4 s |
 | H2 Bühne | B4 ab 2,5 s | B3 ab 0 s | B6 ab 4,5 s | B1 ab 4,5 s |
-| H3 Weiß | W2 ab 3 s | W1 ab 4 s | H2 ab 4,5 s | H3 ab 0 s |
+| H3 Weiß | W2 ab 3 s | W1 ab 4 s | H2 ab 0 s | H3 ab 5 s |
 
-Schwäche H3: In Takt 18–19 ist Diego winzig oder gar nicht im Bild (Kran-Ende, Auto von weit).
+H3 nachgebessert: Takt 18–19 jetzt mit Diego klar im Bild (H2 Anfang, H3 Ende). Diese zwei Ausschnitte kommen auch in Video 4 vor.
