@@ -77,3 +77,14 @@ Ton 126.02–156.02 s (Takte 43–52), Ausblendung 1.5 s. Datei `Diego_30s_05_Fi
 | 6 | 18.0–22.5 s | 4.5 s | B6_Buehne_Profil_Menge | 0 |
 | 7 | 22.5–27.0 s | 4.5 s | B1_Buehne_Orange_Ruecken | 0 |
 | 8 | 27.0–30.0 s | 3.0 s | B5_Buehne_Vorhang_Leer | 3.5 |
+
+# Drei Hook-Videos (12 s, Stand 2026-12-19)
+Ton nur die erste Hook: 45,02–57,02 s (Takte 16–19), loopfähig, Limiter −1 dBFS. Je 4 Clips à 3,0 s, ein Clip pro Takt. 360 Frames. XML je Video in `premiere/`.
+
+| Video | Takt 16 „Ich hab gesagt …“ | Takt 17 Spur setzt ein | Takt 18 „Und jede Nacht …“ | Takt 19 |
+|---|---|---|---|---|
+| H1 Nacht | S2 ab 3,5 s | F3 ab 4 s | N1 ab 4 s | F1 ab 4 s |
+| H2 Bühne | B4 ab 2,5 s | B3 ab 0 s | B6 ab 4,5 s | B1 ab 4,5 s |
+| H3 Weiß | W2 ab 3 s | W1 ab 4 s | H2 ab 4,5 s | H3 ab 0 s |
+
+Schwäche H3: In Takt 18–19 ist Diego winzig oder gar nicht im Bild (Kran-Ende, Auto von weit).
