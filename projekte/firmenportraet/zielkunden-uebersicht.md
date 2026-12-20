@@ -24,7 +24,6 @@ Stand: 20.12.2026. Quelle: `zielkunden.csv` (52er Liste plus Zeile Kräuter Küh
 | 16 | Bäckerei Exner | Lebensmittelhandwerk | Beelitz | C | offen | 033204 48130 (Impressum; Fax 033204 48119) | Tobias Exner (Inhaber, Bäckermeister) |
 | 17 | Bartscherer & Co. Recycling GmbH | Recycling/Entsorgung | Berlin-Reinickendorf | A | offen | 030 408893-0 (Zentrale/Disposition 7-19 Uhr) | Martin Lange (geschäftsführender Gesellschafter, Karriereseite); Im… |
 | 18 | B&B Recycling GmbH | Metallrecycling/Schrott | Schönefeld OT Selchow | A | offen | +49 3379 20788-0 | Michael Herndl (Geschäftsführer) |
-| 19 | EWG Eberswalder Wurst GmbH | Lebensmittelproduktion | Britz bei Eberswalde | A | GESCHLOSSEN | [zu prüfen] | [zu prüfen] |
 | 20 | BRLO GmbH | Brauerei/Gastronomie | Berlin-Spandau | A | offen | +49 30 555 77 606 (Zentrale laut Datenschutzseite) | Katharina Kurz, Benjamin Pommer (Geschäftsführung) |
 | 21 | Cleanteam Berlin Textilpflege GmbH | Textilreinigung/Wäscherei | Berlin-Mitte, Berlin-Westend | A | offen | 030 278 90 99 90 (Zentrale) | Torsten Matusch (Geschäftsführer) |
 | 22 | Rausch Schokoladenhaus / Manufaktur | Lebensmittelproduktion | Berlin-Tempelhof | B | offen | +49 30 757 88 11 00 (Zentrale/Service); B2B 030 757 88 2412 | Robert Rausch, Rico Rühmer, Thomas Seeliger (Geschäftsführung) |
@@ -67,7 +66,7 @@ Stand: 20.12.2026. Quelle: `zielkunden.csv` (52er Liste plus Zeile Kräuter Küh
 
 ## Hinweise
 
-- EWG Eberswalder Wurst (Nr. 19): Werk laut Recherche seit Februar 2026 geschlossen, gehört gestrichen.
+- EWG Eberswalder Wurst (ehem. Nr. 19): gestrichen am 20.12.2026 auf Entscheidung von Mohammad. Werk Britz seit Februar 2026 geschlossen. Die übrigen Nummern bleiben unverändert, die Liste hat 52 Firmen.
 - Kräuter Kühne (Nr. 2): erst klären, ob es den Laden gibt.
 - Kräuter-Mian (Nr. 1): zurückgestellt auf Januar 2027.
 - Kontaktdaten (20.12.2026): Telefon bei etwa der Hälfte der Firmen gefunden, meist Zentralen. Namen nur dort eingetragen, wo eine Firmen- oder Anzeigenseite sie nennt. Keine Mobil- und Privatnummern, keine Verzeichnisnummern ohne Bestätigung.
