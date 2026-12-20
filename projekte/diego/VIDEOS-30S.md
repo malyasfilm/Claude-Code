@@ -4,7 +4,8 @@ Gerendert mit ffmpeg aus den hochgeladenen Clips, Ton aus `Diego_Track01_ZweiUhr
 
 - Je 30,000 s = 10 Takte bei 80 BPM = 900 Frames bei 30 fps, 1080x1920, H.264 + AAC.
 - Je 8 Clips, 3,0 oder 4,5 s lang. Schnitte auf Takt oder halbem Takt.
-- Video 2–5 mit Limiter auf −1 dBFS; Video 1 ohne (Spitze 0 dB).
+- Alle fünf mit Limiter auf −1 dBFS (Video 1 seit der Korrektur).
+- Premiere-XML zu Video 1: D2 läuft dort 2,0–6,0 s ohne Zeitlupe, S2 beginnt deshalb 0,5 s früher (bei 10,0 s).
 - Pro Video eine FCP7-XML in `premiere/` für den Import in Premiere (ungetestet).
 - S5 (Gesicht der Freundin) nicht verwendet. 30 Clips, 40 Einsätze, kein Ausschnitt mehr als 1 s doppelt.
 
@@ -15,7 +16,7 @@ Ton 39.02–69.02 s (Takte 14–23), Ausblendung 1.5 s. Datei `Diego_30s_01_Hook
 |---|---|---|---|---|
 | 1 | 0.0–3.0 s | 3.0 s | T1_Tisch_Kueche_Blick | 0 |
 | 2 | 3.0–6.0 s | 3.0 s | P3_Paar_Fenster_nah | 0 |
-| 3 | 6.0–10.5 s | 4.5 s | D2_Maske_Aufsetzen | 0 |
+| 3 | 6.0–10.5 s | 4.5 s | D2_Maske_Aufsetzen | 2.0 (4 s Material, 12,5 % Zeitlupe; korrigiert, vorher ab 0 mit Gesicht ohne Maske) |
 | 4 | 10.5–15.0 s | 4.5 s | S2_Strasse_Nacht_stehend | 0 |
 | 5 | 15.0–18.0 s | 3.0 s | S1_Strasse_Nacht_folgend | 0 |
 | 6 | 18.0–22.5 s | 4.5 s | F3_Fahrt_Tracking_Fenster | 0 |
